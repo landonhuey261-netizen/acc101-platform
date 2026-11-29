@@ -2,7 +2,7 @@
 
 // Certification tracker definitions + rendering for the program capstones
 // (hvac-cert-prep, plb-cert-prep, bus-capstone, eco-capstone,
-// ase-cert-prep, asl-capstone, con301, ele290, eng495, med201, cmp199, and egr290). Each entry names its capstone; the
+// ase-cert-prep, asl-capstone, con301, ele290, eng495, med201, cmp199, egr290, chr201, and art201). Each entry names its capstone; the
 // tracker panel renders only the entries for the capstone dashboard it is
 // shown on. Readiness is computed from the student's REAL stored data:
 // best practice-exam scores (exam_scores), module completion in mapped
@@ -137,6 +137,12 @@ const CHR_CAPSTONE_WHERE =
   'completed inside this course. The research project and Bible-study plan ' +
   'are yours to keep; no outside body issues a credential for them, and ' +
   'joining a church still takes that church\u2019s real process.';
+
+const ART_CAPSTONE_WHERE =
+  'There is no real test for this \u2014 it is the app\u2019s own capstone work, ' +
+  'completed inside this course. The portfolio is yours to keep and show; ' +
+  'no outside body issues a credential for it, and the app cannot see or ' +
+  'grade your artwork.';
 
 const CLEP_WHERE =
   'CLEP College Composition is taken at a CLEP test center — register ' +
@@ -2040,6 +2046,61 @@ const CERTS = [
     guideId: 'bible-study-plan',
     guideLabel: 'Bible-Study Plan study guide',
     where: CHR_CAPSTONE_WHERE,
+  },
+  {
+    id: 'art-comprehensive',
+    capstone: 'art201',
+    name: 'Capstone Comprehensive Exams',
+    blurb:
+      'The capstone\u2019s two comprehensive exams: Drawing, Color & Painting ' +
+      '(60 questions) and Pottery, Mixed Media & Portfolio (40 questions). ' +
+      'These are the app\u2019s own benchmarks, not an external pass mark: no ' +
+      'certification exam exists for this subject, so 70% here is a ' +
+      'readiness signal the program sets for itself.',
+    kind: 'sections',
+    standard: 70,
+    benchmark: true,
+    sections: [
+      { label: 'Comprehensive Exam I \u2014 Drawing, Color & Painting', examKey: 'midterm' },
+      { label: 'Comprehensive Exam II \u2014 Pottery, Mixed Media & Portfolio', examKey: 'final' },
+    ],
+    mapped:
+      'Prepared by the whole program: art101\u2013art103 for drawing, ' +
+      'art111\u2013art122 for color and painting, art131\u2013art141 for ' +
+      'pottery and kiln practice, art142 for mixed media and finishing. ' +
+      'Practice exams: the two comprehensive exams in this course.',
+    readyRule:
+      'READY here means your best practice score reached 70% on both exams \u2014 ' +
+      'a practice benchmark the app sets for itself. No outside body publishes ' +
+      'a pass mark for these exams, because they are the app\u2019s own.',
+    guideId: 'comprehensive-exams',
+    guideLabel: 'Comprehensive Exams study guide',
+    where: ART_CAPSTONE_WHERE,
+  },
+  {
+    id: 'art-portfolio',
+    capstone: 'art201',
+    name: 'Art Portfolio Project',
+    blurb:
+      'A finished portfolio of drawings, paintings, and pottery pieces, ' +
+      'selected, revised, photographed, and sequenced in the capstone. Each ' +
+      'piece is self-checked against the rubric in the portfolio guide \u2014 ' +
+      'there is no human grader, and the app cannot see your artwork.',
+    kind: 'completion',
+    mappedCourses: ['art103', 'art122', 'art132', 'art142'],
+    mapped:
+      'Built across the program: drawings from art103, paintings from ' +
+      'art122, pottery pieces from art132, and finishing and presentation ' +
+      'from art142, assembled in the capstone.',
+    readyRule:
+      'READY here means the mapped courses are finished and the portfolio-' +
+      'project guide is reviewed \u2014 preparation only. The portfolio itself ' +
+      'is complete when the final set is finished and checked against the ' +
+      'rubric in the guide; the app cannot verify the artwork, so this is ' +
+      'the app\u2019s own completion standard, not an external credential.',
+    guideId: 'portfolio-project',
+    guideLabel: 'Portfolio Project study guide',
+    where: ART_CAPSTONE_WHERE,
   },
 ];
 

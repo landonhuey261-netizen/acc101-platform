@@ -670,6 +670,59 @@ const PROGRAMS = [
       'external pass mark, and completing this program grants no college ' +
       'credit, degree, ordination, or ministry license.',
   },
+  {
+    name: 'Art program',
+    slug: 'art',
+    order: [
+      'art101',
+      'art102',
+      'art103',
+      'art111',
+      'art112',
+      'art113',
+      'art121',
+      'art122',
+      'art131',
+      'art132',
+      'art141',
+      'art142',
+      'art201',
+    ],
+    // Prerequisite guidance: each course builds directly on the listed
+    // earlier course. The capstone has no PREREQS entry (same as the
+    // other capstones); the final-step banner covers it.
+    prereqs: {
+      art102: 'art101',
+      art103: 'art102',
+      art111: 'art101',
+      art112: 'art111',
+      art113: 'art111',
+      art121: 'art112',
+      art122: 'art113',
+      art131: 'art101',
+      art132: 'art131',
+      art141: 'art132',
+      art142: 'art122',
+    },
+    blurb:
+      'Thirteen courses taken in order — from drawing foundations, ' +
+      'figure and portrait drawing, animals, nature, and still life, ' +
+      'through color and composition, watercolor and acrylic painting, ' +
+      'landscapes, portraits, and still lifes, to hand-built and ' +
+      'wheel-thrown pottery, glazing and kiln practice, mixed media, ' +
+      'and a portfolio capstone. This program teaches technique and ' +
+      'checks knowledge only: the app cannot see or grade your ' +
+      'drawings, paintings, or pots, pottery needs real clay, tools, ' +
+      'and kiln access through a studio, and completing it grants no ' +
+      'college credit or degree.',
+    capstoneLine:
+      'This is the final step of the program — the capstone. When the ' +
+      'tracker on this page shows READY for the pieces you want, the ' +
+      'portfolio is yours to keep and show: the comprehensive exams ' +
+      'here are the app’s own benchmarks, not an external pass mark, ' +
+      'the app cannot verify your artwork, and completing this ' +
+      'program grants no college credit or degree.',
+  },
 ];
 
 const PROGRAM_NAME = PROGRAMS[0].name;
