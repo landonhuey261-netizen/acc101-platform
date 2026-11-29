@@ -618,6 +618,58 @@ const PROGRAMS = [
       'in SOLIDWORKS, and the design project is self-built work the app ' +
       'cannot grade.',
   },
+  {
+    name: 'Christianity program',
+    slug: 'christianity',
+    order: [
+      'chr101',
+      'chr102',
+      'chr103',
+      'chr104',
+      'chr111',
+      'chr112',
+      'chr121',
+      'chr122',
+      'chr131',
+      'chr132',
+      'chr141',
+      'chr142',
+      'chr201',
+    ],
+    // Prerequisite guidance: each course builds directly on the listed
+    // earlier course. The capstone has no PREREQS entry (same as the
+    // other capstones); the final-step banner covers it.
+    prereqs: {
+      chr102: 'chr101',
+      chr103: 'chr102',
+      chr104: 'chr103',
+      chr111: 'chr101',
+      chr112: 'chr111',
+      chr121: 'chr101',
+      chr122: 'chr121',
+      chr131: 'chr122',
+      chr132: 'chr122',
+      chr141: 'chr131',
+      chr142: 'chr141',
+    },
+    blurb:
+      'Thirteen courses taken in order — from who God is and how to study ' +
+      'the Bible, through Old and New Testament surveys and church history, ' +
+      'to the Catholic Church, the Reformation, Lutheran and Reformed ' +
+      'theology, and Baptist and non-denominational churches, ending in a ' +
+      'capstone of comprehensive exams and a research project. Each ' +
+      'tradition is taught first in its own words from its own sources, ' +
+      'then compared fairly. This program teaches knowledge only: it makes ' +
+      'no one a member of any church and grants no college credit, degree, ' +
+      'ordination, or ministry license.',
+    capstoneLine:
+      'This is the final step of the program — the capstone. When the ' +
+      'tracker on this page shows READY for the pieces you want, the ' +
+      'research project and Bible-study plan are yours to keep: the ' +
+      'comprehensive exams here are the app’s own benchmarks, not an ' +
+      'external pass mark, and completing this program grants no college ' +
+      'credit, degree, ordination, or ministry license.',
+  },
 ];
 
 const PROGRAM_NAME = PROGRAMS[0].name;

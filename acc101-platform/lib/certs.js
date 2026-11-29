@@ -132,6 +132,12 @@ const ENG_CAPSTONE_WHERE =
   'completed inside this course. The portfolio and research paper are yours ' +
   'to keep and show; no outside body issues a credential for them.';
 
+const CHR_CAPSTONE_WHERE =
+  'There is no real test for this \u2014 it is the app\u2019s own capstone work, ' +
+  'completed inside this course. The research project and Bible-study plan ' +
+  'are yours to keep; no outside body issues a credential for them, and ' +
+  'joining a church still takes that church\u2019s real process.';
+
 const CLEP_WHERE =
   'CLEP College Composition is taken at a CLEP test center — register ' +
   'through the College Board: ' +
@@ -1954,6 +1960,87 @@ const CERTS = [
     guideLabel: 'Capstone Design Project study guide',
     where: EGR_PROJECT_WHERE,
   },
+  {
+    id: 'chr-comprehensive',
+    capstone: 'chr201',
+    name: 'Capstone Comprehensive Exams',
+    blurb:
+      'The capstone\u2019s two comprehensive exams: Bible & Catholic Tradition ' +
+      '(60 questions) and Protestant Traditions & Doctrine Compared (40 ' +
+      'questions). These are the app\u2019s own benchmarks, not an external ' +
+      'pass mark: no certification exam exists for this subject, so 70% here ' +
+      'is a readiness signal the program sets for itself.',
+    kind: 'sections',
+    standard: 70,
+    benchmark: true,
+    sections: [
+      { label: 'Comprehensive Exam I — Bible & Catholic Tradition', examKey: 'midterm' },
+      { label: 'Comprehensive Exam II — Protestant Traditions & Doctrine Compared', examKey: 'final' },
+    ],
+    mapped:
+      'Prepared by the whole program: chr101–chr104 for the Bible, chr111–chr112 ' +
+      'for the Catholic tradition, chr121–chr132 for church history and the ' +
+      'Protestant traditions, chr141–chr142 for doctrine compared and ' +
+      'Christian life. Practice exams: the two comprehensive exams in this course.',
+    readyRule:
+      'READY here means your best practice score reached 70% on both exams — ' +
+      'a practice benchmark the app sets for itself. No outside body publishes ' +
+      'a pass mark for these exams, because they are the app\u2019s own.',
+    guideId: 'comprehensive-exams',
+    guideLabel: 'Comprehensive Exams study guide',
+    where: CHR_CAPSTONE_WHERE,
+  },
+  {
+    id: 'chr-research-project',
+    capstone: 'chr201',
+    name: 'Traditions Research Project',
+    blurb:
+      'A guided research project comparing two covered traditions on one ' +
+      'doctrine, built from primary sources (the Catechism, the Augsburg ' +
+      'Confession, Westminster and Heidelberg, the Baptist Faith and ' +
+      'Message): question, sources, outline, draft, and final, each ' +
+      'self-checked against the rubric in the guide — there is no human grader.',
+    kind: 'completion',
+    mappedCourses: ['chr141', 'chr104'],
+    mapped:
+      'Built in the capstone from chr141 (doctrine compared) and chr104 ' +
+      '(Bible-study method and primary-source work).',
+    readyRule:
+      'READY here means the mapped courses are finished and the research-' +
+      'project guide is reviewed — preparation only. The project itself is ' +
+      'complete when the final stage is finished and checked against the ' +
+      'rubric in the guide; the app cannot verify the project, so this is ' +
+      'the app\u2019s own completion standard, not an external credential.',
+    guideId: 'research-project',
+    guideLabel: 'Research Project study guide',
+    where: CHR_CAPSTONE_WHERE,
+  },
+  {
+    id: 'chr-bible-study-plan',
+    capstone: 'chr201',
+    name: 'Personal Bible-Study Plan',
+    blurb:
+      'A personal Bible-study plan built in stages: choose passages, set a ' +
+      'weekly rhythm, and work the observation–interpretation–application ' +
+      'method from chr104. Self-checked against the checklist in the guide.',
+    kind: 'attestation',
+    steps: [
+      'Passages: choose the books or passages for the first month of study.',
+      'Rhythm: set the weekly study times and session length.',
+      'Method: write how each session will use observation, interpretation, and application.',
+      'Review: set a monthly review point to check progress and adjust the plan.',
+    ],
+    mapped:
+      'Prepared by chr104 (How to Study the Bible) and the capstone\u2019s ' +
+      'Bible-study-plan guide.',
+    readyRule:
+      'READY here means the Bible-study-plan guide is reviewed — informational ' +
+      'only. The plan itself is done when all four stages are finished and ' +
+      'checked against the checklist in the guide.',
+    guideId: 'bible-study-plan',
+    guideLabel: 'Bible-Study Plan study guide',
+    where: CHR_CAPSTONE_WHERE,
+  },
 ];
 
 const ALL_MAPPED_COURSES = Array.from(
@@ -2111,6 +2198,8 @@ function renderCertPanel(ctx, capstone) {
               'SOLIDWORKS. The 70% figures here are practice benchmarks only, and the ' +
               'design project is the student\u2019s own built work. This program teaches ' +
               'knowledge only and certifies no one.'
+            : slug === 'chr201'
+            ? 'There is no license or certification for this subject — the comprehensive exams are the app\u2019s own benchmarks, the research project and Bible-study plan are the app\u2019s own capstone work, and completing this program grants no college credit, degree, ordination, or ministry license. Joining a church still takes that church\u2019s real process.'
             : 'State and local licensing is separate from all of these and varies by state.';
   return (
     '<section class="cert-tracker">\n' +
