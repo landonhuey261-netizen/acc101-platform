@@ -315,7 +315,8 @@ function layout(opts) {
     'College-style courses at your own pace \u2014 accounting, HVAC/R, plumbing &amp; pipefitting, ' +
     'business, economics, automotive, American Sign Language, general construction, electrical, English, general medical, computer, engineering, Christianity, and art. All content is original and written for these courses.</p>\n' +
     '    <p class="footer-note">Study tip: attempt every assignment problem on your own before opening the solutions. ' +
-    '<a href="/about">About College Without College</a> \u00b7 <a href="/help">Help</a></p>\n' +
+    '<a href="/about">About College Without College</a> \u00b7 <a href="/help">Help</a> \u00b7 ' +
+    '<a href="/privacy">Privacy Policy</a> \u00b7 <a href="/delete-account">Delete account</a></p>\n' +
     '  </div>\n' +
     '</footer>\n' +
     '<div id="toast" class="toast" role="status" aria-live="polite"></div>\n' +

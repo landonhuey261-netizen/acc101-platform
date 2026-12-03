@@ -7,7 +7,7 @@ const { escapeHtml, escAttr, layout } = require('./helpers');
  * enrolled courses, and a log-out button.
  * `error` is an optional message from the POST /account email form.
  */
-function accountPage(user, enrolled, error) {
+function accountPage(user, enrolled, error, deleteError) {
   const courseItems = enrolled.map((c) =>
     '<li><a href="/c/' + escAttr(c.slug) + '/dashboard">' + escapeHtml(c.title) + '</a>' +
     (c.enrolled_at
@@ -18,6 +18,10 @@ function accountPage(user, enrolled, error) {
 
   const err = error
     ? '<div class="alert alert-error" role="alert">' + escapeHtml(error) + '</div>\n    '
+    : '';
+
+  const delErr = deleteError
+    ? '<div class="alert alert-error" role="alert">' + escapeHtml(deleteError) + '</div>\n    '
     : '';
 
   return layout({
@@ -60,7 +64,26 @@ function accountPage(user, enrolled, error) {
         ? '    <ul class="account-courses">\n' + courseItems + '\n    </ul>\n'
         : '    <p>You are not enrolled in any courses yet.</p>\n') +
       '  </section>\n' +
-      '</div>',
+      '</div>\n' +
+      '<section class="card" aria-labelledby="deleteHead" style="margin-top:1rem;">\n' +
+      '  <h2 id="deleteHead">Delete my account</h2>\n' +
+      '  <p>Deleting removes your account, your enrollments, and all your progress ' +
+      'and scores. Access to any programs you bought ends too. This is permanent ' +
+      'and cannot be undone.</p>\n' +
+      delErr +
+      '  <form method="POST" action="/account/delete" novalidate>\n' +
+      '    <div class="form-group">\n' +
+      '      <label for="deletePassword">Your password</label>\n' +
+      '      <input id="deletePassword" name="password" type="password" ' +
+      'autocomplete="current-password" required>\n' +
+      '    </div>\n' +
+      '    <div class="form-group">\n' +
+      '      <label for="deleteConfirm">Type DELETE to confirm</label>\n' +
+      '      <input id="deleteConfirm" name="confirm" type="text" autocomplete="off" required>\n' +
+      '    </div>\n' +
+      '    <button type="submit" class="btn">Delete my account</button>\n' +
+      '  </form>\n' +
+      '</section>',
   });
 }
 

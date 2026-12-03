@@ -347,6 +347,36 @@ function updateUserPassword(userId, passHash) {
   db.prepare('UPDATE users SET pass_hash = ? WHERE id = ?').run(passHash, userId);
 }
 
+/**
+ * Delete an account and every row that belongs to it: enrollments, all
+ * progress/grade rows, tutor history, password resets, purchase and
+ * free-class records, admin grants, and stored sessions. Runs in one
+ * transaction so a failure cannot leave a half-deleted account. Returns
+ * true when the user row was deleted. Card records stay with Stripe
+ * (we never held them); tax/legal records are Stripe's, not ours.
+ */
+function deleteUser(userId) {
+  const id = Number(userId);
+  if (!Number.isInteger(id) || id <= 0) return false;
+  const userTables = [
+    'password_resets', 'enrollments', 'quiz_scores', 'exam_scores',
+    'assignment_checks', 'module_done', 'lab_scores', 'guide_views',
+    'tutor_messages', 'purchases', 'free_classes', 'grants',
+  ];
+  const tx = db.transaction((uid) => {
+    for (const t of userTables) {
+      db.prepare('DELETE FROM ' + t + ' WHERE user_id = ?').run(uid);
+    }
+    // Sessions are JSON blobs; the userId key is the only link. The two
+    // patterns cover `"userId":12,` and a trailing `"userId":12}`.
+    db.prepare(
+      "DELETE FROM sessions WHERE sess LIKE ? OR sess LIKE ?"
+    ).run('%"userId":' + uid + ',%', '%"userId":' + uid + '}%');
+    return db.prepare('DELETE FROM users WHERE id = ?').run(uid).changes;
+  });
+  return tx(id) === 1;
+}
+
 /* ------------------------------------------------------------------ */
 /* Password resets                                                     */
 /*                                                                     */
@@ -1053,6 +1083,7 @@ module.exports = {
   findUserByEmail,
   setUserEmail,
   updateUserPassword,
+  deleteUser,
   // password resets
   createPasswordReset,
   findValidResetByHash,

@@ -276,6 +276,56 @@ router.post('/account', requireAuth, (req, res, next) => {
   }
 });
 
+/* ---------------- delete account (POST /account/delete) ---------------- */
+
+/*
+ * In-app account deletion, required by both app stores for apps with
+ * accounts. Guarded three ways: must be logged in, must re-enter the
+ * password, and must type DELETE. Admin accounts cannot delete
+ * themselves here — that would lock out the admin panel; an admin who
+ * truly wants out can remove ADMIN_USERNAME first. On success the
+ * session is destroyed and the user lands on the home page.
+ */
+router.post('/account/delete', requireAuth, async (req, res, next) => {
+  try {
+    const user = db.findUserById(req.session.userId);
+    if (!user) return res.redirect('/login');
+
+    const renderError = (msg) => {
+      const enrolled = db.getEnrolledCourses(user.id);
+      return res.status(400).send(accountPage(user, enrolled, null, msg));
+    };
+
+    if (db.isAdmin(user.id)) {
+      return renderError('Admin accounts can\u2019t be deleted here. ' +
+        'Remove the account from ADMIN_USERNAME first, then delete it.');
+    }
+
+    const confirm = (req.body.confirm || '').trim();
+    if (confirm !== 'DELETE') {
+      return renderError('Type DELETE to confirm you want to delete your account.');
+    }
+
+    const password = req.body.password || '';
+    const ok = password ? await bcrypt.compare(password, user.pass_hash) : false;
+    if (!ok) {
+      return renderError('That password is not correct. Your account was not deleted.');
+    }
+
+    if (!db.deleteUser(user.id)) {
+      return renderError('Your account could not be deleted. Please try again.');
+    }
+
+    req.session.destroy((err) => {
+      if (err) return next(err);
+      res.clearCookie('acc101.sid');
+      res.redirect('/');
+    });
+  } catch (err) {
+    next(err);
+  }
+});
+
 /** Route middleware: require a logged-in user, else redirect to /login. */
 function requireAuth(req, res, next) {
   if (req.session && req.session.userId) return next();

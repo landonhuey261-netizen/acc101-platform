@@ -139,6 +139,28 @@ router.get('/help', (req, res, next) => {
   }
 });
 
+/* ---------------- privacy + delete-account pages (public) ---------------- */
+
+// Public URLs the app stores require: a privacy policy, and a web page
+// where people can request account deletion without the app.
+router.get('/privacy', (req, res, next) => {
+  try {
+    const nav = navFor(req);
+    res.send(views.privacy.privacyPage(nav.user, nav.enrolled));
+  } catch (err) {
+    next(err);
+  }
+});
+
+router.get('/delete-account', (req, res, next) => {
+  try {
+    const nav = navFor(req);
+    res.send(views.privacy.deleteAccountPage(nav.user, nav.enrolled));
+  } catch (err) {
+    next(err);
+  }
+});
+
 /* ---------------- program page ---------------- */
 
 // Public: visitors see a program's classes in step order before logging in,

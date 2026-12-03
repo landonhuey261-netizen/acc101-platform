@@ -9,6 +9,7 @@ module.exports = {
   program: require('./program'),
   about: require('./about'),
   help: require('./help'),
+  privacy: require('./privacy'),
   buy: require('./buy'),
   admin: require('./admin'),
   dashboard: require('./dashboard'),
