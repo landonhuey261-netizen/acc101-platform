@@ -1,3 +1,4 @@
+// cmp199 - Exams
 module.exports = {
   "midterm": {
     "title": "A+ Core 1 Practice Exam (220-1201)",
@@ -2175,979 +2176,979 @@ module.exports = {
       }
     ]
   },
-  "acp-photoshop": {
-    "title": "Adobe Certified Professional Photoshop Practice Exam",
+  "data-analysis": {
+    "title": "Data Analysis Practice Exam",
     "minutes": 50,
     "passPercent": 70,
-    "coverage": "40 original questions in the real exam's style, covering the Photoshop domains: working in the design industry, project setup and interface, organising documents, creating and modifying visual elements, and publishing digital media. Practice benchmark only: the real ACP Photoshop exam is 50 minutes and passes at 700/1000 scaled, and it includes live in-app tasks inside real Photoshop that this text-only practice exam cannot replicate — so the 70% used here is a practice benchmark only, never the real pass mark. This course states no verified question count for the real exam.",
+    "coverage": "40 original questions spanning spreadsheet formulas and functions, data cleaning, pivot tables, charts and dashboards, statistics basics, Python and pandas, and data ethics and privacy. Practice benchmark only: this course sets the pass mark at 70% so you can measure readiness; passing it certifies no one.",
     "questions": [
       {
         "module": 7,
-        "q": "You brighten a photo with Image > Adjustments and the client asks for the original brightness back. What is the problem with this method?",
+        "q": "A student is asked to define “Numeric data” on a test. Which answer is correct?",
         "choices": [
-          "It is too slow",
-          "It changes the pixels permanently, so the original brightness is lost",
-          "It only works on text",
-          "It deletes the layer"
+          "A cell reference fixed with dollar signs, such as $B$1, that does not change when a formula is copied.",
+          "The spreadsheet automatically updating every formula result when an input cell changes.",
+          "A function placed inside another function’s arguments, so one calculation feeds into the next.",
+          "Data made of numbers that can be added, averaged, or compared by size, such as prices or counts."
         ],
-        "answer": 1,
-        "explanation": "Correct: (b). Direct adjustments change the pixels; an adjustment layer would have kept the original safe. (a) is wrong: speed is not the issue. (c) is wrong: adjustments work on image layers. (d) is wrong: adjusting does not delete the layer."
+        "answer": 3,
+        "explanation": "Correct: (d). Numeric data means: Data made of numbers that can be added, averaged, or compared by size, such as prices or counts. (a) is the definition of Absolute reference, not of Numeric data. (b) is the definition of Recalculation, not of Numeric data. (c) is the definition of Nested function, not of Numeric data."
       },
       {
         "module": 7,
-        "q": "On a layer mask you paint white over an area you previously hid with black. What happens?",
+        "q": "During a review, a classmate describes something as: “A plain-text file that stores a table as rows of values separated by commas; almost every data tool can open one.” Which term are they describing?",
         "choices": [
-          "The area stays hidden",
-          "The area becomes visible again",
-          "The layer is deleted",
-          "The colour changes"
+          "Hard-coded value",
+          "Key",
+          "Outlier (data entry)",
+          "CSV file"
         ],
-        "answer": 1,
-        "explanation": "Correct: (b). White on a mask reveals; black hides — and nothing is ever deleted. (a) is wrong: that is what black does. (c) is wrong: masks never delete pixels. (d) is wrong: a mask affects visibility, not colour."
+        "answer": 3,
+        "explanation": "Correct: (d). CSV file is the term for: A plain-text file that stores a table as rows of values separated by commas; almost every data tool can open one. (a) Hard-coded value means A number typed directly into a formula or cell instead of being calculated, which goes stale when inputs change. (b) Key means The value used to identify a record in a lookup, such as a product code or customer number. (c) Outlier (data entry) means A value far from the rest that may be a typing error, such as 9999 in a column of prices under 100."
       },
       {
         "module": 7,
-        "q": "You must cut out a watch with a curved metal edge for a catalogue. Which tool gives the cleanest edge?",
+        "q": "Which of the following is TRUE about Cell?",
         "choices": [
-          "Magic Wand",
-          "Pen tool",
-          "Quick Selection",
-          "Eraser"
+          "A function that adds only the values in a range whose matching cells meet a given condition.",
+          "A test that is either true or false, such as B2>=50, used by IF, COUNTIF, and SUMIF.",
+          "A function that returns the mean of the numbers in a range: their total divided by how many there are.",
+          "One box in a spreadsheet grid, identified by its column letter and row number, such as B4."
         ],
-        "answer": 1,
-        "explanation": "Correct: (b). The Pen tool draws precise paths for the cleanest cut-outs. (a) is wrong: the Magic Wand is for flat colour and gives rough edges. (c) is wrong: Quick Selection is fast but not precise on hard edges. (d) is wrong: the Eraser deletes pixels and is not a selection tool."
+        "answer": 3,
+        "explanation": "Correct: (d). Cell: One box in a spreadsheet grid, identified by its column letter and row number, such as B4. (a) describes SUMIF, not Cell. (b) describes Condition, not Cell. (c) describes AVERAGE, not Cell."
       },
       {
         "module": 7,
-        "q": "A logo must appear on a dark website background with no white box behind it. Which format do you save?",
+        "q": "A student is asked to define “Absolute reference” on a test. Which answer is correct?",
         "choices": [
-          "JPEG",
-          "PNG",
-          "BMP",
-          "TIFF"
+          "The small square at a selected cell’s corner; dragging it copies the cell’s formula or pattern to neighbouring cells.",
+          "A function that counts only the cells in a range that meet a given condition.",
+          "Finding a key value in a table and returning related information from another column of the same row.",
+          "A cell reference fixed with dollar signs, such as $B$1, that does not change when a formula is copied."
         ],
-        "answer": 1,
-        "explanation": "Correct: (b). PNG keeps transparency and is best for logos. (a) is wrong: JPEG has no transparency. (c) is wrong: BMP is uncompressed and has no web use. (d) is wrong: TIFF is for print, not web delivery."
+        "answer": 3,
+        "explanation": "Correct: (d). Absolute reference means: A cell reference fixed with dollar signs, such as $B$1, that does not change when a formula is copied. (a) is the definition of Fill handle, not of Absolute reference. (b) is the definition of COUNTIF, not of Absolute reference. (c) is the definition of Lookup, not of Absolute reference."
       },
       {
         "module": 7,
-        "q": "You select a person's face and want it on its own layer. Which shortcut does that?",
+        "q": "Practice-exam check: during a review, a classmate describes something as: “A rectangular block of cells, written with a colon, such as A1:A10 for ten cells in a column.” Which term are they describing?",
         "choices": [
-          "Ctrl/Cmd+O",
-          "Ctrl/Cmd+J",
-          "Ctrl/Cmd+E",
-          "Ctrl/Cmd+D"
+          "Import",
+          "Outlier (data entry)",
+          "Numeric data",
+          "Range"
         ],
-        "answer": 1,
-        "explanation": "Correct: (b). Ctrl/Cmd+J duplicates the selection onto a new layer. (a) is wrong: Ctrl/Cmd+O opens a file. (c) is wrong: Ctrl/Cmd+E merges layers down. (d) is wrong: Ctrl/Cmd+D deselects."
+        "answer": 3,
+        "explanation": "Correct: (d). Range is the term for: A rectangular block of cells, written with a colon, such as A1:A10 for ten cells in a column. (a) Import means Bringing data from another file or system into a spreadsheet or analysis tool. (b) Outlier (data entry) means A value far from the rest that may be a typing error, such as 9999 in a column of prices under 100. (c) Numeric data means Data made of numbers that can be added, averaged, or compared by size, such as prices or counts."
       },
       {
         "module": 7,
-        "q": "You try to move the Background layer and Photoshop will not let you. Why?",
+        "q": "Which of the following is TRUE about #VALUE!?",
         "choices": [
-          "The file is read-only",
-          "The Background layer is locked to protect the original; double-click to unlock it",
-          "The layer has no pixels",
-          "The layer is a Smart Object"
+          "A blank or absent entry where a value should be, which may mean zero, unknown, or not applicable.",
+          "Data as it was first collected, before any cleaning, sorting, or calculation has been done.",
+          "A cell reference that changes when a formula is copied, so =A1 becomes =A2 one row down.",
+          "An error shown when a formula tries to do maths on text or another unsuitable value."
         ],
-        "answer": 1,
-        "explanation": "Correct: (b). The Background layer is locked by default; double-clicking turns it into a normal layer. (a) is wrong: the lock is a layer property, not a file permission. (c) is wrong: it holds the image's pixels. (d) is wrong: it is not a Smart Object unless converted."
+        "answer": 3,
+        "explanation": "Correct: (d). #VALUE!: An error shown when a formula tries to do maths on text or another unsuitable value. (a) describes Missing value, not #VALUE!. (b) describes Raw data, not #VALUE!. (c) describes Relative reference, not #VALUE!."
       },
       {
         "module": 7,
-        "q": "A portrait has flyaway hair against a busy background. Which workspace refines the edge so the hair is kept?",
+        "q": "A student is asked to define “Argument” on a test. Which answer is correct?",
         "choices": [
-          "Crop",
-          "Select and Mask",
-          "Canvas Size",
-          "Save As"
-        ],
-        "answer": 1,
-        "explanation": "Correct: (b). Select and Mask is the workspace for refining difficult edges like hair. (a) is wrong: Crop changes the canvas edges. (c) is wrong: Canvas Size changes the canvas dimensions. (d) is wrong: Save As saves the file."
-      },
-      {
-        "module": 7,
-        "q": "A magazine wants a full-page photo 8 inches wide. How many pixels wide must it be at 300 PPI?",
-        "choices": [
-          "576",
-          "800",
-          "2400",
-          "8000"
+          "The kind of value a cell holds — number, text, or date — which decides what calculations it can join.",
+          "The specific decision or problem an analysis is meant to answer, stated in plain words before work begins.",
+          "A value passed into a function inside its brackets, such as the range in SUM(A1:A10).",
+          "Functions that return the smallest and largest values in a range."
         ],
         "answer": 2,
-        "explanation": "Correct: (c). 8 inches × 300 PPI = 2400 pixels. (a) is wrong: 576 is 8 × 72, the screen resolution. (b) is wrong: 800 pixels would print under 3 inches wide. (d) is wrong: 8000 pixels is far more than needed."
+        "explanation": "Correct: (c). Argument means: A value passed into a function inside its brackets, such as the range in SUM(A1:A10). (a) is the definition of Data type, not of Argument. (b) is the definition of Analysis question, not of Argument. (d) is the definition of MIN and MAX, not of Argument."
       },
       {
         "module": 7,
-        "q": "What is a Smart Object?",
+        "q": "During a review, a classmate describes something as: “A function that tests a condition and returns one value if true and another if false.” Which term are they describing?",
         "choices": [
-          "A layer that deletes itself",
-          "A layer that wraps an image so filters and transforms stay editable",
-          "A type of selection",
-          "A file format"
+          "Operator",
+          "IF function",
+          "Hard-coded value",
+          "AVERAGE"
         ],
         "answer": 1,
-        "explanation": "Correct: (b). A Smart Object keeps filters and transforms editable instead of baking them in. (a) is wrong: layers do not delete themselves. (c) is wrong: selections are made with selection tools. (d) is wrong: file formats are PSD, JPEG, PNG, TIFF."
+        "explanation": "Correct: (b). IF function is the term for: A function that tests a condition and returns one value if true and another if false. (a) Operator means A symbol that performs a calculation in a formula, such as + for add, * for multiply, and / for divide. (c) Hard-coded value means A number typed directly into a formula or cell instead of being calculated, which goes stale when inputs change. (d) AVERAGE means A function that returns the mean of the numbers in a range: their total divided by how many there are."
       },
       {
         "module": 7,
-        "q": "What does a clipping mask do?",
+        "q": "Which of the following is TRUE about Lookup?",
         "choices": [
-          "Deletes the layer below",
-          "Limits a layer to the shape of the layer below it",
-          "Merges two layers",
-          "Changes the canvas size"
+          "A rectangular block of cells, written with a colon, such as A1:A10 for ten cells in a column.",
+          "Finding a key value in a table and returning related information from another column of the same row.",
+          "A blank or absent entry where a value should be, which may mean zero, unknown, or not applicable.",
+          "The value used to identify a record in a lookup, such as a product code or customer number."
         ],
         "answer": 1,
-        "explanation": "Correct: (b). A clipping mask shows the top layer only where the layer below has pixels — used to fill text with a photo. (a) is wrong: nothing is deleted. (c) is wrong: merging is Ctrl/Cmd+E. (d) is wrong: canvas size is Image > Canvas Size."
+        "explanation": "Correct: (b). Lookup: Finding a key value in a table and returning related information from another column of the same row. (a) describes Range, not Lookup. (c) describes Missing value, not Lookup. (d) describes Key, not Lookup."
       },
       {
         "module": 7,
-        "q": "Which selection tool is best for a flat area of similar colour, such as a blue sky?",
+        "q": "A student is asked to define “MIN and MAX” on a test. Which answer is correct?",
         "choices": [
-          "Pen tool",
-          "Magic Wand",
-          "Lasso",
-          "Crop tool"
+          "A number stored as text, which looks numeric but will not sum or average until converted.",
+          "Functions that return the smallest and largest values in a range.",
+          "One row in a table: all the facts about a single thing, such as one sale or one customer.",
+          "A cell reference that changes when a formula is copied, so =A1 becomes =A2 one row down."
         ],
         "answer": 1,
-        "explanation": "Correct: (b). The Magic Wand selects areas of similar colour; Tolerance controls how much. (a) is wrong: the Pen tool is for precise paths. (c) is wrong: the Lasso is freehand and slower for a large flat area. (d) is wrong: the Crop tool changes the canvas, it does not select."
+        "explanation": "Correct: (b). MIN and MAX means: Functions that return the smallest and largest values in a range. (a) is the definition of Text number, not of MIN and MAX. (c) is the definition of Record, not of MIN and MAX. (d) is the definition of Relative reference, not of MIN and MAX."
       },
       {
         "module": 7,
-        "q": "What does feathering a selection do?",
+        "q": "During a review, a classmate describes something as: “A blank or absent entry where a value should be, which may mean zero, unknown, or not applicable.” Which term are they describing?",
         "choices": [
-          "Deletes the edge",
-          "Softens the edge so edits blend into the surrounding image",
-          "Makes the selection bigger",
-          "Saves the selection"
+          "#VALUE!",
+          "SUMIF",
+          "Missing value",
+          "Worksheet"
         ],
-        "answer": 1,
-        "explanation": "Correct: (b). Feather softens the edge for a natural blend. (a) is wrong: feathering does not delete anything. (c) is wrong: expanding is Select > Modify > Expand. (d) is wrong: saving a selection is Select > Save Selection."
+        "answer": 2,
+        "explanation": "Correct: (c). Missing value is the term for: A blank or absent entry where a value should be, which may mean zero, unknown, or not applicable. (a) #VALUE! means An error shown when a formula tries to do maths on text or another unsuitable value. (b) SUMIF means A function that adds only the values in a range whose matching cells meet a given condition. (d) Worksheet means One grid page inside a workbook, shown as a tab at the bottom of the window."
       },
       {
         "module": 7,
-        "q": "How do you add to an existing selection?",
+        "q": "Practice-exam check: which of the following is TRUE about Consistency?",
         "choices": [
-          "Hold Alt/Option and drag",
-          "Hold Shift and drag",
-          "Press Ctrl/Cmd+D",
-          "Press Delete"
-        ],
-        "answer": 1,
-        "explanation": "Correct: (b). Shift adds to a selection; Alt/Option subtracts. (a) is wrong: Alt/Option subtracts. (c) is wrong: Ctrl/Cmd+D deselects everything. (d) is wrong: Delete removes pixels."
-      },
-      {
-        "module": 7,
-        "q": "What does Ctrl/Cmd+E do in Photoshop?",
-        "choices": [
-          "Exports the file",
-          "Merges the selected layers down",
-          "Duplicates the layer",
-          "Opens the file"
-        ],
-        "answer": 1,
-        "explanation": "Correct: (b). Ctrl/Cmd+E merges the selected layer with the one below. (a) is wrong: exporting is File > Export. (c) is wrong: duplicating is Ctrl/Cmd+J. (d) is wrong: opening is Ctrl/Cmd+O."
-      },
-      {
-        "module": 7,
-        "q": "Which workspace arranges Photoshop's panels for photo work?",
-        "choices": [
-          "Essentials or Photography",
-          "Painting",
-          "3D",
-          "Motion"
+          "The same value always written the same way, so categories match and group correctly.",
+          "One box in a spreadsheet grid, identified by its column letter and row number, such as B4.",
+          "A function that adds all the numbers in a range.",
+          "The small square at a selected cell’s corner; dragging it copies the cell’s formula or pattern to neighbouring cells."
         ],
         "answer": 0,
-        "explanation": "Correct: (a). Essentials and Photography workspaces arrange panels for photo editing. (b) is wrong: Painting arranges panels for digital painting. (c) is wrong: 3D is for 3D work. (d) is wrong: Motion is for animation."
+        "explanation": "Correct: (a). Consistency: The same value always written the same way, so categories match and group correctly. (b) describes Cell, not Consistency. (c) describes SUM, not Consistency. (d) describes Fill handle, not Consistency."
       },
       {
         "module": 7,
-        "q": "What is the Options bar?",
+        "q": "Capstone scenario: Maya wants to know whether her bakery sells more on weekends. What should she do first?",
         "choices": [
-          "The menu at the top of the screen",
-          "The bar that changes with the selected tool and holds its settings",
-          "The Layers panel",
-          "The status bar at the bottom"
+          "Buy chart software and make a dashboard",
+          "Write down the exact question and what data would answer it",
+          "Average every number in her sales file",
+          "Delete old records so the file is smaller"
         ],
         "answer": 1,
-        "explanation": "Correct: (b). The Options bar shows the settings for the active tool, such as brush size or feather. (a) is wrong: the menu bar holds File, Edit, and the rest. (c) is wrong: the Layers panel lists layers. (d) is wrong: the status bar shows document info."
+        "explanation": "Correct: (b). Analysis starts with the question: comparing weekend and weekday sales needs daily sales totals grouped by day type. (a) is wrong: tools come after the question. (c) is wrong: averaging everything answers no specific question. (d) is wrong: deleting records destroys evidence she may need."
       },
       {
         "module": 7,
-        "q": "What does grouping layers with Ctrl/Cmd+G do?",
+        "q": "Capstone scenario: A region column contains “North”, “north”, and “North ” (with a trailing space). A COUNTIF for “North” undercounts. What is the correct fix?",
         "choices": [
-          "Deletes them",
-          "Keeps related layers together in a folder in the Layers panel",
-          "Flattens the image",
-          "Locks them"
+          "Add the three counts together by hand each time",
+          "Standardise the values — trim spaces and use one capitalisation — then count",
+          "Delete the rows that do not match",
+          "Change COUNTIF to SUM"
         ],
         "answer": 1,
-        "explanation": "Correct: (b). Groups organise related layers into a folder. (a) is wrong: grouping never deletes. (c) is wrong: flattening merges all layers. (d) is wrong: locking is the padlock icon."
-      },
-      {
-        "module": 7,
-        "q": "Which blend mode darkens a layer's effect on the layers below?",
-        "choices": [
-          "Screen",
-          "Multiply",
-          "Overlay",
-          "Normal"
-        ],
-        "answer": 1,
-        "explanation": "Correct: (b). Multiply darkens; Screen lightens. (a) is wrong: Screen lightens. (c) is wrong: Overlay does both, depending on the tones. (d) is wrong: Normal shows the layer as it is, with no blending."
-      },
-      {
-        "module": 7,
-        "q": "What happens when you lower a layer's opacity to 50%?",
-        "choices": [
-          "The layer is deleted",
-          "The layer becomes half see-through, showing the layers below",
-          "The layer is locked",
-          "The layer is hidden"
-        ],
-        "answer": 1,
-        "explanation": "Correct: (b). Opacity controls how see-through a layer is. (a) is wrong: opacity never deletes. (c) is wrong: locking is the padlock icon. (d) is wrong: hiding is the eye icon."
-      },
-      {
-        "module": 7,
-        "q": "You need to fill text with a photo. What do you use?",
-        "choices": [
-          "A layer mask",
-          "A clipping mask",
-          "A Smart Object",
-          "A feathered selection"
-        ],
-        "answer": 1,
-        "explanation": "Correct: (b). A clipping mask limits the photo to the shape of the text below it. (a) is wrong: a layer mask hides parts of a layer with paint. (c) is wrong: a Smart Object keeps filters editable. (d) is wrong: a feathered selection softens an edge."
+        "explanation": "Correct: (b). The computer treats the three spellings as different values, so cleaning them into one form fixes every count at once. (a) is wrong: manual patching breaks again next month. (c) is wrong: deleting valid rows loses data. (d) is wrong: SUM cannot count categories."
       },
       {
         "module": 8,
-        "q": "A photo has dust spots on a clear blue sky. Which tool removes them fastest?",
+        "q": "Practice-exam check: a student is asked to define “Top N” on a test. Which answer is correct?",
         "choices": [
-          "Clone Stamp",
-          "Spot Healing Brush",
-          "Pen tool",
-          "Crop tool"
-        ],
-        "answer": 1,
-        "explanation": "Correct: (b). The Spot Healing Brush fills small marks from the surroundings automatically. (a) is wrong: the Clone Stamp copies pixels exactly from a source you pick. (c) is wrong: the Pen tool draws paths. (d) is wrong: the Crop tool changes the canvas edges."
-      },
-      {
-        "module": 8,
-        "q": "A photo has a rubbish bin in the background that must go. Which feature removes it?",
-        "choices": [
-          "Spot Healing Brush",
-          "Content-Aware Fill",
-          "Magic Wand",
-          "Type tool"
-        ],
-        "answer": 1,
-        "explanation": "Correct: (b). Content-Aware Fill removes a whole object by inventing matching pixels. (a) is wrong: the Spot Healing Brush is for small blemishes. (c) is wrong: the Magic Wand selects areas of similar colour. (d) is wrong: the Type tool adds text."
-      },
-      {
-        "module": 8,
-        "q": "You sharpen a photo, then resize it smaller for the web. Why does it now look over-sharpened?",
-        "choices": [
-          "Sharpening should come last, after resizing to the final size",
-          "Sharpening should come first",
-          "You used the wrong file format",
-          "You used the wrong colour mode"
+          "The N largest or smallest records in a table, such as the top 10 products by sales.",
+          "A value far from the rest of the data, which may be an error or a genuine extreme.",
+          "The cells of raw data a pivot table summarises; rows outside it are ignored.",
+          "The tendency of extreme measurements to be followed by more typical ones, without any intervention."
         ],
         "answer": 0,
-        "explanation": "Correct: (a). Sharpening depends on the final size, so it comes last. (b) is wrong: sharpening first means it is wrong after every later change. (c) is wrong: the format affects size and transparency, not sharpening. (d) is wrong: the colour mode affects colour, not sharpening."
+        "explanation": "Correct: (a). Top N means: The N largest or smallest records in a table, such as the top 10 products by sales. (b) is the definition of Outlier, not of Top N. (c) is the definition of Source range, not of Top N. (d) is the definition of Regression to the mean, not of Top N."
       },
       {
         "module": 8,
-        "q": "A bright blue on screen prints as a dull purple. What is the most likely cause?",
+        "q": "During a review, a classmate describes something as: “Locking header rows or columns on screen so they stay visible while scrolling through a large table.” Which term are they describing?",
         "choices": [
-          "The photo is too small",
-          "The file is RGB and the printer uses CMYK, which has a smaller colour range",
-          "The printer is out of paper",
-          "The photo was not saved"
-        ],
-        "answer": 1,
-        "explanation": "Correct: (b). CMYK's colour range is smaller than RGB's, so bright screen colours shift in print. (a) is wrong: size affects detail, not colour. (c) is wrong: no paper stops printing entirely. (d) is wrong: an unsaved photo would not print at all."
-      },
-      {
-        "module": 8,
-        "q": "A histogram shows tones piled up at the right edge with nothing in the middle. What does this mean?",
-        "choices": [
-          "The photo is perfectly exposed",
-          "The photo is overexposed — the highlights are blown out",
-          "The photo is underexposed",
-          "The photo is too sharp"
-        ],
-        "answer": 1,
-        "explanation": "Correct: (b). Tones bunched at the right mean overexposure and lost highlight detail. (a) is wrong: a healthy photo spreads across the graph. (c) is wrong: underexposed bunches to the left. (d) is wrong: sharpness is not shown by the histogram."
-      },
-      {
-        "module": 8,
-        "q": "A photo taken in open shade looks blue. Which slider fixes the colour cast?",
-        "choices": [
-          "Sharpening",
-          "Temperature — drag it toward warm",
-          "Resolution",
-          "File format"
-        ],
-        "answer": 1,
-        "explanation": "Correct: (b). The Temperature slider corrects white balance: warm removes the blue cast. (a) is wrong: sharpening affects detail, not colour. (c) is wrong: resolution affects size and detail. (d) is wrong: the format affects size and transparency."
-      },
-      {
-        "module": 8,
-        "q": "You boost Saturation on a portrait and the skin turns orange. What should you have used instead?",
-        "choices": [
-          "Brightness",
-          "Vibrance",
-          "Contrast",
-          "Exposure"
-        ],
-        "answer": 1,
-        "explanation": "Correct: (b). Vibrance boosts dull colours while protecting skin tones. (a) is wrong: Brightness lightens everything. (c) is wrong: Contrast changes light and dark, not colour strength. (d) is wrong: Exposure changes overall brightness."
-      },
-      {
-        "module": 8,
-        "q": "A 6000-pixel photo is uploaded to a page that displays it at 1200 pixels wide. What is the problem?",
-        "choices": [
-          "The photo is too small",
-          "It wastes bandwidth — resize to the display size before uploading",
-          "The photo is the wrong colour",
-          "The photo has too few layers"
-        ],
-        "answer": 1,
-        "explanation": "Correct: (b). A 6000-pixel image on a 1200-pixel page is wasted bandwidth. (a) is wrong: the photo is far larger than needed. (c) is wrong: size is the issue here, not colour. (d) is wrong: layers are flattened on export anyway."
-      },
-      {
-        "module": 8,
-        "q": "What is the difference between Levels and Curves?",
-        "choices": [
-          "Levels is for print; Curves is for web",
-          "Levels fixes exposure fast with black, white, and midtone points; Curves gives precise control over tonal ranges",
-          "Levels changes colour; Curves changes size",
-          "There is no difference"
-        ],
-        "answer": 1,
-        "explanation": "Correct: (b). Levels is the quick fix; Curves is the precise tool for individual tonal ranges. (a) is wrong: both work for print and web. (c) is wrong: neither changes image size. (d) is wrong: the difference is real and tested."
-      },
-      {
-        "module": 8,
-        "q": "What does the Clone Stamp do that the Healing Brush does not?",
-        "choices": [
-          "It copies pixels exactly from the source",
-          "It removes blemishes automatically",
-          "It changes colour",
-          "It selects an area"
+          "Freeze panes",
+          "Data label",
+          "Refresh",
+          "Column field"
         ],
         "answer": 0,
-        "explanation": "Correct: (a). The Clone Stamp copies pixels exactly; the Healing Brush blends the source into the target. (b) is wrong: automatic blemish removal is the Spot Healing Brush. (c) is wrong: neither tool changes colour directly. (d) is wrong: selecting is a selection tool's job."
+        "explanation": "Correct: (a). Freeze panes is the term for: Locking header rows or columns on screen so they stay visible while scrolling through a large table. (b) Data label means Text on a chart showing the exact value of a bar, point, or slice. (c) Refresh means Updating a pivot table so it recalculates from the current source data. (d) Column field means The field placed in a pivot’s columns area, splitting each group across the top of the summary."
       },
       {
         "module": 8,
-        "q": "What is Dodge and Burn used for?",
+        "q": "Which of the following is TRUE about Grouping?",
         "choices": [
-          "Changing the canvas size",
-          "Lightening and darkening areas to shape light without changing colour",
-          "Removing objects",
-          "Adding text"
+          "Any design choice, such as 3D effects or a cut axis, that makes values look different from their true size.",
+          "The pattern of how values are spread out, such as clustered, even, or skewed.",
+          "Collecting records that share a category value, such as all sales in one region, so they can be summarised together.",
+          "A pivot calculation that counts records per group instead of adding their values."
         ],
-        "answer": 1,
-        "explanation": "Correct: (b). Dodge lightens, Burn darkens, shaping light on a face or product. (a) is wrong: canvas size is Image > Canvas Size. (c) is wrong: removing objects is Content-Aware Fill. (d) is wrong: text is the Type tool."
+        "answer": 2,
+        "explanation": "Correct: (c). Grouping: Collecting records that share a category value, such as all sales in one region, so they can be summarised together. (a) describes Visual distortion, not Grouping. (b) describes Distribution, not Grouping. (d) describes Count summary, not Grouping."
       },
       {
         "module": 8,
-        "q": "What is sRGB?",
+        "q": "A student is asked to define “Column field” on a test. Which answer is correct?",
         "choices": [
-          "A print colour mode",
-          "The safe standard colour profile for the web",
-          "A file format",
-          "A Photoshop filter"
+          "The field placed in a pivot’s columns area, splitting each group across the top of the summary.",
+          "A reference line on a chart, horizontal or vertical, against which values are measured.",
+          "A chart that shows how a value changes over time by connecting points with a line.",
+          "A line under a chart naming where the data came from and the period it covers."
         ],
-        "answer": 1,
-        "explanation": "Correct: (b). sRGB is the standard profile for web and screen work. (a) is wrong: print uses CMYK. (c) is wrong: file formats are PSD, JPEG, PNG, TIFF. (d) is wrong: filters are in the Filter menu."
+        "answer": 0,
+        "explanation": "Correct: (a). Column field means: The field placed in a pivot’s columns area, splitting each group across the top of the summary. (b) is the definition of Axis, not of Column field. (c) is the definition of Line chart, not of Column field. (d) is the definition of Source note, not of Column field."
       },
       {
         "module": 8,
-        "q": "What is bleed in print?",
+        "q": "During a review, a classmate describes something as: “A pivot calculation that averages a value per group; group averages must not be averaged again.” Which term are they describing?",
         "choices": [
-          "Ink leaking from a printer",
-          "Extra image area past the trim edge so no white border shows after cutting",
-          "A colour cast",
-          "A paper jam"
+          "Average summary",
+          "Bar chart",
+          "Robust",
+          "Value field"
         ],
-        "answer": 1,
-        "explanation": "Correct: (b). Bleed extends the image past the cut line. (a) is wrong: leaking ink is a printer fault. (c) is wrong: a colour cast is fixed by white balance. (d) is wrong: a paper jam stops the printer."
+        "answer": 0,
+        "explanation": "Correct: (a). Average summary is the term for: A pivot calculation that averages a value per group; group averages must not be averaged again. (b) Bar chart means A chart that compares amounts across categories using rectangles whose lengths represent values. (c) Robust means Describing a measure, like the median, that extreme values barely change. (d) Value field means The field placed in a pivot’s values area, whose numbers are summed, counted, or averaged per group."
       },
       {
         "module": 8,
-        "q": "What does Unsharp Mask control with Amount, Radius, and Threshold?",
+        "q": "Which of the following is TRUE about Drill down?",
         "choices": [
-          "Colour",
-          "Sharpening strength, edge width, and which areas are sharpened",
-          "File size",
-          "Canvas size"
+          "Viewing the individual records behind one pivot total to inspect what makes it up.",
+          "A judgement that an observed pattern is unlikely to be pure chance, given the sample size.",
+          "Automatic colouring or styling of cells that meet a rule, such as highlighting negative values.",
+          "A systematic flaw where the sample differs from the population, distorting results."
         ],
-        "answer": 1,
-        "explanation": "Correct: (b). Amount is strength, Radius is edge width, Threshold protects smooth areas. (a) is wrong: colour is adjusted with Hue/Saturation or Curves. (c) is wrong: file size is set at export. (d) is wrong: canvas size is Image > Canvas Size."
+        "answer": 0,
+        "explanation": "Correct: (a). Drill down: Viewing the individual records behind one pivot total to inspect what makes it up. (b) describes Statistical significance, not Drill down. (c) describes Conditional formatting, not Drill down. (d) describes Sampling bias, not Drill down."
       },
       {
         "module": 8,
-        "q": "What is the main rule for retouching skin?",
+        "q": "A student is asked to define “Scatter plot” on a test. Which answer is correct?",
         "choices": [
-          "Remove everything for a perfect look",
-          "Remove temporary blemishes, keep permanent features such as moles and freckles, and never blur skin into plastic",
-          "Use the Clone Stamp on the whole face",
-          "Sharpen the skin as much as possible"
+          "The overall total across all groups in a pivot table, used to check the pivot against the source data.",
+          "Reordering the records in a table by the values in one or more columns, such as largest sales first.",
+          "A chart that plots pairs of numbers as points to show how two variables relate.",
+          "The rows still shown after a filter is applied; hidden rows remain in the data."
         ],
-        "answer": 1,
-        "explanation": "Correct: (b). Professional retouching is a light touch that keeps identity. (a) is wrong: removing everything looks fake. (c) is wrong: the Clone Stamp copies exactly and looks fake on skin. (d) is wrong: over-sharpening skin looks crunchy."
+        "answer": 2,
+        "explanation": "Correct: (c). Scatter plot means: A chart that plots pairs of numbers as points to show how two variables relate. (a) is the definition of Grand total, not of Scatter plot. (b) is the definition of Sort, not of Scatter plot. (d) is the definition of Visible rows, not of Scatter plot."
       },
       {
         "module": 8,
-        "q": "A photo looks right in Photoshop but dull in a browser. What is the most likely cause?",
+        "q": "During a review, a classmate describes something as: “Text on a chart showing the exact value of a bar, point, or slice.” Which term are they describing?",
         "choices": [
-          "The photo is too big",
-          "The colour profile — the file is Adobe RGB and the browser assumes sRGB",
-          "The browser is broken",
-          "The photo was not saved"
+          "Average summary",
+          "Data label",
+          "Population",
+          "Causation"
         ],
         "answer": 1,
-        "explanation": "Correct: (b). Browsers assume sRGB; an Adobe RGB file looks dull in them. (a) is wrong: size affects loading, not colour. (c) is wrong: the browser is behaving normally. (d) is wrong: an unsaved photo would not appear at all."
+        "explanation": "Correct: (b). Data label is the term for: Text on a chart showing the exact value of a bar, point, or slice. (a) Average summary means A pivot calculation that averages a value per group; group averages must not be averaged again. (c) Population means The whole group a study wants to describe, such as all customers of a shop. (d) Causation means A relationship where one thing actually produces a change in another."
       },
       {
         "module": 8,
-        "q": "What is the best file format to keep as the master with all layers?",
+        "q": "Which of the following is TRUE about Cherry-picking?",
         "choices": [
-          "JPEG",
-          "PSD",
-          "PNG",
-          "GIF"
+          "The rows still shown after a filter is applied; hidden rows remain in the data.",
+          "Selecting only the data that supports a claim while hiding data that does not.",
+          "Viewing the individual records behind one pivot total to inspect what makes it up.",
+          "The field placed in a pivot’s rows area, defining the main groups down the side of the summary."
         ],
         "answer": 1,
-        "explanation": "Correct: (b). PSD keeps every layer for future editing. (a) is wrong: JPEG flattens and loses quality. (c) is wrong: PNG flattens the image (though it keeps transparency). (d) is wrong: GIF is an old format with limited colours."
+        "explanation": "Correct: (b). Cherry-picking: Selecting only the data that supports a claim while hiding data that does not. (a) describes Visible rows, not Cherry-picking. (c) describes Drill down, not Cherry-picking. (d) describes Row field, not Cherry-picking."
       },
       {
         "module": 8,
-        "q": "In the histogram, a photo bunched to the left is:",
+        "q": "A student is asked to define “Visual distortion” on a test. Which answer is correct?",
         "choices": [
-          "Overexposed",
-          "Underexposed",
-          "Perfectly exposed",
-          "Too sharp"
+          "A chart that compares amounts across categories using rectangles whose lengths represent values.",
+          "One of the values dividing sorted data into four equal parts; the middle quartile is the median.",
+          "Any design choice, such as 3D effects or a cut axis, that makes values look different from their true size.",
+          "The value a metric is aiming for, shown beside the actual value so progress can be judged."
         ],
-        "answer": 1,
-        "explanation": "Correct: (b). Tones bunched left mean dark shadows — underexposed. (a) is wrong: overexposed bunches to the right. (c) is wrong: a healthy photo spreads across the graph. (d) is wrong: sharpness is not shown by the histogram."
+        "answer": 2,
+        "explanation": "Correct: (c). Visual distortion means: Any design choice, such as 3D effects or a cut axis, that makes values look different from their true size. (a) is the definition of Bar chart, not of Visual distortion. (b) is the definition of Quartile, not of Visual distortion. (d) is the definition of Target, not of Visual distortion."
       },
       {
         "module": 8,
-        "q": "Why work retouching on a duplicate layer?",
+        "q": "During a review, a classmate describes something as: “The value a metric is aiming for, shown beside the actual value so progress can be judged.” Which term are they describing?",
         "choices": [
-          "It makes the file smaller",
-          "So the original pixels stay safe and any change can be undone",
-          "It is faster",
-          "It is required by law"
+          "Truncated axis",
+          "Visual distortion",
+          "Target",
+          "Calculated field"
         ],
-        "answer": 1,
-        "explanation": "Correct: (b). Non-destructive editing keeps the original intact. (a) is wrong: a duplicate layer makes the file bigger. (c) is wrong: it is not about speed. (d) is wrong: there is no such law."
+        "answer": 2,
+        "explanation": "Correct: (c). Target is the term for: The value a metric is aiming for, shown beside the actual value so progress can be judged. (a) Truncated axis means An axis that does not start at zero, which can exaggerate small differences in bar charts. (b) Visual distortion means Any design choice, such as 3D effects or a cut axis, that makes values look different from their true size. (d) Calculated field means A custom formula added inside a pivot table to derive a new value from existing fields."
       },
       {
         "module": 8,
-        "q": "What does File > Export > Export As show you that File > Save As does not?",
+        "q": "Which of the following is TRUE about Headline number?",
         "choices": [
-          "The layers",
-          "The exported file size and a quality comparison for web delivery",
-          "The colour profile",
-          "The history"
+          "The overall total across all groups in a pivot table, used to check the pivot against the source data.",
+          "The single most important figure in a report, placed first and largest.",
+          "A sample chosen so every member of the population has an equal chance of being picked.",
+          "The meaningful pattern in numbers that a dashboard is meant to reveal."
         ],
         "answer": 1,
-        "explanation": "Correct: (b). Export As previews file size and quality for web output. (a) is wrong: layers are in the Layers panel. (c) is wrong: the profile can be seen elsewhere. (d) is wrong: history is in the History panel."
+        "explanation": "Correct: (b). Headline number: The single most important figure in a report, placed first and largest. (a) describes Grand total, not Headline number. (c) describes Random sample, not Headline number. (d) describes Signal, not Headline number."
+      },
+      {
+        "module": 8,
+        "q": "Capstone scenario: Sam sorts only the “sales” column of a table, leaving names and dates in place. What has gone wrong?",
+        "choices": [
+          "Nothing — sorting one column is standard",
+          "Records are torn apart: sales values now sit beside the wrong names and dates",
+          "The table is now filtered",
+          "The header row moved to the bottom"
+        ],
+        "answer": 1,
+        "explanation": "Correct: (b). Sorting must move whole records together; sorting one column alone mismatches every row. (a) is wrong: this is the classic sorting disaster. (c) is wrong: no filter was applied. (d) is wrong: the header is not the issue — the records are scrambled."
+      },
+      {
+        "module": 8,
+        "q": "Capstone scenario: An advert claims “complaints down 50%!” — from 2 complaints to 1. What is the problem?",
+        "choices": [
+          "The percentage is calculated incorrectly",
+          "The percentage hides a tiny base: a change of one complaint is being dressed as a dramatic fall",
+          "Percentages should never be used",
+          "Complaints cannot be counted"
+        ],
+        "answer": 1,
+        "explanation": "Correct: (b). 2 to 1 is indeed 50%, but the base rate makes it meaningless as evidence. (a) is wrong: the arithmetic is correct; the framing misleads. (c) is wrong: percentages are fine with honest bases. (d) is wrong: complaints are countable — the issue is the tiny count."
+      },
+      {
+        "module": 9,
+        "q": "A student is asked to define “Index” on a test. Which answer is correct?",
+        "choices": [
+          "A popular, beginner-friendly programming language widely used for data analysis.",
+          "The row labels of a DataFrame, used to identify and align records.",
+          "A systematic slant in data or analysis that treats some groups unfairly.",
+          "One column of a DataFrame, holding a single variable’s values."
+        ],
+        "answer": 1,
+        "explanation": "Correct: (b). Index means: The row labels of a DataFrame, used to identify and align records. (a) is the definition of Python, not of Index. (c) is the definition of Bias (data), not of Index. (d) is the definition of Series, not of Index."
+      },
+      {
+        "module": 9,
+        "q": "During a review, a classmate describes something as: “The exact spelling and punctuation rules a programming language requires.” Which term are they describing?",
+        "choices": [
+          "Boolean filter",
+          "Syntax",
+          "Sensitive data",
+          "read_csv"
+        ],
+        "answer": 1,
+        "explanation": "Correct: (b). Syntax is the term for: The exact spelling and punctuation rules a programming language requires. (a) Boolean filter means Selecting rows by a true-or-false condition, such as df[df[\"sales\"]>100]. (c) Sensitive data means Personal data needing extra protection, such as health, financial, or location information. (d) read_csv means The pandas function that loads a CSV file into a DataFrame."
+      },
+      {
+        "module": 9,
+        "q": "Which of the following is TRUE about Personal data?",
+        "choices": [
+          "What a program produces when run, such as a printed table or a saved chart.",
+          "A reusable collection of code, such as pandas, that adds ready-made tools to a language.",
+          "Information relating to an identifiable person, such as a name, email address, or location.",
+          "An interactive document mixing code, output, and notes, commonly used for exploratory analysis."
+        ],
+        "answer": 2,
+        "explanation": "Correct: (c). Personal data: Information relating to an identifiable person, such as a name, email address, or location. (a) describes Output, not Personal data. (b) describes Library, not Personal data. (d) describes Notebook, not Personal data."
+      },
+      {
+        "module": 9,
+        "q": "A student is asked to define “Re-identification” on a test. Which answer is correct?",
+        "choices": [
+          "The property that running the same script on the same data gives the same result every time.",
+          "Working out who a person is from supposedly anonymous data by combining details.",
+          "Using data only for the purpose it was collected for, not for unrelated new purposes.",
+          "A person’s clear agreement to a specific use of their data, given with understanding of that use."
+        ],
+        "answer": 1,
+        "explanation": "Correct: (b). Re-identification means: Working out who a person is from supposedly anonymous data by combining details. (a) is the definition of Reproducibility, not of Re-identification. (c) is the definition of Purpose limitation, not of Re-identification. (d) is the definition of Consent, not of Re-identification."
+      },
+      {
+        "module": 9,
+        "q": "During a review, a classmate describes something as: “An incident where personal data is accessed, copied, or exposed without authorisation.” Which term are they describing?",
+        "choices": [
+          "Retention",
+          "Library",
+          "groupby",
+          "Data breach"
+        ],
+        "answer": 3,
+        "explanation": "Correct: (d). Data breach is the term for: An incident where personal data is accessed, copied, or exposed without authorisation. (a) Retention means How long data is kept before deletion; responsible practice keeps it only as long as the purpose requires. (b) Library means A reusable collection of code, such as pandas, that adds ready-made tools to a language. (c) groupby means The pandas operation that groups rows by a category so each group can be summarised, like a pivot table."
+      },
+      {
+        "module": 9,
+        "q": "Practice-exam check: which of the following is TRUE about Data subject?",
+        "choices": [
+          "A person’s clear agreement to a specific use of their data, given with understanding of that use.",
+          "Stating openly what data was used, how it was analysed, and what its limits are.",
+          "The exact spelling and punctuation rules a programming language requires.",
+          "The person personal data is about, who holds rights over how it is used."
+        ],
+        "answer": 3,
+        "explanation": "Correct: (d). Data subject: The person personal data is about, who holds rights over how it is used. (a) describes Consent, not Data subject. (b) describes Transparency, not Data subject. (c) describes Syntax, not Data subject."
+      },
+      {
+        "module": 9,
+        "q": "Practice-exam check: a student is asked to define “Series” on a test. Which answer is correct?",
+        "choices": [
+          "A saved file of code instructions that can be run repeatedly to perform the same analysis.",
+          "Using data fairly and responsibly, beyond merely obeying the law.",
+          "Protecting personal information by controlling how it is collected, stored, accessed, shared, and deleted.",
+          "One column of a DataFrame, holding a single variable’s values."
+        ],
+        "answer": 3,
+        "explanation": "Correct: (d). Series means: One column of a DataFrame, holding a single variable’s values. (a) is the definition of Script, not of Series. (b) is the definition of Data ethics, not of Series. (c) is the definition of Data privacy, not of Series."
+      },
+      {
+        "module": 9,
+        "q": "During a review, a classmate describes something as: “Selecting rows by a true-or-false condition, such as df[df[\"sales\"]>100].” Which term are they describing?",
+        "choices": [
+          "Sensitive data",
+          "Reproducibility",
+          "Data minimisation",
+          "Boolean filter"
+        ],
+        "answer": 3,
+        "explanation": "Correct: (d). Boolean filter is the term for: Selecting rows by a true-or-false condition, such as df[df[\"sales\"]>100]. (a) Sensitive data means Personal data needing extra protection, such as health, financial, or location information. (b) Reproducibility means The property that running the same script on the same data gives the same result every time. (c) Data minimisation means Collecting only the data a stated purpose actually needs."
+      },
+      {
+        "module": 9,
+        "q": "Which of the following is TRUE about Notebook?",
+        "choices": [
+          "A popular, beginner-friendly programming language widely used for data analysis.",
+          "Information relating to an identifiable person, such as a name, email address, or location.",
+          "A systematic slant in data or analysis that treats some groups unfairly.",
+          "An interactive document mixing code, output, and notes, commonly used for exploratory analysis."
+        ],
+        "answer": 3,
+        "explanation": "Correct: (d). Notebook: An interactive document mixing code, output, and notes, commonly used for exploratory analysis. (a) describes Python, not Notebook. (b) describes Personal data, not Notebook. (c) describes Bias (data), not Notebook."
+      },
+      {
+        "module": 9,
+        "q": "A student is asked to define “Data privacy” on a test. Which answer is correct?",
+        "choices": [
+          "A reusable collection of code, such as pandas, that adds ready-made tools to a language.",
+          "A person’s clear agreement to a specific use of their data, given with understanding of that use.",
+          "The exact spelling and punctuation rules a programming language requires.",
+          "Protecting personal information by controlling how it is collected, stored, accessed, shared, and deleted."
+        ],
+        "answer": 3,
+        "explanation": "Correct: (d). Data privacy means: Protecting personal information by controlling how it is collected, stored, accessed, shared, and deleted. (a) is the definition of Library, not of Data privacy. (b) is the definition of Consent, not of Data privacy. (c) is the definition of Syntax, not of Data privacy."
+      },
+      {
+        "module": 9,
+        "q": "Capstone scenario: A script runs df.groupby(\"region\")[\"sales\"].sum() on data where region contains both “North” and “north”. What happens?",
+        "choices": [
+          "pandas merges them automatically",
+          "They form two separate groups, splitting the North total",
+          "The script crashes",
+          "Only the first group is kept"
+        ],
+        "answer": 1,
+        "explanation": "Correct: (b). Grouping treats different spellings as different categories, so the total splits. (a) is wrong: pandas does not guess that spellings match. (c) is wrong: the script runs fine — the result is silently wrong. (d) is wrong: both groups appear in the output."
+      },
+      {
+        "module": 9,
+        "q": "Capstone scenario: A satisfaction survey collects full dates of birth “because the form template had the field”, though age is never analysed. Which principle does this break?",
+        "choices": [
+          "Aggregation",
+          "Data minimisation",
+          "Transparency",
+          "Retention"
+        ],
+        "answer": 1,
+        "explanation": "Correct: (b). Collecting data the purpose does not need breaks data minimisation and adds needless risk. (a) is wrong: aggregation concerns sharing summaries. (c) is wrong: transparency is about stating methods openly. (d) is wrong: retention is about how long data is kept, not whether it should exist."
       }
     ]
   },
-  "acp-premiere": {
-    "title": "Adobe Certified Professional Premiere Pro Practice Exam",
+  "cloud-ai-automation": {
+    "title": "Cloud, AI & Automation Practice Exam",
     "minutes": 50,
     "passPercent": 70,
-    "coverage": "40 original questions in the real exam's style, covering the Premiere Pro domains: working in the video industry, project setup and interface, organising projects, creating and modifying visual elements, and publishing digital media. Practice benchmark only: the real ACP Premiere Pro exam is 50 minutes and passes at 700/1000 scaled, and it includes live in-app tasks inside real Premiere Pro that this text-only practice exam cannot replicate — so the 70% used here is a practice benchmark only, never the real pass mark. This course states no verified question count for the real exam.",
+    "coverage": "40 original questions spanning cloud models and services, storage, sync and backup, virtualization, identity and access, AI tools and prompting, automation workflows, and security, privacy, and cost control. Practice benchmark only: this course sets the pass mark at 70% so you can measure readiness; passing it certifies no one.",
     "questions": [
       {
-        "module": 9,
-        "q": "You create a sequence manually and set it to 720p, but your clips are 1080p. What happens?",
+        "module": 10,
+        "q": "A student is asked to define “Availability” on a test. Which answer is correct?",
         "choices": [
-          "Nothing — Premiere Pro upscales automatically",
-          "The 1080p clips are scaled down to 720p and lose detail",
-          "The clips refuse to import",
-          "The audio disappears"
-        ],
-        "answer": 1,
-        "explanation": "Correct: (b). A sequence set to 720p scales 1080p clips down, losing detail. (a) is wrong: upscaling is the reverse, and it does not add detail. (c) is wrong: clips import regardless of sequence settings. (d) is wrong: audio is unaffected by frame size."
-      },
-      {
-        "module": 9,
-        "q": "You delete a clip from the middle of a timeline and want the rest to close the gap automatically. Which edit does that?",
-        "choices": [
-          "Rolling edit",
-          "Ripple edit",
-          "Slip edit",
-          "Slide edit"
-        ],
-        "answer": 1,
-        "explanation": "Correct: (b). A ripple edit trims and shifts everything after it, closing the gap. (a) is wrong: a rolling edit moves the cut point between two clips. (c) is wrong: a slip edit moves footage inside a clip. (d) is wrong: a slide edit moves a clip along the timeline."
-      },
-      {
-        "module": 9,
-        "q": "In the Source monitor you press I at 00:10 and O at 00:15. What happens when you drag to the timeline?",
-        "choices": [
-          "The whole clip is added",
-          "Only the 5 seconds between the marks is added",
-          "The clip is deleted",
-          "The audio is removed"
-        ],
-        "answer": 1,
-        "explanation": "Correct: (b). I and O mark the in and out points, so only that part lands on the timeline. (a) is wrong: the whole clip is added only if no marks are set. (c) is wrong: marking never deletes. (d) is wrong: audio comes with the clip unless unlinked."
-      },
-      {
-        "module": 9,
-        "q": "A voiceover peaks at -3 dB and the music peaks at -20 dB. What is wrong?",
-        "choices": [
-          "The music is too loud",
-          "The voiceover is too hot — it should peak around -12 to -6 dB",
-          "The voiceover is too quiet",
-          "Nothing is wrong"
-        ],
-        "answer": 1,
-        "explanation": "Correct: (b). Dialogue at -3 dB is close to clipping; it should peak around -12 to -6 dB. (a) is wrong: the music at -20 dB is quiet, not loud. (c) is wrong: -3 dB is loud, not quiet. (d) is wrong: -3 dB leaves almost no headroom."
-      },
-      {
-        "module": 9,
-        "q": "Music plays at full volume under narration and the words are hard to hear. Which Essential Sound feature fixes it?",
-        "choices": [
-          "Loudness auto-match",
-          "Ducking",
-          "Noise reduction",
-          "Reverb"
-        ],
-        "answer": 1,
-        "explanation": "Correct: (b). Ducking automatically lowers music under dialogue. (a) is wrong: loudness auto-match sets dialogue levels. (c) is wrong: noise reduction removes hiss. (d) is wrong: reverb adds echo."
-      },
-      {
-        "module": 9,
-        "q": "You move a video file to a new folder after importing it into Premiere Pro. What does the project show?",
-        "choices": [
-          "Nothing changes",
-          "Media Offline until you relink it",
-          "The project deletes itself",
-          "The clip is automatically re-imported"
-        ],
-        "answer": 1,
-        "explanation": "Correct: (b). Premiere Pro links by file path, so moving a file breaks the link. (a) is wrong: the link breaks. (c) is wrong: the project is not deleted. (d) is wrong: relinking is manual."
-      },
-      {
-        "module": 9,
-        "q": "You need to split one long clip into three parts on the timeline. Which tool do you use?",
-        "choices": [
-          "Selection tool (V)",
-          "Razor tool (C)",
-          "Type tool (T)",
-          "Hand tool (H)"
-        ],
-        "answer": 1,
-        "explanation": "Correct: (b). The Razor tool (C) cuts a clip where you click. (a) is wrong: the Selection tool moves and trims clips. (c) is wrong: the Type tool adds text. (d) is wrong: the Hand tool moves around the canvas."
-      },
-      {
-        "module": 9,
-        "q": "A name title flashes on screen for half a second. Why can nobody read it?",
-        "choices": [
-          "The text is too big",
-          "It is on screen too briefly — a lower third needs at least 3 seconds",
-          "The text is the wrong colour",
-          "The video is too long"
-        ],
-        "answer": 1,
-        "explanation": "Correct: (b). A lower third needs at least 3 seconds for a viewer to read it. (a) is wrong: big text is easier to read. (c) is wrong: colour is a separate issue. (d) is wrong: video length does not affect a single title's readability."
-      },
-      {
-        "module": 9,
-        "q": "What does a rolling edit do?",
-        "choices": [
-          "Trims a clip and closes the gap",
-          "Moves the cut point between two clips; one gets longer as the other gets shorter",
-          "Moves the footage inside a clip",
-          "Deletes a clip"
-        ],
-        "answer": 1,
-        "explanation": "Correct: (b). A rolling edit shifts the cut point while the total length stays the same. (a) is wrong: that is a ripple edit. (c) is wrong: that is a slip edit. (d) is wrong: deleting is the Delete key."
-      },
-      {
-        "module": 9,
-        "q": "What does a slip edit do?",
-        "choices": [
-          "Moves the footage inside a clip without moving the clip on the timeline",
-          "Moves the cut point between two clips",
-          "Trims a clip and closes the gap",
-          "Moves a clip along the timeline"
+          "How reliably a service is up and reachable when users need it.",
+          "The core of an operating system that manages hardware and running programs; containers share the host’s kernel.",
+          "Cloud infrastructure owned by a provider and shared among many customers.",
+          "A hypervisor running directly on physical hardware, typical in data centres."
         ],
         "answer": 0,
-        "explanation": "Correct: (a). A slip slides the source footage inside the clip's fixed position. (b) is wrong: that is a rolling edit. (c) is wrong: that is a ripple edit. (d) is wrong: that is a slide edit."
+        "explanation": "Correct: (a). Availability means: How reliably a service is up and reachable when users need it. (b) is the definition of Kernel, not of Availability. (c) is the definition of Public cloud, not of Availability. (d) is the definition of Type 1 hypervisor, not of Availability."
       },
       {
-        "module": 9,
-        "q": "What is the difference between Insert and Overwrite?",
+        "module": 10,
+        "q": "During a review, a classmate describes something as: “One customer of a shared cloud service, whose data and resources are kept separate from others.” Which term are they describing?",
         "choices": [
-          "Insert pushes everything after it along; Overwrite replaces what is there",
-          "Insert replaces; Overwrite pushes",
-          "There is no difference",
-          "Insert only works for audio"
+          "IaaS",
+          "Consolidation",
+          "Tenant",
+          "Storage quota"
+        ],
+        "answer": 2,
+        "explanation": "Correct: (c). Tenant is the term for: One customer of a shared cloud service, whose data and resources are kept separate from others. (a) IaaS means Infrastructure as a Service: renting virtual servers, storage, and networking that you configure and manage. (b) Consolidation means Running many virtual machines on fewer physical servers to save hardware and power. (d) Storage quota means The maximum amount of cloud storage an account may use under its plan."
+      },
+      {
+        "module": 10,
+        "q": "Which of the following is TRUE about Public cloud?",
+        "choices": [
+          "A point-in-time copy of a system or volume that can be restored to that moment.",
+          "The company that owns and operates cloud infrastructure and rents services to customers.",
+          "Cloud infrastructure owned by a provider and shared among many customers.",
+          "The delay between sending a request and receiving a response over a network."
+        ],
+        "answer": 2,
+        "explanation": "Correct: (c). Public cloud: Cloud infrastructure owned by a provider and shared among many customers. (a) describes Snapshot, not Public cloud. (b) describes Provider, not Public cloud. (d) describes Latency, not Public cloud."
+      },
+      {
+        "module": 10,
+        "q": "A student is asked to define “Virtual machine (IaaS)” on a test. Which answer is correct?",
+        "choices": [
+          "How much of the stack the provider manages: IaaS, PaaS, or SaaS.",
+          "A software-defined computer rented from a provider, running its own operating system on shared hardware.",
+          "The software environment that executes application code, managed by the provider in PaaS.",
+          "Keeping files on a provider’s servers, accessible from your devices over the internet."
+        ],
+        "answer": 1,
+        "explanation": "Correct: (b). Virtual machine (IaaS) means: A software-defined computer rented from a provider, running its own operating system on shared hardware. (a) is the definition of Service model, not of Virtual machine (IaaS). (c) is the definition of Runtime, not of Virtual machine (IaaS). (d) is the definition of Cloud storage, not of Virtual machine (IaaS)."
+      },
+      {
+        "module": 10,
+        "q": "During a review, a classmate describes something as: “The software environment that executes application code, managed by the provider in PaaS.” Which term are they describing?",
+        "choices": [
+          "Provisioning",
+          "Runtime",
+          "3-2-1 rule",
+          "Deployment model"
+        ],
+        "answer": 1,
+        "explanation": "Correct: (b). Runtime is the term for: The software environment that executes application code, managed by the provider in PaaS. (a) Provisioning means Setting up a cloud resource, such as a server or storage, ready for use. (c) 3-2-1 rule means A backup guideline: three copies, on two different media, with one copy off site. (d) Deployment model means How cloud infrastructure is owned and shared: public, private, or hybrid."
+      },
+      {
+        "module": 10,
+        "q": "Which of the following is TRUE about Cloud storage?",
+        "choices": [
+          "Scrambling backup data so it can only be read with the correct key, protecting it if stolen.",
+          "A saved state of a virtual machine that it can be rolled back to; not a substitute for backup.",
+          "Keeping files on a provider’s servers, accessible from your devices over the internet.",
+          "The ability to open synced files without a connection, using copies stored on the device."
+        ],
+        "answer": 2,
+        "explanation": "Correct: (c). Cloud storage: Keeping files on a provider’s servers, accessible from your devices over the internet. (a) describes Encryption (backup), not Cloud storage. (b) describes Snapshot (VM), not Cloud storage. (d) describes Offline access, not Cloud storage."
+      },
+      {
+        "module": 10,
+        "q": "Practice-exam check: a student is asked to define “Version history” on a test. Which answer is correct?",
+        "choices": [
+          "Physical or logical separation between a backup and the main system, so one attack cannot reach both.",
+          "Stored earlier versions of a file that can be viewed or restored within a retention window.",
+          "Automatically copying changes between devices and cloud storage so all copies match.",
+          "Keeping virtual machines or containers separated so one cannot affect another."
+        ],
+        "answer": 1,
+        "explanation": "Correct: (b). Version history means: Stored earlier versions of a file that can be viewed or restored within a retention window. (a) is the definition of Air gap, not of Version history. (c) is the definition of Sync, not of Version history. (d) is the definition of Isolation, not of Version history."
+      },
+      {
+        "module": 10,
+        "q": "During a review, a classmate describes something as: “The ability to open synced files without a connection, using copies stored on the device.” Which term are they describing?",
+        "choices": [
+          "Resource allocation",
+          "Offline access",
+          "Image",
+          "Type 2 hypervisor"
+        ],
+        "answer": 1,
+        "explanation": "Correct: (b). Offline access is the term for: The ability to open synced files without a connection, using copies stored on the device. (a) Resource allocation means Dividing a host’s processor, memory, and storage among its virtual machines. (c) Image means A saved template of a machine or container used to create new instances quickly. (d) Type 2 hypervisor means A hypervisor running as an application on a desktop operating system."
+      },
+      {
+        "module": 10,
+        "q": "Which of the following is TRUE about Link expiry?",
+        "choices": [
+          "A hypervisor running as an application on a desktop operating system.",
+          "A setting that makes a sharing link stop working after a chosen time.",
+          "Running many virtual machines on fewer physical servers to save hardware and power.",
+          "Software as a Service: finished software used over the internet, fully run by the provider."
+        ],
+        "answer": 1,
+        "explanation": "Correct: (b). Link expiry: A setting that makes a sharing link stop working after a chosen time. (a) describes Type 2 hypervisor, not Link expiry. (c) describes Consolidation, not Link expiry. (d) describes SaaS, not Link expiry."
+      },
+      {
+        "module": 10,
+        "q": "A student is asked to define “Restore” on a test. Which answer is correct?",
+        "choices": [
+          "Dependence on one provider’s tools and formats that makes switching providers difficult.",
+          "The delay between sending a request and receiving a response over a network.",
+          "Copying backed-up data back into place after loss, making it usable again.",
+          "An isolated environment for running untrusted or experimental software safely."
+        ],
+        "answer": 2,
+        "explanation": "Correct: (c). Restore means: Copying backed-up data back into place after loss, making it usable again. (a) is the definition of Vendor lock-in, not of Restore. (b) is the definition of Latency, not of Restore. (d) is the definition of Sandbox, not of Restore."
+      },
+      {
+        "module": 10,
+        "q": "During a review, a classmate describes something as: “A backup copying data changed since the last full backup; restoring needs the full plus the latest differential.” Which term are they describing?",
+        "choices": [
+          "Differential backup",
+          "Provisioning",
+          "Type 2 hypervisor",
+          "IaaS"
         ],
         "answer": 0,
-        "explanation": "Correct: (a). Insert (comma) shifts downstream clips; Overwrite (period) replaces. (b) is wrong: that is backwards. (c) is wrong: the difference is tested. (d) is wrong: both work for video and audio."
+        "explanation": "Correct: (a). Differential backup is the term for: A backup copying data changed since the last full backup; restoring needs the full plus the latest differential. (b) Provisioning means Setting up a cloud resource, such as a server or storage, ready for use. (c) Type 2 hypervisor means A hypervisor running as an application on a desktop operating system. (d) IaaS means Infrastructure as a Service: renting virtual servers, storage, and networking that you configure and manage."
       },
       {
-        "module": 9,
-        "q": "What is the playhead?",
+        "module": 10,
+        "q": "Which of the following is TRUE about Recovery time?",
         "choices": [
-          "The first clip on the timeline",
-          "The vertical line on the timeline showing the current frame",
-          "The audio meter",
-          "The export button"
-        ],
-        "answer": 1,
-        "explanation": "Correct: (b). The playhead marks the current frame. (a) is wrong: the first clip is just a clip. (c) is wrong: audio meters show levels. (d) is wrong: exporting is File > Export > Media."
-      },
-      {
-        "module": 9,
-        "q": "What are markers for?",
-        "choices": [
-          "Exporting the video",
-          "Flagging moments on the timeline, such as a beat change or a mistake to fix",
-          "Adding transitions",
-          "Changing the frame rate"
-        ],
-        "answer": 1,
-        "explanation": "Correct: (b). Markers (M) flag moments with optional notes. (a) is wrong: exporting is a separate step. (c) is wrong: transitions are in the Effects panel. (d) is wrong: frame rate is a sequence setting."
-      },
-      {
-        "module": 9,
-        "q": "What is clipping in audio?",
-        "choices": [
-          "Cutting a clip shorter",
-          "Distortion when the level hits 0 dB; it cannot be fixed afterwards",
-          "A type of transition",
-          "A file format"
-        ],
-        "answer": 1,
-        "explanation": "Correct: (b). Clipping is distortion at 0 dB and is permanent. (a) is wrong: cutting a clip shorter is trimming. (c) is wrong: transitions join video clips. (d) is wrong: audio formats are WAV, MP3, AAC."
-      },
-      {
-        "module": 9,
-        "q": "What does the Essential Sound panel tag clips as?",
-        "choices": [
-          "Good or bad",
-          "Dialogue, Music, Sound Effects, or Ambience",
-          "Loud or quiet",
-          "Stereo or mono"
-        ],
-        "answer": 1,
-        "explanation": "Correct: (b). Tagging unlocks presets such as loudness and ducking. (a) is wrong: quality is judged by listening. (c) is wrong: loudness is a level, not a tag. (d) is wrong: stereo/mono is a channel setting."
-      },
-      {
-        "module": 9,
-        "q": "Why cut on the action?",
-        "choices": [
-          "It is faster",
-          "The viewer's eye follows the movement instead of noticing the cut",
-          "It saves disk space",
-          "It is required by law"
-        ],
-        "answer": 1,
-        "explanation": "Correct: (b). Cutting mid-movement hides the cut. (a) is wrong: speed is not the reason. (c) is wrong: cutting does not save disk space. (d) is wrong: there is no such law."
-      },
-      {
-        "module": 9,
-        "q": "What are safe margins for?",
-        "choices": [
-          "Keeping titles and important action inside the frame so nothing is cut off on a TV or phone",
-          "Saving disk space",
-          "Making the video louder",
-          "Exporting faster"
+          "How long restoring takes before the data or system is usable again.",
+          "Stored earlier versions of a file that can be viewed or restored within a retention window.",
+          "The limited time deleted cloud files remain recoverable before permanent removal.",
+          "Increasing or decreasing capacity to match demand, handled automatically in many PaaS and SaaS offerings."
         ],
         "answer": 0,
-        "explanation": "Correct: (a). Safe margins show the area guaranteed visible on all screens. (b) is wrong: margins do not affect disk space. (c) is wrong: loudness is an audio setting. (d) is wrong: margins do not affect export speed."
-      },
-      {
-        "module": 9,
-        "q": "What is a cross dissolve?",
-        "choices": [
-          "A hard cut",
-          "A gentle blend between two clips",
-          "A black screen",
-          "A title effect"
-        ],
-        "answer": 1,
-        "explanation": "Correct: (b). A cross dissolve blends one clip into the next. (a) is wrong: a hard cut is an instant change. (c) is wrong: a black screen is a dip to black. (d) is wrong: titles are made with the Type tool."
-      },
-      {
-        "module": 9,
-        "q": "What does snapping (S) do on the timeline?",
-        "choices": [
-          "Deletes clips",
-          "Makes clip edges and the playhead snap together for precise placement",
-          "Locks the timeline",
-          "Exports the video"
-        ],
-        "answer": 1,
-        "explanation": "Correct: (b). Snapping aligns edges and the playhead. (a) is wrong: deleting is the Delete key. (c) is wrong: locking is the track lock. (d) is wrong: exporting is File > Export > Media."
-      },
-      {
-        "module": 9,
-        "q": "Audio recorded separately drifts out of sync over a long clip. What is the likely cause?",
-        "choices": [
-          "The volume is too low",
-          "The frame rates do not match",
-          "The clip is too short",
-          "The music is too loud"
-        ],
-        "answer": 1,
-        "explanation": "Correct: (b). Mismatched frame rates cause drift over time. (a) is wrong: volume does not affect sync. (c) is wrong: a short clip would not drift noticeably. (d) is wrong: music loudness does not affect sync."
+        "explanation": "Correct: (a). Recovery time: How long restoring takes before the data or system is usable again. (b) describes Version history, not Recovery time. (c) describes Trash / recycle period, not Recovery time. (d) describes Scaling, not Recovery time."
       },
       {
         "module": 10,
-        "q": "You apply a teal-and-orange Look to a shot with a strong blue colour cast. What is the result?",
+        "q": "A student is asked to define “Snapshot” on a test. Which answer is correct?",
         "choices": [
-          "A perfectly graded shot",
-          "A stylish blue colour cast — you must correct before you grade",
-          "A black-and-white shot",
-          "No change at all"
-        ],
-        "answer": 1,
-        "explanation": "Correct: (b). Grading an uncorrected shot bakes the cast into the style. (a) is wrong: the cast is still there. (c) is wrong: a Look does not remove colour. (d) is wrong: the Look changes the colours, just badly."
-      },
-      {
-        "module": 10,
-        "q": "A shot's Waveform shows the trace crushed against the top of the scope. What does this mean?",
-        "choices": [
-          "The shot is too dark",
-          "The highlights are clipped — overexposed",
-          "The colours are wrong",
-          "The audio is too loud"
-        ],
-        "answer": 1,
-        "explanation": "Correct: (b). A trace crushed against the top means blown-out highlights. (a) is wrong: too dark would crush against the bottom. (c) is wrong: colour is judged on the Vectorscope. (d) is wrong: the Waveform is a video scope, not audio."
-      },
-      {
-        "module": 10,
-        "q": "You need the smallest file that still looks good for YouTube. Which bitrate mode do you choose?",
-        "choices": [
-          "CBR at a low bitrate",
-          "VBR 2-pass",
-          "Uncompressed",
-          "VBR 1-pass at maximum bitrate"
-        ],
-        "answer": 1,
-        "explanation": "Correct: (b). VBR 2-pass gives the best quality at a given file size. (a) is wrong: CBR at a low bitrate wastes quality on simple scenes. (c) is wrong: uncompressed files are enormous. (d) is wrong: maximum bitrate makes the file large, not small."
-      },
-      {
-        "module": 10,
-        "q": "A client cannot play the ProRes master you sent them. What should you send instead?",
-        "choices": [
-          "A bigger ProRes file",
-          "H.264 in MP4",
-          "Uncompressed AVI",
-          "A GIF"
-        ],
-        "answer": 1,
-        "explanation": "Correct: (b). H.264 in MP4 plays everywhere. (a) is wrong: a bigger ProRes file still will not play. (c) is wrong: uncompressed AVI is enormous. (d) is wrong: GIF is for short looping images."
-      },
-      {
-        "module": 10,
-        "q": "You want a title to fade in over 2 seconds. What do you set in Effect Controls?",
-        "choices": [
-          "A transition",
-          "Keyframes on Opacity — 0% at the start, 100% two seconds later",
-          "A new sequence",
-          "A faster frame rate"
-        ],
-        "answer": 1,
-        "explanation": "Correct: (b). Keyframes animate Opacity from 0% to 100% over the two seconds. (a) is wrong: a transition joins two clips. (c) is wrong: a new sequence is a new timeline. (d) is wrong: frame rate affects motion smoothness, not fades."
-      },
-      {
-        "module": 10,
-        "q": "Handheld footage is shaky. After Warp Stabilizer, the edges look wobbly. What is the trade-off?",
-        "choices": [
-          "Warp Stabilizer sharpens the image",
-          "It smooths the shake but crops the edges and can look wobbly if the shake is extreme",
-          "It removes the audio",
-          "It changes the frame rate"
-        ],
-        "answer": 1,
-        "explanation": "Correct: (b). Stabilising smooths motion at the cost of a slight crop and possible wobble. (a) is wrong: sharpening is a different effect. (c) is wrong: audio is unaffected. (d) is wrong: frame rate is a sequence setting."
-      },
-      {
-        "module": 10,
-        "q": "Log footage looks flat and grey. What converts it to a normal look?",
-        "choices": [
-          "A LUT (Look-Up Table)",
-          "An audio effect",
-          "A transition",
-          "A new codec"
+          "A point-in-time copy of a system or volume that can be restored to that moment.",
+          "One customer of a shared cloud service, whose data and resources are kept separate from others.",
+          "The delay between sending a request and receiving a response over a network.",
+          "Actually restoring files from backup to prove the backup works."
         ],
         "answer": 0,
-        "explanation": "Correct: (a). An input LUT maps log footage to a normal look. (b) is wrong: audio effects change sound. (c) is wrong: a transition joins two clips. (d) is wrong: a codec changes how the file is stored, not its look."
+        "explanation": "Correct: (a). Snapshot means: A point-in-time copy of a system or volume that can be restored to that moment. (b) is the definition of Tenant, not of Snapshot. (c) is the definition of Latency, not of Snapshot. (d) is the definition of Restore test, not of Snapshot."
       },
       {
         "module": 10,
-        "q": "You must export three versions of one video — YouTube, Instagram, and a master — while you keep editing. What do you use?",
+        "q": "Practice-exam check: during a review, a classmate describes something as: “A hypervisor running directly on physical hardware, typical in data centres.” Which term are they describing?",
         "choices": [
-          "File > Export > Media three times",
-          "Adobe Media Encoder, which queues the exports",
-          "A faster computer",
-          "Three separate projects"
+          "Backup schedule",
+          "Cloud storage",
+          "Type 1 hypervisor",
+          "Restore"
         ],
-        "answer": 1,
-        "explanation": "Correct: (b). Media Encoder queues exports and renders in the background. (a) is wrong: direct export blocks editing while it renders. (c) is wrong: a faster computer does not queue exports. (d) is wrong: one project can produce many versions."
+        "answer": 2,
+        "explanation": "Correct: (c). Type 1 hypervisor is the term for: A hypervisor running directly on physical hardware, typical in data centres. (a) Backup schedule means The planned times and frequency at which backups run automatically. (b) Cloud storage means Keeping files on a provider’s servers, accessible from your devices over the internet. (d) Restore means Copying backed-up data back into place after loss, making it usable again."
       },
       {
         "module": 10,
-        "q": "Where do you adjust an effect after dragging it onto a clip?",
+        "q": "Practice-exam check: which of the following is TRUE about Container?",
         "choices": [
-          "The Project panel",
-          "The Effect Controls panel",
-          "The Timeline panel",
-          "The Program monitor"
-        ],
-        "answer": 1,
-        "explanation": "Correct: (b). Effect Controls shows the settings of the effects on the selected clip. (a) is wrong: the Project panel holds media. (c) is wrong: the Timeline holds the edit. (d) is wrong: the Program monitor shows the result."
-      },
-      {
-        "module": 10,
-        "q": "What does HSL Secondary do in Lumetri Color?",
-        "choices": [
-          "Changes the frame rate",
-          "Selects one colour and changes only that colour",
-          "Adds a title",
-          "Exports the video"
-        ],
-        "answer": 1,
-        "explanation": "Correct: (b). HSL Secondary isolates a colour — for example, skin — and adjusts only it. (a) is wrong: frame rate is a sequence setting. (c) is wrong: titles are made with the Type tool. (d) is wrong: exporting is File > Export > Media."
-      },
-      {
-        "module": 10,
-        "q": "What is the difference between colour correction and colour grading?",
-        "choices": [
-          "Correction makes shots look natural and consistent; grading adds a creative style on top",
-          "Correction adds style; grading fixes exposure",
-          "There is no difference",
-          "Correction is for audio"
+          "A packaged application with its dependencies, sharing the host operating system’s kernel.",
+          "Copying backed-up data back into place after loss, making it usable again.",
+          "The proportion of time a service is working, often stated as a percentage such as 99.9%.",
+          "Scrambling backup data so it can only be read with the correct key, protecting it if stolen."
         ],
         "answer": 0,
-        "explanation": "Correct: (a). Correction fixes, grading styles — always in that order. (b) is wrong: that is backwards. (c) is wrong: the difference is tested. (d) is wrong: colour work is visual, not audio."
+        "explanation": "Correct: (a). Container: A packaged application with its dependencies, sharing the host operating system’s kernel. (b) describes Restore, not Container. (c) describes Uptime, not Container. (d) describes Encryption (backup), not Container."
       },
       {
         "module": 10,
-        "q": "What does the Vectorscope show?",
+        "q": "A student is asked to define “Virtual hardware” on a test. Which answer is correct?",
         "choices": [
-          "Brightness",
-          "Colour — skin tones should sit along the skin-tone line",
-          "Audio levels",
-          "The number of clips"
-        ],
-        "answer": 1,
-        "explanation": "Correct: (b). The Vectorscope maps colour; a cast leans to one side. (a) is wrong: brightness is the Waveform. (c) is wrong: audio levels are on the audio meters. (d) is wrong: clip count is visible on the timeline."
-      },
-      {
-        "module": 10,
-        "q": "What is speed ramping?",
-        "choices": [
-          "Exporting faster",
-          "Changing a clip's speed over time with keyframes (Time Remapping)",
-          "Playing a clip backwards",
-          "Adding a transition"
-        ],
-        "answer": 1,
-        "explanation": "Correct: (b). Speed ramping slows a moment down, then returns to normal speed. (a) is wrong: export speed is a render setting. (c) is wrong: reverse is a separate speed option. (d) is wrong: transitions join clips."
-      },
-      {
-        "module": 10,
-        "q": "Which preset is a good starting point for a YouTube export?",
-        "choices": [
-          "YouTube 1080p Full HD or Match Source — High bitrate",
-          "ProRes 422",
-          "Uncompressed AVI",
-          "GIF"
+          "The pretend processor, memory, disk, and network devices a guest believes it owns.",
+          "How much of the stack the provider manages: IaaS, PaaS, or SaaS.",
+          "Dividing a host’s processor, memory, and storage among its virtual machines.",
+          "Programs installed on and run by your own computer, working without an internet connection."
         ],
         "answer": 0,
-        "explanation": "Correct: (a). YouTube presets give the right format and settings for the platform. (b) is wrong: ProRes is a master codec, not a YouTube delivery format. (c) is wrong: uncompressed AVI is enormous. (d) is wrong: GIF is for short looping images, not video delivery."
+        "explanation": "Correct: (a). Virtual hardware means: The pretend processor, memory, disk, and network devices a guest believes it owns. (b) is the definition of Service model, not of Virtual hardware. (c) is the definition of Resource allocation, not of Virtual hardware. (d) is the definition of Local software, not of Virtual hardware."
       },
       {
         "module": 10,
-        "q": "What should you check before clicking Export?",
+        "q": "During a review, a classmate describes something as: “An isolated environment for running untrusted or experimental software safely.” Which term are they describing?",
         "choices": [
-          "The weather",
-          "The export range (Entire Sequence vs Work Area), resolution, frame rate, and bitrate",
-          "The printer",
-          "The Wi-Fi password"
+          "Sandbox",
+          "Resource allocation",
+          "Virtual machine (VM)",
+          "Restore"
         ],
-        "answer": 1,
-        "explanation": "Correct: (b). The range, resolution, frame rate, and bitrate decide what actually exports. (a) is wrong: the weather is irrelevant. (c) is wrong: the printer is unrelated. (d) is wrong: Wi-Fi is unrelated."
+        "answer": 0,
+        "explanation": "Correct: (a). Sandbox is the term for: An isolated environment for running untrusted or experimental software safely. (b) Resource allocation means Dividing a host’s processor, memory, and storage among its virtual machines. (c) Virtual machine (VM) means A software-defined computer with virtual hardware, running its own operating system on a physical host. (d) Restore means Copying backed-up data back into place after loss, making it usable again."
       },
       {
         "module": 10,
-        "q": "What is nesting used for?",
+        "q": "Which of the following is TRUE about Provider?",
         "choices": [
-          "Deleting clips",
-          "Grouping clips into one nested sequence so an effect applies to all of them",
-          "Exporting",
-          "Adding audio"
+          "Stored earlier versions of a file that can be viewed or restored within a retention window.",
+          "How long restoring takes before the data or system is usable again.",
+          "The company that owns and operates cloud infrastructure and rents services to customers.",
+          "A backup guideline: three copies, on two different media, with one copy off site."
         ],
-        "answer": 1,
-        "explanation": "Correct: (b). Nesting groups clips so one effect treats them as a single clip. (a) is wrong: deleting is the Delete key. (c) is wrong: exporting is File > Export > Media. (d) is wrong: audio is added on audio tracks."
+        "answer": 2,
+        "explanation": "Correct: (c). Provider: The company that owns and operates cloud infrastructure and rents services to customers. (a) describes Version history, not Provider. (b) describes Recovery time, not Provider. (d) describes 3-2-1 rule, not Provider."
       },
       {
         "module": 10,
-        "q": "Why save an effect as a preset?",
+        "q": "Capstone scenario: A student says their photos are “in the cloud, so they are not on any computer”. What is the correct understanding?",
         "choices": [
-          "It makes the file smaller",
-          "So a look or treatment can be reused on the next clip or project",
-          "It deletes the effect",
-          "It speeds up the computer"
+          "Correct — cloud data floats without hardware",
+          "The photos sit on the provider’s servers in a data centre; the cloud is rented computing, not magic",
+          "The photos exist only on the student’s phone",
+          "Cloud data is stored in satellites"
         ],
         "answer": 1,
-        "explanation": "Correct: (b). Presets save time and keep a consistent look. (a) is wrong: presets do not change file size. (c) is wrong: saving a preset does not delete anything. (d) is wrong: presets do not affect computer speed."
+        "explanation": "Correct: (b). Cloud services run on physical servers in data centres owned by the provider. (a) is wrong: data always lives on hardware somewhere. (c) is wrong: cloud copies exist on provider servers, which is why other devices can reach them. (d) is wrong: ordinary cloud storage does not use satellites."
       },
       {
         "module": 10,
-        "q": "What does the stopwatch icon beside a setting do?",
+        "q": "Capstone scenario: An admin treats VM snapshots as the only backup for a server. Why is this unsafe?",
         "choices": [
-          "Deletes the setting",
-          "Turns on keyframes for that setting",
-          "Locks the setting",
-          "Hides the setting"
+          "Snapshots are too fast to trust",
+          "Snapshots live with the VM’s storage and share its fate; losing the storage loses both",
+          "Snapshots cannot be restored",
+          "Snapshots delete the original VM"
         ],
         "answer": 1,
-        "explanation": "Correct: (b). The stopwatch enables keyframing so the value can change over time. (a) is wrong: deleting is a different action. (c) is wrong: locking is not done with a stopwatch. (d) is wrong: hiding is not done with a stopwatch."
+        "explanation": "Correct: (b). A snapshot depends on the VM’s own storage, so one storage failure takes the server and its “backup” together. (a) is wrong: speed is not the issue. (c) is wrong: snapshots restore fine — that is their purpose. (d) is wrong: snapshots preserve states; they do not delete the VM."
       },
       {
-        "module": 10,
-        "q": "Your exported video is only 12 seconds long but the timeline is 60 seconds. What went wrong?",
+        "module": 11,
+        "q": "A student is asked to define “Credential” on a test. Which answer is correct?",
         "choices": [
-          "The wrong codec",
-          "The export range was set to the Work Area instead of the Entire Sequence",
-          "The frame rate is wrong",
-          "The audio is muted"
+          "Proof of identity presented to a system, such as a password, key, or token.",
+          "Trusting AI output beyond what its verified accuracy justifies.",
+          "Matching data from a trigger into the fields an action needs, such as name into a greeting.",
+          "MFA methods, such as security keys, that cannot be tricked by fake sign-in pages."
         ],
-        "answer": 1,
-        "explanation": "Correct: (b). The Work Area covered only 12 seconds, so only that exported. (a) is wrong: the codec affects quality, not length. (c) is wrong: frame rate affects motion, not duration. (d) is wrong: muted audio does not shorten a video."
+        "answer": 0,
+        "explanation": "Correct: (a). Credential means: Proof of identity presented to a system, such as a password, key, or token. (b) is the definition of Overreliance, not of Credential. (c) is the definition of Field mapping, not of Credential. (d) is the definition of Phishing-resistant MFA, not of Credential."
       },
       {
-        "module": 10,
-        "q": "Which codec should you use for a master copy to keep for future edits?",
+        "module": 11,
+        "q": "During a review, a classmate describes something as: “Software that performs tasks associated with human intelligence, such as understanding language or recognising patterns.” Which term are they describing?",
         "choices": [
-          "H.264",
-          "ProRes or DNxHR",
-          "GIF",
-          "MP3"
+          "Encryption in transit",
+          "Review gate",
+          "Artificial intelligence (AI)",
+          "Guardrail"
+        ],
+        "answer": 2,
+        "explanation": "Correct: (c). Artificial intelligence (AI) is the term for: Software that performs tasks associated with human intelligence, such as understanding language or recognising patterns. (a) Encryption in transit means Scrambling data while it travels over a network so it cannot be read en route. (b) Review gate means A workflow point where a person must approve before the process continues. (d) Guardrail means A designed limit that prevents a workflow or AI step from causing harm when it errs."
+      },
+      {
+        "module": 11,
+        "q": "Practice-exam check: which of the following is TRUE about Hallucination?",
+        "choices": [
+          "AI output that is fluent and confident but factually false.",
+          "The practice of crafting inputs to AI tools to get useful, reliable outputs.",
+          "Background information in a prompt that the model needs to answer appropriately.",
+          "The share of checked items found wrong, used to judge how much trust output deserves."
+        ],
+        "answer": 0,
+        "explanation": "Correct: (a). Hallucination: AI output that is fluent and confident but factually false. (b) describes Prompt engineering, not Hallucination. (c) describes Context, not Hallucination. (d) describes Error rate, not Hallucination."
+      },
+      {
+        "module": 11,
+        "q": "Practice-exam check: a student is asked to define “Fine-tuning” on a test. Which answer is correct?",
+        "choices": [
+          "Additional training that adapts a general model to a narrower task or style.",
+          "An AI model trained on large amounts of text to predict and generate plausible language.",
+          "Removing resources and access that are no longer needed, stopping their cost and risk.",
+          "The practice of crafting inputs to AI tools to get useful, reliable outputs."
+        ],
+        "answer": 0,
+        "explanation": "Correct: (a). Fine-tuning means: Additional training that adapts a general model to a narrower task or style. (b) is the definition of Large language model (LLM), not of Fine-tuning. (c) is the definition of Deprovisioning, not of Fine-tuning. (d) is the definition of Prompt engineering, not of Fine-tuning."
+      },
+      {
+        "module": 11,
+        "q": "During a review, a classmate describes something as: “The date beyond which a model’s training data does not extend, limiting its current knowledge.” Which term are they describing?",
+        "choices": [
+          "Knowledge cutoff",
+          "Deprovisioning",
+          "Follow-up prompt",
+          "Ambiguity"
+        ],
+        "answer": 0,
+        "explanation": "Correct: (a). Knowledge cutoff is the term for: The date beyond which a model’s training data does not extend, limiting its current knowledge. (b) Deprovisioning means Removing resources and access that are no longer needed, stopping their cost and risk. (c) Follow-up prompt means A later prompt that corrects, narrows, or extends an earlier output. (d) Ambiguity means Vagueness in a prompt that lets the model choose among unintended interpretations."
+      },
+      {
+        "module": 11,
+        "q": "Which statement about Instruction is correct?",
+        "choices": [
+          "Deciding what an authenticated identity is allowed to do.",
+          "A named bundle of permissions assigned to people or programs with the same job needs.",
+          "The part of a prompt stating the task to perform.",
+          "Requiring two or more different kinds of proof of identity, such as a password plus a phone code."
+        ],
+        "answer": 2,
+        "explanation": "Correct: (c). Instruction: The part of a prompt stating the task to perform. (a) describes Authorisation, not Instruction. (b) describes Role, not Instruction. (d) describes Multi-factor authentication (MFA), not Instruction."
+      },
+      {
+        "module": 11,
+        "q": "A student is asked to define “Zero-shot” on a test. Which answer is correct?",
+        "choices": [
+          "Using software to perform a sequence of steps automatically when a trigger event occurs.",
+          "Asking a model to perform a task with no examples provided.",
+          "A workflow triggering itself repeatedly, which rate limits and duplicate checks prevent.",
+          "MFA methods, such as security keys, that cannot be tricked by fake sign-in pages."
         ],
         "answer": 1,
-        "explanation": "Correct: (b). ProRes and DNxHR are high-quality master codecs with no quality loss. (a) is wrong: H.264 is a delivery codec that loses quality. (c) is wrong: GIF is for short looping images. (d) is wrong: MP3 is an audio format."
+        "explanation": "Correct: (b). Zero-shot means: Asking a model to perform a task with no examples provided. (a) is the definition of Automation, not of Zero-shot. (c) is the definition of Loop (automation), not of Zero-shot. (d) is the definition of Phishing-resistant MFA, not of Zero-shot."
+      },
+      {
+        "module": 11,
+        "q": "During a review, a classmate describes something as: “A limit stated in a prompt, such as length, tone, or topics to avoid.” Which term are they describing?",
+        "choices": [
+          "Automation",
+          "Constraint",
+          "Large language model (LLM)",
+          "Error rate"
+        ],
+        "answer": 1,
+        "explanation": "Correct: (b). Constraint is the term for: A limit stated in a prompt, such as length, tone, or topics to avoid. (a) Automation means Using software to perform a sequence of steps automatically when a trigger event occurs. (c) Large language model (LLM) means An AI model trained on large amounts of text to predict and generate plausible language. (d) Error rate means The share of checked items found wrong, used to judge how much trust output deserves."
+      },
+      {
+        "module": 11,
+        "q": "Which of the following is TRUE about Ambiguity?",
+        "choices": [
+          "The part of a prompt stating the task to perform.",
+          "Vagueness in a prompt that lets the model choose among unintended interpretations.",
+          "Proof of identity presented to a system, such as a password, key, or token.",
+          "The requested shape of the answer, such as a list, table, or word limit."
+        ],
+        "answer": 1,
+        "explanation": "Correct: (b). Ambiguity: Vagueness in a prompt that lets the model choose among unintended interpretations. (a) describes Instruction, not Ambiguity. (c) describes Credential, not Ambiguity. (d) describes Output format, not Ambiguity."
+      },
+      {
+        "module": 11,
+        "q": "A student is asked to define “Spot-check” on a test. Which answer is correct?",
+        "choices": [
+          "A message one system sends to another when an event occurs, often used as a trigger.",
+          "Favouring information that agrees with what one already believes, including AI output that agrees.",
+          "Verifying a sample of items thoroughly to judge the reliability of the whole.",
+          "Additional training that adapts a general model to a narrower task or style."
+        ],
+        "answer": 2,
+        "explanation": "Correct: (c). Spot-check means: Verifying a sample of items thoroughly to judge the reliability of the whole. (a) is the definition of Webhook, not of Spot-check. (b) is the definition of Confirmation bias, not of Spot-check. (d) is the definition of Fine-tuning, not of Spot-check."
+      },
+      {
+        "module": 11,
+        "q": "During a review, a classmate describes something as: “The record of where content came from and how it was produced and checked.” Which term are they describing?",
+        "choices": [
+          "Chatbot",
+          "Provenance",
+          "Guardrail",
+          "Output format"
+        ],
+        "answer": 1,
+        "explanation": "Correct: (b). Provenance is the term for: The record of where content came from and how it was produced and checked. (a) Chatbot means A conversational interface to an AI model, answering prompts in dialogue form. (c) Guardrail means A designed limit that prevents a workflow or AI step from causing harm when it errs. (d) Output format means The requested shape of the answer, such as a list, table, or word limit."
+      },
+      {
+        "module": 11,
+        "q": "Which of the following is TRUE about Human in the loop?",
+        "choices": [
+          "A person reviewing and approving automated or AI output before it takes effect.",
+          "Additional training that adapts a general model to a narrower task or style.",
+          "Scrambling data while it travels over a network so it cannot be read en route.",
+          "Software that performs tasks associated with human intelligence, such as understanding language or recognising patterns."
+        ],
+        "answer": 0,
+        "explanation": "Correct: (a). Human in the loop: A person reviewing and approving automated or AI output before it takes effect. (b) describes Fine-tuning, not Human in the loop. (c) describes Encryption in transit, not Human in the loop. (d) describes Artificial intelligence (AI), not Human in the loop."
+      },
+      {
+        "module": 11,
+        "q": "A student is asked to define “Disclosure” on a test. Which answer is correct?",
+        "choices": [
+          "Stating that AI assisted in producing work, where honesty or policy requires it.",
+          "Removing resources and access that are no longer needed, stopping their cost and risk.",
+          "The act of running a trained model to produce output for a given input.",
+          "A later prompt that corrects, narrows, or extends an earlier output."
+        ],
+        "answer": 0,
+        "explanation": "Correct: (a). Disclosure means: Stating that AI assisted in producing work, where honesty or policy requires it. (b) is the definition of Deprovisioning, not of Disclosure. (c) is the definition of Inference, not of Disclosure. (d) is the definition of Follow-up prompt, not of Disclosure."
+      },
+      {
+        "module": 11,
+        "q": "Practice-exam check: during a review, a classmate describes something as: “A designed sequence of triggers, conditions, and actions that completes a task.” Which term are they describing?",
+        "choices": [
+          "Recomputation",
+          "Loaded question",
+          "Workflow",
+          "Rate limit"
+        ],
+        "answer": 2,
+        "explanation": "Correct: (c). Workflow is the term for: A designed sequence of triggers, conditions, and actions that completes a task. (a) Recomputation means Redoing a calculation from source data to confirm a stated figure. (b) Loaded question means A question framed to steer toward a particular answer, which AI tools tend to follow. (d) Rate limit means A cap on how often a system may act, preventing runaway loops and cost spikes."
+      },
+      {
+        "module": 11,
+        "q": "Which of the following is TRUE about Field mapping?",
+        "choices": [
+          "Trusting AI output beyond what its verified accuracy justifies.",
+          "Matching data from a trigger into the fields an action needs, such as name into a greeting.",
+          "Software that stores unique passwords securely so users need remember only one master password.",
+          "Favouring information that agrees with what one already believes, including AI output that agrees."
+        ],
+        "answer": 1,
+        "explanation": "Correct: (b). Field mapping: Matching data from a trigger into the fields an action needs, such as name into a greeting. (a) describes Overreliance, not Field mapping. (c) describes Password manager, not Field mapping. (d) describes Confirmation bias, not Field mapping."
+      },
+      {
+        "module": 11,
+        "q": "A student is asked to define “Task (automation billing)” on a test. Which answer is correct?",
+        "choices": [
+          "Systematic slant in AI outputs inherited from training data or design choices.",
+          "One executed action in a workflow run, often the unit automation platforms charge by.",
+          "Proof of identity presented to a system, such as a password, key, or token.",
+          "The strongest case against a position, requested to test one-sided output."
+        ],
+        "answer": 1,
+        "explanation": "Correct: (b). Task (automation billing) means: One executed action in a workflow run, often the unit automation platforms charge by. (a) is the definition of Bias (AI), not of Task (automation billing). (c) is the definition of Credential, not of Task (automation billing). (d) is the definition of Counterargument, not of Task (automation billing)."
+      },
+      {
+        "module": 11,
+        "q": "During a review, a classmate describes something as: “A workflow step that always produces the same output for the same input.” Which term are they describing?",
+        "choices": [
+          "Inference",
+          "Large language model (LLM)",
+          "Deterministic step",
+          "Role prompt"
+        ],
+        "answer": 2,
+        "explanation": "Correct: (c). Deterministic step is the term for: A workflow step that always produces the same output for the same input. (a) Inference means The act of running a trained model to produce output for a given input. (b) Large language model (LLM) means An AI model trained on large amounts of text to predict and generate plausible language. (d) Role prompt means Instructing the model to answer from a stated perspective, such as a tutor or editor."
+      },
+      {
+        "module": 11,
+        "q": "Which of the following is TRUE about Failure alert?",
+        "choices": [
+          "Matching data from a trigger into the fields an action needs, such as name into a greeting.",
+          "A person reviewing and approving automated or AI output before it takes effect.",
+          "A notification sent to a person when a workflow run errors or stops.",
+          "Standing instructions set before a conversation that shape all of the model’s responses."
+        ],
+        "answer": 2,
+        "explanation": "Correct: (c). Failure alert: A notification sent to a person when a workflow run errors or stops. (a) describes Field mapping, not Failure alert. (b) describes Human in the loop, not Failure alert. (d) describes System prompt, not Failure alert."
+      },
+      {
+        "module": 11,
+        "q": "Capstone scenario: An attacker steals a user’s password from a breached website, but the cloud account also requires a phone approval to sign in. What happens?",
+        "choices": [
+          "The attacker signs in freely",
+          "The stolen password alone fails; MFA blocks the sign-in without the phone",
+          "The account is automatically deleted",
+          "The password becomes stronger"
+        ],
+        "answer": 1,
+        "explanation": "Correct: (b). MFA requires a second factor the attacker does not have. (a) is wrong: the password is only one of two required proofs. (c) is wrong: failed sign-ins do not delete accounts. (d) is wrong: MFA adds a factor; it does not change the password itself."
+      },
+      {
+        "module": 11,
+        "q": "Capstone scenario: A cloud bill jumps from 80 to 190 in a month with no change in business activity. What is the first investigation step?",
+        "choices": [
+          "Pay it and hope next month improves",
+          "Review the itemised bill by service to find what grew — often a forgotten or idle resource",
+          "Delete the whole account",
+          "Turn off MFA to save time"
+        ],
+        "answer": 1,
+        "explanation": "Correct: (b). Itemised review locates the growth, which is commonly an idle resource still billing. (a) is wrong: unexplained growth repeats. (c) is wrong: destroying the account destroys needed services. (d) is wrong: MFA has nothing to do with billing."
       }
     ]
   }

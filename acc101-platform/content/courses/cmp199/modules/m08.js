@@ -1,233 +1,234 @@
+// cmp199 - Module 8: Data Analysis Review: Pivots, Charts & Statistics
 module.exports = {
   "number": 8,
-  "slug": "acp-photoshop-review-retouching-color-output",
-  "title": "ACP Photoshop Review: Retouching, Color & Output",
+  "slug": "data-review-pivots-charts-stats",
+  "title": "Data Analysis Review: Pivots, Charts & Statistics",
   "estTime": "3–4 hours",
   "objectives": [
-    "Retouch a photo non-destructively with the Spot Healing Brush, Healing Brush, Clone Stamp, and Content-Aware Fill.",
-    "Correct colour and exposure with Levels, Curves, white balance, and the histogram.",
-    "Explain colour modes (RGB, CMYK, Grayscale) and colour profiles (sRGB, Adobe RGB) and when each applies.",
-    "Sharpen an image properly and reduce noise without losing detail.",
-    "Export correctly for print and for the web, with the right format, size, and colour settings."
+    "Build and verify pivot summaries: refresh, range, grand total.",
+    "Choose chart types by question and spot truncated axes.",
+    "Compute mean, median, and spread and choose the honest typical value.",
+    "Handle outliers by investigation, not deletion.",
+    "Judge samples, correlation claims, and misleading percentages."
   ],
   "sections": [
     {
-      "heading": "Retouching: Fix Without a Trace",
-      "html": "<p>Retouching removes distractions while keeping the photo honest. The <strong>Spot Healing Brush</strong> is the first tool to reach for: click a blemish or a speck of dust and Photoshop fills it from the surrounding area automatically. The <strong>Healing Brush</strong> does the same but lets you pick the source area with Alt/Option+click — better for larger marks. The <strong>Clone Stamp</strong> copies pixels exactly from one place to another, which is right for duplicating an object or rebuilding a missing corner, but wrong for skin, where exact copying looks fake.</p>\n<p><strong>Content-Aware Fill</strong> removes a whole object — a rubbish bin, a stranger in the background — by analysing the area around it and inventing matching pixels. Work on a duplicate layer or a new empty layer (set the healing tools to sample 'Current & Below') so the original stays safe. For skin, the professional rule is light touch: remove temporary blemishes, keep permanent features such as moles and freckles, and never blur skin into plastic. <strong>Dodge and Burn</strong> (lighten and darken) shapes light on a face or a product without changing its colour.</p>"
+      "heading": "Pivots Under Examination",
+      "html": "<p>Pivot questions test three habits: refresh after source edits, confirm the source range covers all rows, and check the grand total against a plain SUM. They also test measure choice — sum, count, and average tell different stories, and the honest answer names the measure. A pivot that disagrees with its source sum is missing rows until proven otherwise.</p>\n<p><strong>Pivot table.</strong> A spreadsheet tool that groups records by category and summarises a value for each group, without formulas. </p>\n<p><strong>Grouping.</strong> Collecting records that share a category value, such as all sales in one region, so they can be summarised together. </p>\n<p><strong>Grand total.</strong> The overall total across all groups in a pivot table, used to check the pivot against the source data. </p>\n<p><div class=\"callout\"><strong>Key idea:</strong> Refresh, range, grand-total check. Name the measure — sum, count, or average.</div></p>\n"
     },
     {
-      "heading": "Colour and Exposure: Levels, Curves, and the Histogram",
-      "html": "<p>The <strong>histogram</strong> is the graph of an image's tones: shadows on the left, midtones in the middle, highlights on the right. A photo bunched to the left is underexposed; bunched to the right is overexposed; a healthy photo spreads across the graph. <strong>Levels</strong> fixes exposure fast: drag the black point to where the shadows start and the white point to where the highlights start, and the photo gains contrast. <strong>Curves</strong> is the precise version: click the line and drag it up to brighten or down to darken, and bend separate points for shadows, midtones, and highlights.</p>\n<p><strong>White balance</strong> fixes colour casts: a photo shot under tungsten light looks orange, under shade it looks blue. Use the white-balance eyedropper on something that should be neutral grey, or adjust the Temperature slider (warm to cool) and Tint (green to magenta). <strong>Hue/Saturation</strong> changes the strength and shade of colours; <strong>Vibrance</strong> boosts dull colours while protecting skin tones, which is why it is safer than Saturation for portraits. Always make these changes as adjustment layers, so the client can ask for a different grade later.</p>"
+      "heading": "Charts Under Examination",
+      "html": "<p>Chart questions test type choice (bars compare, lines trend, scatter relates) and honesty checks (bar axes start at zero, titles state messages, units and sources are named). The truncated-axis calculation appears often: visible lengths from a cut axis exaggerate differences. Compute the true ratio before believing any dramatic chart.</p>\n<p><strong>Value field.</strong> The field placed in a pivot’s values area, whose numbers are summed, counted, or averaged per group. </p>\n<p><strong>Row field.</strong> The field placed in a pivot’s rows area, defining the main groups down the side of the summary. </p>\n<p><strong>Bar chart.</strong> A chart that compares amounts across categories using rectangles whose lengths represent values. </p>\n<p><div class=\"callout\"><strong>Key idea:</strong> Type by question, bars from zero, true ratios computed. Dramatic charts get checked, not believed.</div></p>\n"
     },
     {
-      "heading": "Colour Modes, Profiles, and Sharpening",
-      "html": "<p><strong>RGB</strong> is how screens show colour (red, green, blue light mixed together) — it is the mode for web, social media, and video. <strong>CMYK</strong> is how printers make colour (cyan, magenta, yellow, black ink) — it is the mode for print, and its colour range is smaller, so a bright screen colour can look duller in print. <strong>Grayscale</strong> is black and white only. A <strong>colour profile</strong> (ICC profile) tells devices what the numbers mean: <strong>sRGB</strong> is the safe standard for the web, <strong>Adobe RGB</strong> holds more colours and is better for print work. If a photo looks right in Photoshop but wrong in a browser, the profile is the usual suspect.</p>\n<p>Sharpen last, after resizing, because sharpening depends on the final size. <strong>Unsharp Mask</strong> and <strong>Smart Sharpen</strong> are the classic tools: Amount controls strength, Radius controls how wide the edge effect is, and Threshold stops smooth areas (like skin) from getting noisy. Over-sharpening creates bright halos around edges — zoom to 100% and check. <strong>Noise reduction</strong> (Filter &gt; Noise &gt; Reduce Noise, or Camera Raw's Detail panel) smooths grain in high-ISO photos, but too much turns detail to mush; the balance is the skill.</p>"
+      "heading": "Statistics Under Examination",
+      "html": "<p>Mean, median, mode; spread by range and standard deviation; outliers investigated, never silently deleted. Skewed data needs the median. Sampling questions ask who is missing; correlation questions ask for the third factor; percentage questions ask for the base. These five reflexes answer most statistics scenarios.</p>\n<p><strong>Line chart.</strong> A chart that shows how a value changes over time by connecting points with a line. </p>\n<p><strong>Scatter plot.</strong> A chart that plots pairs of numbers as points to show how two variables relate. </p>\n<p><strong>Pie chart.</strong> A circular chart showing shares of a whole as slices; readable only with a few categories. </p>\n<p><div class=\"callout\"><strong>Key idea:</strong> Median for skew, investigate outliers, ask who is missing, hunt the third factor, demand the base.</div></p>\n"
     },
     {
-      "heading": "Output: Print, Web, and the Client Handover",
-      "html": "<p>Output is where good work is ruined by the wrong settings. For <strong>print</strong>: 300 PPI, CMYK colour mode (or the profile the printer asks for), TIFF or a high-quality PDF, and check the bleed — the extra image area past the trim edge so no white border shows. For <strong>web</strong>: sRGB, 72 PPI is enough, JPEG for photos (quality 70–80 is usually the sweet spot between size and quality), PNG for graphics and anything with transparency, and resize to the actual display size — a 6000-pixel image on a 1200-pixel web page is wasted bandwidth.</p>\n<p>Use <strong>File &gt; Export &gt; Export As</strong> for web work: it shows the file size, lets you compare quality settings, and strips the extra metadata. Keep the master <strong>PSD</strong> with all layers, and name exported files clearly (client-name_photo_final.jpg, not IMG_0042.jpg). Before handing work over, run the checklist: is the resolution right, is the colour mode right, is the file size sensible, and does the exported file actually look like the Photoshop file? Open the export and look at it — never trust the settings alone.</p>"
+      "heading": "Computed Review",
+      "html": "<p>Expect median-versus-mean calculations, pivot averages, and truncated-axis ratios. Work sorted lists carefully for medians, divide totals by counts for averages, and compare visible lengths with true values for axis tricks. Each computed question rewards the same discipline: steps written, magnitudes checked.</p>\n<p><strong>Axis.</strong> A reference line on a chart, horizontal or vertical, against which values are measured. </p>\n<p><strong>Mean.</strong> The average found by adding all values and dividing by how many there are. </p>\n<p><strong>Median.</strong> The middle value of sorted data, with half the values below it and half above. </p>\n<p><div class=\"callout\"><strong>Key idea:</strong> Sort for medians, divide for averages, compare ratios for axes. Steps written, magnitudes checked.</div></p>\n"
     },
     {
-      "heading": "Module Recap and Common Mistakes",
-      "html": "<p><strong>Takeaways:</strong></p>\n<ul>\n<li>Retouching: Spot Healing for blemishes, Healing Brush for larger marks, Clone Stamp for exact copying, Content-Aware Fill for removing objects; work on a duplicate layer; keep skin natural.</li><li>Colour: histogram shows the tones; Levels fixes exposure fast, Curves precisely; white balance removes casts; Vibrance is safer than Saturation for portraits.</li><li>Modes and profiles: RGB for screens, CMYK for print, sRGB for web, Adobe RGB for print work; sharpen last, at 100% zoom.</li><li>Output: print 300 PPI CMYK TIFF/PDF with bleed; web sRGB JPEG 70–80 quality or PNG for transparency; keep the PSD master.</li>\n</ul>\n<div class=\"callout\"><strong>Common mistake:</strong> Sharpening before resizing — sharpen last, at the final size.</div><div class=\"callout\"><strong>Common mistake:</strong> Exporting a CMYK file for the web, or an sRGB file with the wrong profile for print. Match the mode to the destination.</div>\n<p><strong>Ready-to-Work link:</strong> If you can retouch a portrait without a trace, correct a colour cast, and export the same file correctly for print and web, you have this module. Module 9 switches to video: Premiere Pro editing, timeline, and audio.</p>"
+      "heading": "Module Recap and Exam Tactics",
+      "html": "<p>This review covers cmp113 Modules 5–10. Statistics scenarios reward scepticism: the impressive number usually hides a small base, a biased sample, or a cut axis. Answer the question the data can support, not the headline someone wants.</p>\n<p><strong>Mode.</strong> The value that appears most often in a dataset. </p>\n<p><strong>Range.</strong> The difference between the largest and smallest values in a dataset. </p>\n<p><strong>Standard deviation.</strong> A measure of spread giving the typical distance of values from their mean. </p>\n<p><div class=\"callout\"><strong>Key idea:</strong> Scepticism is a statistics skill. Size every claim to its evidence.</div></p>\n"
     }
   ],
   "keyTerms": [
     {
-      "term": "Spot Healing Brush",
-      "def": "Removes blemishes and dust automatically by filling from the surrounding area."
+      "term": "Pivot table",
+      "def": "A spreadsheet tool that groups records by category and summarises a value for each group, without formulas."
     },
     {
-      "term": "Healing Brush",
-      "def": "Removes marks using a source area you pick with Alt/Option+click."
+      "term": "Grouping",
+      "def": "Collecting records that share a category value, such as all sales in one region, so they can be summarised together."
     },
     {
-      "term": "Clone Stamp",
-      "def": "Copies pixels exactly from one place to another; for duplicating objects, not for skin."
+      "term": "Grand total",
+      "def": "The overall total across all groups in a pivot table, used to check the pivot against the source data."
     },
     {
-      "term": "Content-Aware Fill",
-      "def": "Removes a whole object by analysing the surroundings and inventing matching pixels."
+      "term": "Value field",
+      "def": "The field placed in a pivot’s values area, whose numbers are summed, counted, or averaged per group."
     },
     {
-      "term": "Dodge and Burn",
-      "def": "Lightening (dodge) and darkening (burn) to shape light without changing colour."
+      "term": "Row field",
+      "def": "The field placed in a pivot’s rows area, defining the main groups down the side of the summary."
     },
     {
-      "term": "Histogram",
-      "def": "A graph of an image's tones: shadows left, midtones middle, highlights right."
+      "term": "Bar chart",
+      "def": "A chart that compares amounts across categories using rectangles whose lengths represent values."
     },
     {
-      "term": "Levels",
-      "def": "An adjustment that sets the black point, white point, and midtones to fix exposure and contrast."
+      "term": "Line chart",
+      "def": "A chart that shows how a value changes over time by connecting points with a line."
     },
     {
-      "term": "Curves",
-      "def": "A precise adjustment: drag the curve to brighten or darken specific tonal ranges."
+      "term": "Scatter plot",
+      "def": "A chart that plots pairs of numbers as points to show how two variables relate."
     },
     {
-      "term": "White balance",
-      "def": "Correcting a colour cast so whites look white, using Temperature and Tint."
+      "term": "Pie chart",
+      "def": "A circular chart showing shares of a whole as slices; readable only with a few categories."
     },
     {
-      "term": "Vibrance",
-      "def": "Boosts dull colours while protecting skin tones; safer than Saturation for portraits."
+      "term": "Axis",
+      "def": "A reference line on a chart, horizontal or vertical, against which values are measured."
     },
     {
-      "term": "RGB",
-      "def": "The screen colour mode: red, green, and blue light mixed together."
+      "term": "Mean",
+      "def": "The average found by adding all values and dividing by how many there are."
     },
     {
-      "term": "CMYK",
-      "def": "The print colour mode: cyan, magenta, yellow, and black ink."
+      "term": "Median",
+      "def": "The middle value of sorted data, with half the values below it and half above."
     },
     {
-      "term": "Colour profile",
-      "def": "An ICC profile that tells devices what the colour numbers mean; sRGB for web, Adobe RGB for print."
+      "term": "Mode",
+      "def": "The value that appears most often in a dataset."
     },
     {
-      "term": "Unsharp Mask",
-      "def": "A sharpening filter with Amount, Radius, and Threshold controls."
+      "term": "Range",
+      "def": "The difference between the largest and smallest values in a dataset."
     },
     {
-      "term": "Bleed",
-      "def": "Extra image area past the trim edge in print, so no white border shows after cutting."
-    },
-    {
-      "term": "Export As",
-      "def": "Photoshop's export dialog for web files, showing file size and quality options."
+      "term": "Standard deviation",
+      "def": "A measure of spread giving the typical distance of values from their mean."
     }
   ],
   "video": {
-    "title": "Point Color: The Best Way to Get PERFECT Skin Tones! — Photoshop Trick (PiXimperfect)",
-    "embedUrl": "https://www.youtube.com/embed/l5C378ey6uc",
-    "note": "Unmesh Dinda (PiXimperfect) shows how to fix skin tones with Point Color in Camera Raw. As you watch, note the difference between fixing a colour cast and grading for a look.",
+    "title": "How to Analyze Your Data with Excel's Pivot Tables (101-Level Beginner Tutorial & Practice File)",
+    "embedUrl": "https://www.youtube.com/embed/Zn_HTOFPrPA",
+    "note": "Pivot and statistics reviews. Recompute every example; the exam will ask you to.",
     "more": [
       {
-        "title": "Photoshop for Beginners — Getting Started (PRO EDU)",
-        "url": "https://www.youtube.com/watch?v=xTzvQkOll2U"
+        "title": "Pivot Table Excel Tutorial",
+        "url": "https://www.youtube.com/watch?v=m0wI61ahfLc"
       },
       {
-        "title": "Mastering Photoshop Tools (PRO EDU)",
-        "url": "https://www.youtube.com/watch?v=VsSjXNOE7NM"
+        "title": "Mean, Median, and Mode: Measures of Central Tendency: Crash Course Statistics #3",
+        "url": "https://www.youtube.com/watch?v=kn83BA7cRNM"
+      },
+      {
+        "title": "How to spot a misleading graph - Lea Gaslowitz",
+        "url": "https://www.youtube.com/watch?v=E91bGT9BjYk"
       }
     ]
   },
   "assignment": [
     {
-      "prompt": "<p><strong>Problem 1.</strong> A portrait has a pimple, a stray hair across the face, and a rubbish bin in the background. Which tool for each, and in what order?</p>",
-      "solution": "<p><strong>Answer:</strong> Step 1: Spot Healing Brush for the pimple — click it and it is gone. Step 2: Healing Brush for the stray hair — pick a clean source area first. Step 3: Content-Aware Fill for the bin — select it, fill, and check the result. Step 4: Do all of it on a duplicate layer so the original stays safe.</p>"
+      "prompt": "<p><strong>Problem 1.</strong> In your own words, explain what “Pivot table” means and why it matters in this module. Use one example from the module.</p>",
+      "solution": "<p><strong>Answer:</strong> Step 1: Pivot table — A spreadsheet tool that groups records by category and summarises a value for each group, without formulas. Step 2: It matters because it supports this objective: Build and verify pivot summaries: refresh, range, grand total. Step 3: A good answer names the term correctly, explains it in plain words, and gives one real example from the module sections.</p>"
     },
     {
-      "prompt": "<p><strong>Problem 2.</strong> A photo looks orange because it was shot under tungsten light. How do you fix it, and what do you check first?</p>",
-      "solution": "<p><strong>Answer:</strong> Step 1: Check the histogram and look for something in the photo that should be neutral grey or white. Step 2: Use the white-balance eyedropper on that neutral area, or drag the Temperature slider toward blue. Step 3: Use a Curves or Levels adjustment layer so the change is non-destructive. Step 4: Compare before and after — the whites should look white, not blue.</p>"
+      "prompt": "<p><strong>Problem 2.</strong> Compare “Grouping” and “Grand total”. How are they different, and when would you use each one?</p>",
+      "solution": "<p><strong>Answer:</strong> Step 1: Grouping — Collecting records that share a category value, such as all sales in one region, so they can be summarised together. Step 2: Grand total — The overall total across all groups in a pivot table, used to check the pivot against the source data. Step 3: A good answer states both definitions accurately and gives one situation where each one is the right choice.</p>"
     },
     {
-      "prompt": "<p><strong>Problem 3.</strong> A client wants the same photo for a magazine (print) and for Instagram (web). List the output settings for each.</p>",
-      "solution": "<p><strong>Answer:</strong> Step 1: Print: 300 PPI, CMYK, TIFF or high-quality PDF, with bleed if the printer asks for it. Step 2: Web: sRGB, resized to the display size, JPEG at quality 70–80. Step 3: Keep the PSD master with all layers. Step 4: Open both exports and look at them before sending.</p>"
+      "prompt": "<p><strong>Problem 3.</strong> Sales: 30, 32, 31, 33, 29, 30, 210. Find the median and the mean (rounded). Which describes a typical day?</p>",
+      "solution": "<p><strong>Answer:</strong> Step 1: Sorted: 29, 30, 30, 31, 32, 33, 210; median = 31. Step 2: Total = 395; mean = 395 ÷ 7 ≈ 56. Step 3: The median (31) describes a typical day; the 210 outlier drags the mean to 56.</p>"
     },
     {
-      "prompt": "<p><strong>Problem 4.</strong> After sharpening, a portrait has bright halos around the hair and the skin looks crunchy. What went wrong, and what is the fix?</p>",
-      "solution": "<p><strong>Answer:</strong> Step 1: Over-sharpening — too much Amount or Radius. Step 2: Undo it and sharpen again with lower settings, checking at 100% zoom. Step 3: Use the Threshold slider so smooth skin is not sharpened. Step 4: Remember to sharpen last, after resizing to the final size.</p>"
+      "prompt": "<p><strong>Problem 4.</strong> A classmate says they do not understand this module's main idea: “Choose chart types by question and spot truncated axes.” Explain it to them in three short sentences, in plain words.</p>",
+      "solution": "<p><strong>Answer:</strong> Step 1: Start with the plain idea — Choose chart types by question and spot truncated axes. Step 2: Give one concrete example from the module sections. Step 3: End with what the classmate should be able to do or spot after learning it. A good answer uses no jargon without explaining it.</p>"
     },
     {
-      "prompt": "<p><strong>Problem 5.</strong> A photo looks right in Photoshop but dull and dark in a web browser. What is the most likely cause?</p>",
-      "solution": "<p><strong>Answer:</strong> Step 1: The colour profile — the file is probably Adobe RGB or has no profile, and the browser assumes sRGB. Step 2: Convert a copy to sRGB for the web (Edit &gt; Convert to Profile). Step 3: Export with Export As, which embeds the sRGB profile. Step 4: Check the export in the browser before sending it to the client.</p>"
+      "prompt": "<p><strong>Problem 5.</strong> Write a short scenario (3–4 sentences) in which someone gets “Bar chart” wrong, and explain what the correct understanding or action would be.</p>",
+      "solution": "<p><strong>Answer:</strong> Step 1: The scenario shows the mistake clearly. Step 2: The correct view is: Bar chart — A chart that compares amounts across categories using rectangles whose lengths represent values. Step 3: The fix follows from that definition and from the module's accuracy and safety rules. A good answer names the mistake, the correct fact, and the correct action.</p>"
     },
     {
-      "prompt": "<p><strong>Problem 6.</strong> A client asks you to remove a person's mole from a portrait 'to make it perfect'. What do you do?</p>",
-      "solution": "<p><strong>Answer:</strong> Step 1: Explain that permanent features such as moles and freckles are part of the person's identity, and removing them changes who they are. Step 2: Offer to remove temporary blemishes instead. Step 3: If the client insists, confirm the request in writing and do it on a duplicate layer. Step 4: Keep the unretouched master so the change can be reversed.</p>"
+      "prompt": "<p><strong>Problem 6.</strong> What is the single most important accuracy or safety point in this module, and what could go wrong if someone ignores it?</p>",
+      "solution": "<p><strong>Answer:</strong> Step 1: Name the point — it comes from this module's objectives: Judge samples, correlation claims, and misleading percentages. Step 2: Explain why it matters in plain words. Step 3: Describe one realistic consequence of ignoring it, and the correct habit instead. A good answer is specific to this module, not a general statement about being careful.</p>"
     }
   ],
   "quiz": [
     {
-      "q": "Which tool removes a blemish automatically from the surrounding area?",
+      "q": "Capstone review: what does the term “Pivot table” mean?",
       "choices": [
-        "Clone Stamp",
-        "Spot Healing Brush",
-        "Pen tool",
-        "Crop tool"
-      ],
-      "answer": 1,
-      "explanation": "Correct: (b). The Spot Healing Brush fills a blemish from its surroundings automatically. (a) is wrong: the Clone Stamp copies pixels exactly from a source you pick. (c) is wrong: the Pen tool draws paths. (d) is wrong: the Crop tool changes the canvas edges."
-    },
-    {
-      "q": "What does Content-Aware Fill do?",
-      "choices": [
-        "Changes the image size",
-        "Removes a whole object by inventing matching pixels from the surroundings",
-        "Adds text",
-        "Converts to black and white"
-      ],
-      "answer": 1,
-      "explanation": "Correct: (b). Content-Aware Fill analyses the area around a selection and fills it with matching pixels. (a) is wrong: resizing is Image Size or Crop. (c) is wrong: text is the Type tool. (d) is wrong: black and white is a Black & White adjustment layer."
-    },
-    {
-      "q": "When should you sharpen an image?",
-      "choices": [
-        "First, before anything else",
-        "Last, after resizing to the final size",
-        "Before retouching",
-        "Never"
-      ],
-      "answer": 1,
-      "explanation": "Correct: (b). Sharpening depends on the final size, so it comes last, after resizing. (a) is wrong: sharpening first means the sharpening is wrong after every later change. (c) is wrong: retouching should come before sharpening. (d) is wrong: sharpening is a normal final step."
-    },
-    {
-      "q": "Which colour mode is for print?",
-      "choices": [
-        "RGB",
-        "CMYK",
-        "Grayscale only",
-        "Lab"
-      ],
-      "answer": 1,
-      "explanation": "Correct: (b). CMYK is the print mode — cyan, magenta, yellow, black ink. (a) is wrong: RGB is the screen mode. (c) is wrong: Grayscale is black and white only, not a print colour mode. (d) is wrong: Lab is a reference mode, not the standard print mode."
-    },
-    {
-      "q": "What does the histogram show?",
-      "choices": [
-        "The file size",
-        "The distribution of tones: shadows, midtones, highlights",
-        "The number of layers",
-        "The colour profile"
-      ],
-      "answer": 1,
-      "explanation": "Correct: (b). The histogram graphs the image's tones from shadows (left) to highlights (right). (a) is wrong: file size is shown in the document info or Export As. (c) is wrong: layers are counted in the Layers panel. (d) is wrong: the profile is shown in the document status bar or Edit menu."
-    },
-    {
-      "q": "A photo looks orange under tungsten light. What fixes it?",
-      "choices": [
-        "White balance correction",
-        "More sharpening",
-        "A higher resolution",
-        "A different file format"
+        "A spreadsheet tool that groups records by category and summarises a value for each group, without formulas.",
+        "A chart that shows how a value changes over time by connecting points with a line.",
+        "The overall total across all groups in a pivot table, used to check the pivot against the source data.",
+        "The value that appears most often in a dataset."
       ],
       "answer": 0,
-      "explanation": "Correct: (a). White balance removes the colour cast so whites look white. (b) is wrong: sharpening affects detail, not colour. (c) is wrong: resolution affects size and detail, not colour. (d) is wrong: the format affects file size and transparency, not colour casts."
+      "explanation": "Correct: (a). Pivot table means: A spreadsheet tool that groups records by category and summarises a value for each group, without formulas. (b) is the definition of Line chart, not of Pivot table. (c) is the definition of Grand total, not of Pivot table. (d) is the definition of Mode, not of Pivot table."
     },
     {
-      "q": "Which is safer than Saturation for boosting colour in a portrait?",
+      "q": "Capstone review: which term means: The field placed in a pivot’s rows area, defining the main groups down the side of the summary.",
       "choices": [
-        "Vibrance",
-        "Brightness",
-        "Contrast",
-        "Exposure"
+        "Bar chart",
+        "Grand total",
+        "Line chart",
+        "Row field"
       ],
-      "answer": 0,
-      "explanation": "Correct: (a). Vibrance boosts dull colours while protecting skin tones. (b) is wrong: Brightness lightens everything, including skin. (c) is wrong: Contrast changes light and dark, not colour strength. (d) is wrong: Exposure changes overall brightness, not colour."
+      "answer": 3,
+      "explanation": "Correct: (d). Row field is the term for: The field placed in a pivot’s rows area, defining the main groups down the side of the summary. (a) Bar chart means A chart that compares amounts across categories using rectangles whose lengths represent values. (b) Grand total means The overall total across all groups in a pivot table, used to check the pivot against the source data. (c) Line chart means A chart that shows how a value changes over time by connecting points with a line."
     },
     {
-      "q": "For a web photo, which settings are right?",
+      "q": "Which of the following is TRUE about Pie chart?",
       "choices": [
-        "CMYK, 300 PPI, TIFF",
-        "sRGB, resized to display size, JPEG quality 70–80",
-        "Adobe RGB, 300 PPI, PSD",
-        "Grayscale, 72 PPI, BMP"
+        "A reference line on a chart, horizontal or vertical, against which values are measured.",
+        "A circular chart showing shares of a whole as slices; readable only with a few categories.",
+        "The field placed in a pivot’s rows area, defining the main groups down the side of the summary.",
+        "The middle value of sorted data, with half the values below it and half above."
       ],
       "answer": 1,
-      "explanation": "Correct: (b). Web photos want sRGB, the right display size, and JPEG at a sensible quality. (a) is wrong: CMYK and TIFF are for print. (c) is wrong: PSD is the master file, not a web delivery format. (d) is wrong: BMP is uncompressed and Grayscale removes colour."
+      "explanation": "Correct: (b). Pie chart: A circular chart showing shares of a whole as slices; readable only with a few categories. (a) describes Axis, not Pie chart. (c) describes Row field, not Pie chart. (d) describes Median, not Pie chart."
+    },
+    {
+      "q": "Capstone review: which term means: The overall total across all groups in a pivot table, used to check the pivot against the source data.",
+      "choices": [
+        "Grouping",
+        "Standard deviation",
+        "Value field",
+        "Grand total"
+      ],
+      "answer": 3,
+      "explanation": "Correct: (d). Grand total is the term for: The overall total across all groups in a pivot table, used to check the pivot against the source data. (a) Grouping means Collecting records that share a category value, such as all sales in one region, so they can be summarised together. (b) Standard deviation means A measure of spread giving the typical distance of values from their mean. (c) Value field means The field placed in a pivot’s values area, whose numbers are summed, counted, or averaged per group."
+    },
+    {
+      "q": "What does the term “Median” mean?",
+      "choices": [
+        "The middle value of sorted data, with half the values below it and half above.",
+        "The field placed in a pivot’s rows area, defining the main groups down the side of the summary.",
+        "A reference line on a chart, horizontal or vertical, against which values are measured.",
+        "Collecting records that share a category value, such as all sales in one region, so they can be summarised together."
+      ],
+      "answer": 0,
+      "explanation": "Correct: (a). Median means: The middle value of sorted data, with half the values below it and half above. (b) is the definition of Row field, not of Median. (c) is the definition of Axis, not of Median. (d) is the definition of Grouping, not of Median."
+    },
+    {
+      "q": "Which of the following is TRUE about Line chart?",
+      "choices": [
+        "A chart that plots pairs of numbers as points to show how two variables relate.",
+        "The average found by adding all values and dividing by how many there are.",
+        "A measure of spread giving the typical distance of values from their mean.",
+        "A chart that shows how a value changes over time by connecting points with a line."
+      ],
+      "answer": 3,
+      "explanation": "Correct: (d). Line chart: A chart that shows how a value changes over time by connecting points with a line. (a) describes Scatter plot, not Line chart. (b) describes Mean, not Line chart. (c) describes Standard deviation, not Line chart."
+    },
+    {
+      "q": "A pivot grand total is 58,000 but SUM of the source column is 61,500. The likely cause:",
+      "choices": [
+        "The pivot averages",
+        "The source range misses rows",
+        "The data needs sorting",
+        "Grand totals are always smaller"
+      ],
+      "answer": 1,
+      "explanation": "Correct: (b). Rows outside the source range are ignored. (a) is wrong: an average would differ wildly. (c) is wrong: order does not change totals. (d) is wrong: correct pivots match the source sum."
+    },
+    {
+      "q": "Ice-cream sales and pool visits rise together each summer. The correct conclusion:",
+      "choices": [
+        "Ice cream causes pool visits",
+        "Correlation, likely both driven by hot weather; causation is unproven",
+        "Pool visits cause ice-cream sales",
+        "The data is fabricated"
+      ],
+      "answer": 1,
+      "explanation": "Correct: (b). A third factor explains the correlation. (a) and (c) leap to causation. (d) is wrong: the pattern needs no fabrication."
     }
   ],
-  "studyGuide": "\n<h3>Module 8 — ACP Photoshop Review: Retouching, Color & Output: Quick Reference</h3>\n<p><strong>Core idea:</strong> Retouch lightly, correct colour with adjustment layers, and match the output to the destination.</p>\n<p><strong>Retouching:</strong> Spot Healing blemishes · Healing Brush larger marks · Clone Stamp exact copies · Content-Aware Fill removes objects · work on a duplicate layer · keep skin natural.</p>\n<p><strong>Colour:</strong> Histogram shows tones · Levels fast, Curves precise · white balance removes casts · Vibrance safer than Saturation for portraits.</p>\n<p><strong>Modes:</strong> RGB screens · CMYK print · sRGB web · Adobe RGB print work · sharpen last at 100% zoom.</p>\n<p><strong>Output:</strong> Print 300 PPI CMYK TIFF/PDF + bleed · web sRGB JPEG 70–80 or PNG for transparency · keep the PSD master.</p>\n<p><strong>Watch out:</strong> Sharpening before resizing; wrong colour mode for the destination; over-sharpening halos.</p>\n<p><strong>Self-check:</strong> Retouch a portrait, correct a colour cast, and export the same file for print and web, without looking. If you can, you have this module.</p>\n"
+  "studyGuide": "\n<h3>Module 8 — Data Analysis Review: Pivots, Charts & Statistics: Quick Reference</h3>\n<p><strong>Core idea:</strong> Build and verify pivot summaries: refresh, range, grand total.</p>\n<p><strong>Key terms:</strong> Pivot table · Grouping · Grand total · Value field · Row field · Bar chart · Line chart · Scatter plot.</p>\n<p><strong>Remember:</strong></p>\n<ul>\n<li>Build and verify pivot summaries: refresh, range, grand total.</li>\n<li>Choose chart types by question and spot truncated axes.</li>\n<li>Compute mean, median, and spread and choose the honest typical value.</li>\n</ul>\n<p><strong>Watch out:</strong> Dramatic numbers hide small bases, biased samples, or cut axes — check all three.</p>\n<p><strong>Self-check:</strong> Explain the module's main idea out loud in plain words, without looking. If you can, you have this module.</p>\n"
 };

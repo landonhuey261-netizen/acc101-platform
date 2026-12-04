@@ -1,237 +1,234 @@
+// cmp199 - Module 10: Cloud Review: Models, Storage, Backup & Virtualization
 module.exports = {
   "number": 10,
-  "slug": "acp-premiere-review-effects-color-export",
-  "title": "ACP Premiere Pro Review: Effects, Color & Export",
+  "slug": "cloud-review-models-storage-virt",
+  "title": "Cloud Review: Models, Storage, Backup & Virtualization",
   "estTime": "3–4 hours",
   "objectives": [
-    "Apply and adjust video and audio effects from the Effects panel, and save your own presets.",
-    "Correct and grade colour with the Lumetri Color panel: Basic Correction, Creative, Curves, and Wheels.",
-    "Use keyframes to animate motion, opacity, and effect settings over time.",
-    "Read the video scopes (Waveform, Vectorscope) to judge exposure and colour objectively.",
-    "Export correctly with H.264 presets, Media Encoder, and the right settings for each platform."
+    "Place services into IaaS, PaaS, and SaaS and state who manages what.",
+    "Distinguish sync, sharing, and backup, and set permissions deliberately.",
+    "Design backups by the 3-2-1 rule with tested restores.",
+    "Explain VMs, hypervisors, and containers at review speed.",
+    "Compute cloud costs: hourly servers, storage overages, backup storage."
   ],
   "sections": [
     {
-      "heading": "Effects and Presets: The Effects Panel",
-      "html": "<p>The <strong>Effects panel</strong> (Window &gt; Effects) holds every video and audio effect, organised in folders: Video Effects, Audio Effects, Video Transitions, Audio Transitions. Drag an effect onto a clip, then adjust it in the <strong>Effect Controls panel</strong> — every effect shows its settings there, and the small stopwatch icon beside a setting turns on <strong>keyframes</strong> (see below). Common effects to know: <strong>Transform</strong> (position, scale, rotation), <strong>Gaussian Blur</strong>, <strong>Sharpen</strong>, <strong>Warp Stabilizer</strong> (smooths shaky footage), <strong>Noise Reduction</strong>, and <strong>Essential Graphics</strong> templates for titles.</p>\n<p>Two rules keep effects under control. First, <strong>less is more</strong> — one well-chosen effect beats five stacked ones, and the exam favours the simplest effect that does the job. Second, <strong>save what works</strong>: right-click an effect in Effect Controls and choose Save Preset, so a look or a title treatment can be reused on the next clip or the next project. Audio effects work the same way: <strong>DeNoise</strong> cleans a hissy recording, <strong>DeReverb</strong> reduces echo, and <strong>Parametric Equalizer</strong> shapes the tone of a voice.</p>"
+      "heading": "Service Models, Reviewed",
+      "html": "<p>IaaS rents infrastructure you manage; PaaS rents a platform for your code; SaaS rents finished software. Shared responsibility never changes: the provider secures the cloud, you secure your data, accounts, and configuration. Model questions describe a need — control, code-only, or ready-made — and the model follows.</p>\n<p><strong>IaaS.</strong> Infrastructure as a Service: renting virtual servers, storage, and networking that you configure and manage. </p>\n<p><strong>PaaS.</strong> Platform as a Service: renting a managed platform for building and running applications without managing servers. </p>\n<p><strong>SaaS.</strong> Software as a Service: finished software used over the internet, fully run by the provider. </p>\n<p><div class=\"callout\"><strong>Key idea:</strong> IaaS control, PaaS code, SaaS ready-made. Your data and accounts are always your responsibility.</div></p>\n"
     },
     {
-      "heading": "Lumetri Color: Correction, Then Grading",
-      "html": "<p><strong>Lumetri Color</strong> is Premiere Pro's colour toolkit, in the Color workspace. Work in order: <strong>Basic Correction</strong> first — set the white balance with the eyedropper, then Exposure, Contrast, Highlights, Shadows, Whites, and Blacks, and finish with Saturation. <strong>Creative</strong> adds a Look (a preset style) and adjusts its intensity, plus Faded Film and Vibrance. <strong>Curves</strong> gives precise control over tones and individual colour channels. <strong>Color Wheels</strong> adjust shadows, midtones, and highlights separately — warm the highlights and cool the shadows for a common cinematic feel. <strong>HSL Secondary</strong> selects one colour (for example, skin) and changes only that colour.</p>\n<p>Keep the two jobs apart. <strong>Colour correction</strong> makes shots look natural and consistent with each other — the same person's skin should match from one shot to the next. <strong>Colour grading</strong> adds a creative style on top of the correction. Always correct first, grade second, and never grade a shot that is not corrected — a Look on top of a colour cast just makes a stylish colour cast. <strong>LUTs</strong> (Look-Up Tables) are saved colour transforms: an input LUT converts log footage to a normal look, and a creative LUT applies a style. Apply a LUT in the Creative section or as an effect, and always check the result on a calibrated view — your laptop screen lies about colour.</p>"
+      "heading": "Storage, Sync, Sharing, Reviewed",
+      "html": "<p>Sync mirrors changes including deletions; sharing settings decide audiences, with anyone-with-the-link as the riskiest; version history rescues edits inside its window. None of these is a backup. Storage scenarios test the sync-versus-backup distinction and permission matching: named people for sensitive files.</p>\n<p><strong>Public cloud.</strong> Cloud infrastructure owned by a provider and shared among many customers. </p>\n<p><strong>Private cloud.</strong> Cloud infrastructure dedicated to a single organisation, whether on its premises or hosted for it alone. </p>\n<p><strong>Cloud storage.</strong> Keeping files on a provider’s servers, accessible from your devices over the internet. </p>\n<p><div class=\"callout\"><strong>Key idea:</strong> Sync is not backup; links are keys. Match permissions to the intended audience.</div></p>\n"
     },
     {
-      "heading": "Keyframes, Scopes, and Motion",
-      "html": "<p><strong>Keyframes</strong> animate a setting over time. Click the stopwatch beside a setting (for example, Opacity or Position) to set a keyframe at the playhead, move the playhead, change the value, and Premiere Pro animates between the two. Use keyframes to fade a clip in or out, to move a title across the screen, to zoom slowly into a photo (the Ken Burns effect), or to ramp audio up and down. <strong>Speed ramping</strong> is keyframes for time: slow a clip down for a dramatic moment, then ramp back to normal speed — use Time Remapping on the clip for smooth ramps.</p>\n<p><strong>Scopes</strong> judge colour objectively, because screens lie. The <strong>Waveform</strong> shows brightness: the bottom is black, the top is white, and anything crushed against the top is clipped. The <strong>Vectorscope</strong> shows colour: skin tones should sit along the skin-tone line, and a shot with a colour cast leans toward one side. The <strong>Histogram</strong> shows the tonal spread. The exam asks which scope to use for which job: Waveform for exposure, Vectorscope for colour. <strong>Safe margins</strong> keep titles inside the frame, and <strong>nesting</strong> (Sequence &gt; Nest) groups clips into one clip so an effect applies to all of them at once.</p>"
+      "heading": "Backup and Virtualization, Reviewed",
+      "html": "<p>Backups follow 3-2-1 — three copies, two media, one off site — with restore tests proving they work. Full, incremental, and differential trade backup speed against restore effort. Virtualization: hypervisors create isolated VMs (type 1 on hardware, type 2 on a desktop OS); containers share a kernel and isolate less deeply; snapshots are not backups.</p>\n<p><strong>Sync.</strong> Automatically copying changes between devices and cloud storage so all copies match. </p>\n<p><strong>Sharing permission.</strong> A setting deciding who may view or edit a shared file or folder. </p>\n<p><strong>Anyone-with-the-link.</strong> A sharing setting where possession of the link alone grants access, with no sign-in required. </p>\n<p><div class=\"callout\"><strong>Key idea:</strong> 3-2-1 with tested restores. Snapshots share the VM’s fate and are not backups.</div></p>\n"
     },
     {
-      "heading": "Export: H.264, Presets, and Media Encoder",
-      "html": "<p>Export is <strong>File &gt; Export &gt; Media</strong> (Ctrl/Cmd+M). For most online video the answer is <strong>H.264</strong> in an <strong>MP4</strong> container — it plays everywhere and YouTube, Instagram, and Vimeo all accept it. Pick a preset to start: <strong>YouTube 1080p Full HD</strong> or <strong>Match Source — High bitrate</strong>, which matches your sequence settings. Then check the three things that matter: <strong>resolution</strong> (1920×1080 for Full HD, 3840×2160 for 4K), <strong>frame rate</strong> (match the source — do not change it at export), and <strong>bitrate</strong> (higher means better quality and a bigger file; VBR 2-pass gives the best quality at a given size but takes longer).</p>\n<p>For a master copy to keep, use a high-quality codec such as <strong>ProRes</strong> or <strong>DNxHR</strong> — big files, but no quality loss for future edits. <strong>Adobe Media Encoder</strong> queues exports so you can keep editing while they render, and it can export several versions at once (a YouTube version and a vertical version, for example). Before exporting, check the whole timeline: render the red bars (Sequence &gt; Render Effects In to Out) if playback stutters, watch the export range (Work Area vs Entire Sequence — the wrong choice exports the wrong length), and always watch the finished file once through before you send it to anyone.</p>"
+      "heading": "Computed Review",
+      "html": "<p>Expect hourly-cost multiplications, storage overages, and incremental-versus-differential storage totals. Convert days to hours carefully, subtract included allowances before pricing overages, and sum differential growth day by day. Unit discipline — GB versus hours versus currency — prevents most slips.</p>\n<p><strong>Version history.</strong> Stored earlier versions of a file that can be viewed or restored within a retention window. </p>\n<p><strong>Backup.</strong> A copy of data kept so the original can be restored after loss or damage. </p>\n<p><strong>Restore.</strong> Copying backed-up data back into place after loss, making it usable again. </p>\n<p><div class=\"callout\"><strong>Key idea:</strong> Convert units first, subtract allowances, then multiply. Unit discipline prevents cost errors.</div></p>\n"
     },
     {
-      "heading": "Module Recap and Common Mistakes",
-      "html": "<p><strong>Takeaways:</strong></p>\n<ul>\n<li>Effects: drag from the Effects panel, adjust in Effect Controls, save presets; less is more; Warp Stabilizer smooths shake.</li><li>Lumetri: Basic Correction first (white balance, exposure, contrast), then Creative Looks, Curves, Wheels, HSL Secondary; correct before you grade; LUTs are saved colour transforms.</li><li>Keyframes animate any setting over time; speed ramping uses Time Remapping; Waveform judges exposure, Vectorscope judges colour.</li><li>Export: H.264 in MP4 for online video, YouTube 1080p or Match Source preset, match the source frame rate, VBR 2-pass for quality; ProRes/DNxHR for masters; Media Encoder queues exports.</li>\n</ul>\n<div class=\"callout\"><strong>Common mistake:</strong> Grading before correcting — a Look on a colour cast is just a stylish colour cast.</div><div class=\"callout\"><strong>Common mistake:</strong> Exporting the wrong range (Work Area instead of Entire Sequence) and sending a 12-second clip instead of the full video.</div>\n<p><strong>Ready-to-Work link:</strong> If you can correct then grade a shot, animate a title with keyframes, and export the same sequence for YouTube and as a master, you have this module. Module 11 is the Portfolio Project Studio: shipping your app, photo, and video.</p>"
+      "heading": "Module Recap and Exam Tactics",
+      "html": "<p>This review covers cmp114 Modules 1–5. Cloud scenarios reward the responsibility split: whatever the model, the customer’s data, accounts, and configuration remain the customer’s. When in doubt, choose the answer that keeps a tested, off-site backup.</p>\n<p><strong>3-2-1 rule.</strong> A backup guideline: three copies, on two different media, with one copy off site. </p>\n<p><strong>Full backup.</strong> A backup copying all selected data; slow to create, fastest to restore. </p>\n<p><strong>Incremental backup.</strong> A backup copying only data changed since the last backup; restoring needs the full backup plus each incremental. </p>\n<p><div class=\"callout\"><strong>Key idea:</strong> The responsibility split decides cloud scenarios. Tested off-site backups win ties.</div></p>\n"
     }
   ],
   "keyTerms": [
     {
-      "term": "Effects panel",
-      "def": "Where every video and audio effect lives, organised in folders; drag an effect onto a clip to use it."
+      "term": "IaaS",
+      "def": "Infrastructure as a Service: renting virtual servers, storage, and networking that you configure and manage."
     },
     {
-      "term": "Effect Controls panel",
-      "def": "Shows the settings of the effects on the selected clip; the stopwatch turns on keyframes."
+      "term": "PaaS",
+      "def": "Platform as a Service: renting a managed platform for building and running applications without managing servers."
     },
     {
-      "term": "Keyframe",
-      "def": "A marked value at a point in time; Premiere Pro animates the change between two keyframes."
+      "term": "SaaS",
+      "def": "Software as a Service: finished software used over the internet, fully run by the provider."
     },
     {
-      "term": "Lumetri Color",
-      "def": "Premiere Pro's colour toolkit: Basic Correction, Creative, Curves, Color Wheels, HSL Secondary."
+      "term": "Public cloud",
+      "def": "Cloud infrastructure owned by a provider and shared among many customers."
     },
     {
-      "term": "Colour correction",
-      "def": "Making shots look natural and consistent with each other."
+      "term": "Private cloud",
+      "def": "Cloud infrastructure dedicated to a single organisation, whether on its premises or hosted for it alone."
     },
     {
-      "term": "Colour grading",
-      "def": "Adding a creative style on top of a corrected shot."
+      "term": "Cloud storage",
+      "def": "Keeping files on a provider’s servers, accessible from your devices over the internet."
     },
     {
-      "term": "LUT",
-      "def": "Look-Up Table: a saved colour transform, used to convert log footage or apply a style."
+      "term": "Sync",
+      "def": "Automatically copying changes between devices and cloud storage so all copies match."
     },
     {
-      "term": "HSL Secondary",
-      "def": "A Lumetri tool that selects one colour and changes only that colour."
+      "term": "Sharing permission",
+      "def": "A setting deciding who may view or edit a shared file or folder."
     },
     {
-      "term": "Warp Stabilizer",
-      "def": "An effect that smooths shaky handheld footage."
+      "term": "Anyone-with-the-link",
+      "def": "A sharing setting where possession of the link alone grants access, with no sign-in required."
     },
     {
-      "term": "Waveform",
-      "def": "A scope showing brightness from black (bottom) to white (top); clipped highlights crush against the top."
+      "term": "Version history",
+      "def": "Stored earlier versions of a file that can be viewed or restored within a retention window."
     },
     {
-      "term": "Vectorscope",
-      "def": "A scope showing colour; skin tones should sit along the skin-tone line."
+      "term": "Backup",
+      "def": "A copy of data kept so the original can be restored after loss or damage."
     },
     {
-      "term": "Speed ramping",
-      "def": "Changing a clip's speed over time with keyframes (Time Remapping)."
+      "term": "Restore",
+      "def": "Copying backed-up data back into place after loss, making it usable again."
     },
     {
-      "term": "H.264",
-      "def": "The standard codec for online video, usually in an MP4 container."
+      "term": "3-2-1 rule",
+      "def": "A backup guideline: three copies, on two different media, with one copy off site."
     },
     {
-      "term": "VBR 2-pass",
-      "def": "Variable bitrate encoding in two passes: best quality at a given file size, slower to render."
+      "term": "Full backup",
+      "def": "A backup copying all selected data; slow to create, fastest to restore."
     },
     {
-      "term": "ProRes / DNxHR",
-      "def": "High-quality master codecs for keeping a video with no quality loss for future edits."
-    },
-    {
-      "term": "Media Encoder",
-      "def": "Adobe's queue-based exporter; renders while you keep editing and exports several versions at once."
-    },
-    {
-      "term": "Nesting",
-      "def": "Grouping clips into one nested sequence so an effect applies to all of them."
+      "term": "Incremental backup",
+      "def": "A backup copying only data changed since the last backup; restoring needs the full backup plus each incremental."
     }
   ],
   "video": {
-    "title": "The Ultimate Premiere Pro Color Grading Tutorial: Master Lumetri Color",
-    "embedUrl": "https://www.youtube.com/embed/925CG5IxVDU",
-    "note": "A full Lumetri workflow: Basic Correction, Creative Looks, Curves, and Wheels. Follow along with your own footage and grade the same shot twice — once corrected only, once graded.",
+    "title": "Cloud Computing Services Models - IaaS PaaS SaaS Explained",
+    "embedUrl": "https://www.youtube.com/embed/36zducUX16w",
+    "note": "Cloud models and virtualization reviews. State who manages what for each example.",
     "more": [
       {
-        "title": "Export video in Premiere — Adobe (video tutorial)",
-        "url": "https://www.youtube.com/watch?v=2Tn9ZMgCk6I"
+        "title": "IaaS vs PaaS vs SaaS: Who Controls What?",
+        "url": "https://www.youtube.com/watch?v=IXG8cNr9AA8"
       },
       {
-        "title": "Exporting in Premiere — Adobe Video Training",
-        "url": "https://www.youtube.com/watch?v=Khp2bhxuNm4"
+        "title": "Virtualization Services - CompTIA A+ 220-1201 - 4.1",
+        "url": "https://www.youtube.com/watch?v=wPB_C7hOY-8"
+      },
+      {
+        "title": "Want TOTAL peace of mind? Learn how to backup your PC like a PRO!",
+        "url": "https://www.youtube.com/watch?v=kDYKLzm-EMo"
       }
     ]
   },
   "assignment": [
     {
-      "prompt": "<p><strong>Problem 1.</strong> Two shots of the same person look different: one is warm and bright, the other is cool and dark. What do you do, and in what order?</p>",
-      "solution": "<p><strong>Answer:</strong> Step 1: Colour-correct first — match the white balance and exposure in Basic Correction so the shots look like the same scene. Step 2: Use the Waveform scope to match brightness objectively. Step 3: Only then add a Creative Look or grade, and apply it to both shots equally. Step 4: Check the skin tones on the Vectorscope.</p>"
+      "prompt": "<p><strong>Problem 1.</strong> In your own words, explain what “IaaS” means and why it matters in this module. Use one example from the module.</p>",
+      "solution": "<p><strong>Answer:</strong> Step 1: IaaS — Infrastructure as a Service: renting virtual servers, storage, and networking that you configure and manage. Step 2: It matters because it supports this objective: Place services into IaaS, PaaS, and SaaS and state who manages what. Step 3: A good answer names the term correctly, explains it in plain words, and gives one real example from the module sections.</p>"
     },
     {
-      "prompt": "<p><strong>Problem 2.</strong> A title needs to slide in from the left over 1 second, hold still, then fade out. How do you build that?</p>",
-      "solution": "<p><strong>Answer:</strong> Step 1: Select the title clip and open Effect Controls. Step 2: Turn on the stopwatch for Position, set a keyframe off-screen left at the start, and another at the final position 1 second later. Step 3: Turn on the stopwatch for Opacity at the end, set 100%, then 0% a second later for the fade. Step 4: Play it back — the motion should be smooth, not stepped.</p>"
+      "prompt": "<p><strong>Problem 2.</strong> Compare “PaaS” and “SaaS”. How are they different, and when would you use each one?</p>",
+      "solution": "<p><strong>Answer:</strong> Step 1: PaaS — Platform as a Service: renting a managed platform for building and running applications without managing servers. Step 2: SaaS — Software as a Service: finished software used over the internet, fully run by the provider. Step 3: A good answer states both definitions accurately and gives one situation where each one is the right choice.</p>"
     },
     {
-      "prompt": "<p><strong>Problem 3.</strong> Handheld footage is shaky. Which effect do you use, and what is the trade-off?</p>",
-      "solution": "<p><strong>Answer:</strong> Step 1: Use Warp Stabilizer. Step 2: It analyses the motion and smooths it, but it crops the edges slightly and can look wobbly if the shake is extreme. Step 3: Let it analyse fully before judging the result. Step 4: If it looks warped, lower the Smoothness value or use a different shot.</p>"
+      "prompt": "<p><strong>Problem 3.</strong> A server costs 0.04 per hour. It should run 10 hours a day for 20 days but is left on for 30 full days. What is the intended cost, the actual cost, and the waste?</p>",
+      "solution": "<p><strong>Answer:</strong> Step 1: Intended: 10 × 20 = 200 hours × 0.04 = 8.00. Step 2: Actual: 30 × 24 = 720 hours × 0.04 = 28.80. Step 3: Waste = 28.80 − 8.00 = 20.80.</p>"
     },
     {
-      "prompt": "<p><strong>Problem 4.</strong> You must deliver the same video for YouTube (1080p) and as a master to keep. What do you export for each?</p>",
-      "solution": "<p><strong>Answer:</strong> Step 1: YouTube: H.264 in MP4, YouTube 1080p Full HD preset, VBR 2-pass, frame rate matched to the source. Step 2: Master: ProRes or DNxHR at the sequence resolution — a big file with no quality loss for future edits. Step 3: Queue both in Media Encoder so you can keep working. Step 4: Watch each finished file once through before sending.</p>"
+      "prompt": "<p><strong>Problem 4.</strong> A classmate says they do not understand this module's main idea: “Distinguish sync, sharing, and backup, and set permissions deliberately.” Explain it to them in three short sentences, in plain words.</p>",
+      "solution": "<p><strong>Answer:</strong> Step 1: Start with the plain idea — Distinguish sync, sharing, and backup, and set permissions deliberately. Step 2: Give one concrete example from the module sections. Step 3: End with what the classmate should be able to do or spot after learning it. A good answer uses no jargon without explaining it.</p>"
     },
     {
-      "prompt": "<p><strong>Problem 5.</strong> The exported video is only 12 seconds long, but the timeline is 60 seconds. What went wrong?</p>",
-      "solution": "<p><strong>Answer:</strong> Step 1: The export range was set to the Work Area instead of the Entire Sequence. Step 2: Set the range to Entire Sequence (or set the Work Area to cover the whole timeline). Step 3: Re-export. Step 4: Always check the duration shown in the export dialog before clicking Export.</p>"
+      "prompt": "<p><strong>Problem 5.</strong> Write a short scenario (3–4 sentences) in which someone gets “Cloud storage” wrong, and explain what the correct understanding or action would be.</p>",
+      "solution": "<p><strong>Answer:</strong> Step 1: The scenario shows the mistake clearly. Step 2: The correct view is: Cloud storage — Keeping files on a provider’s servers, accessible from your devices over the internet. Step 3: The fix follows from that definition and from the module's accuracy and safety rules. A good answer names the mistake, the correct fact, and the correct action.</p>"
     },
     {
-      "prompt": "<p><strong>Problem 6.</strong> A clip's colours look right on your laptop but wrong on a client's screen. What do you check?</p>",
-      "solution": "<p><strong>Answer:</strong> Step 1: Check the scopes — the Waveform and Vectorscope do not lie, even if the screen does. Step 2: Check whether the footage is log and needs an input LUT. Step 3: Export with the correct colour space (Rec. 709 for standard video). Step 4: Remember that uncalibrated screens differ; the scopes are the ground truth.</p>"
+      "prompt": "<p><strong>Problem 6.</strong> What is the single most important accuracy or safety point in this module, and what could go wrong if someone ignores it?</p>",
+      "solution": "<p><strong>Answer:</strong> Step 1: Name the point — it comes from this module's objectives: Compute cloud costs: hourly servers, storage overages, backup storage. Step 2: Explain why it matters in plain words. Step 3: Describe one realistic consequence of ignoring it, and the correct habit instead. A good answer is specific to this module, not a general statement about being careful.</p>"
     }
   ],
   "quiz": [
     {
-      "q": "What is the correct order for colour work?",
+      "q": "Capstone review: what does the term “IaaS” mean?",
       "choices": [
-        "Grade first, then correct",
-        "Correct first, then grade",
-        "Apply a LUT and stop",
-        "Export first, then correct"
+        "Platform as a Service: renting a managed platform for building and running applications without managing servers.",
+        "Cloud infrastructure owned by a provider and shared among many customers.",
+        "Infrastructure as a Service: renting virtual servers, storage, and networking that you configure and manage.",
+        "Copying backed-up data back into place after loss, making it usable again."
       ],
-      "answer": 1,
-      "explanation": "Correct: (b). Correct first so shots look natural and consistent, then grade for style. (a) is wrong: grading an uncorrected shot bakes the colour cast into the style. (c) is wrong: a LUT is one step, not the whole job. (d) is wrong: exporting comes after colour work, not before."
+      "answer": 2,
+      "explanation": "Correct: (c). IaaS means: Infrastructure as a Service: renting virtual servers, storage, and networking that you configure and manage. (a) is the definition of PaaS, not of IaaS. (b) is the definition of Public cloud, not of IaaS. (d) is the definition of Restore, not of IaaS."
     },
     {
-      "q": "Which scope do you use to judge exposure?",
+      "q": "Capstone review: which term means: Cloud infrastructure dedicated to a single organisation, whether on its premises or hosted for it alone.",
       "choices": [
-        "Vectorscope",
-        "Waveform",
-        "Histogram only",
-        "Audio meters"
-      ],
-      "answer": 1,
-      "explanation": "Correct: (b). The Waveform shows brightness from black to white. (a) is wrong: the Vectorscope shows colour. (c) is wrong: the histogram shows the tonal spread but not where in the frame the tones are. (d) is wrong: audio meters show sound levels."
-    },
-    {
-      "q": "What does VBR 2-pass do?",
-      "choices": [
-        "Exports twice as fast",
-        "Encodes in two passes for the best quality at a given file size",
-        "Doubles the resolution",
-        "Removes the audio"
-      ],
-      "answer": 1,
-      "explanation": "Correct: (b). VBR 2-pass analyses the whole video first, then encodes with the best bitrate distribution — slower, but better quality. (a) is wrong: two passes take longer, not shorter. (c) is wrong: bitrate does not change resolution. (d) is wrong: audio is unaffected."
-    },
-    {
-      "q": "Which codec and container are the standard for online video?",
-      "choices": [
-        "ProRes in MOV",
-        "H.264 in MP4",
-        "DNxHR in MXF",
-        "AVI uncompressed"
-      ],
-      "answer": 1,
-      "explanation": "Correct: (b). H.264 in MP4 plays everywhere and is what YouTube, Instagram, and Vimeo accept. (a) is wrong: ProRes is a master codec, not a delivery codec. (c) is wrong: DNxHR is also a master codec. (d) is wrong: uncompressed AVI files are enormous and unsuitable for the web."
-    },
-    {
-      "q": "What is a keyframe?",
-      "choices": [
-        "A single still image exported from a video",
-        "A marked value at a point in time, with Premiere Pro animating the change between keyframes",
-        "The first frame of a clip",
-        "A type of transition"
-      ],
-      "answer": 1,
-      "explanation": "Correct: (b). Keyframes animate a setting over time — position, opacity, or an effect value. (a) is wrong: exporting a still is a different feature. (c) is wrong: the first frame is just the first frame. (d) is wrong: a transition joins two clips."
-    },
-    {
-      "q": "What does Warp Stabilizer do?",
-      "choices": [
-        "Sharpens a blurry photo",
-        "Smooths shaky handheld footage",
-        "Removes background noise",
-        "Speeds up rendering"
-      ],
-      "answer": 1,
-      "explanation": "Correct: (b). Warp Stabilizer analyses motion and smooths shaky footage, at the cost of a slight crop. (a) is wrong: sharpening is a different effect. (c) is wrong: noise removal is an audio effect. (d) is wrong: stabilising adds render time, it does not speed it up."
-    },
-    {
-      "q": "What is a LUT?",
-      "choices": [
-        "A saved colour transform, used to convert log footage or apply a style",
-        "A type of audio effect",
-        "A video file format",
-        "A timeline track"
+        "Private cloud",
+        "Anyone-with-the-link",
+        "Sharing permission",
+        "Backup"
       ],
       "answer": 0,
-      "explanation": "Correct: (a). A LUT (Look-Up Table) maps colours from one look to another. (b) is wrong: audio effects are in the Audio Effects folder. (c) is wrong: video formats are codecs and containers such as H.264/MP4. (d) is wrong: tracks are the rows on the timeline."
+      "explanation": "Correct: (a). Private cloud is the term for: Cloud infrastructure dedicated to a single organisation, whether on its premises or hosted for it alone. (b) Anyone-with-the-link means A sharing setting where possession of the link alone grants access, with no sign-in required. (c) Sharing permission means A setting deciding who may view or edit a shared file or folder. (d) Backup means A copy of data kept so the original can be restored after loss or damage."
     },
     {
-      "q": "Why use Adobe Media Encoder instead of exporting directly?",
+      "q": "Which of the following is TRUE about Anyone-with-the-link?",
       "choices": [
-        "It makes the video shorter",
-        "It queues exports so you can keep editing while they render, and exports several versions at once",
-        "It improves the colour",
-        "It is the only way to export"
+        "Cloud infrastructure dedicated to a single organisation, whether on its premises or hosted for it alone.",
+        "Platform as a Service: renting a managed platform for building and running applications without managing servers.",
+        "A sharing setting where possession of the link alone grants access, with no sign-in required.",
+        "A copy of data kept so the original can be restored after loss or damage."
+      ],
+      "answer": 2,
+      "explanation": "Correct: (c). Anyone-with-the-link: A sharing setting where possession of the link alone grants access, with no sign-in required. (a) describes Private cloud, not Anyone-with-the-link. (b) describes PaaS, not Anyone-with-the-link. (d) describes Backup, not Anyone-with-the-link."
+    },
+    {
+      "q": "Capstone review: which term means: Software as a Service: finished software used over the internet, fully run by the provider.",
+      "choices": [
+        "Private cloud",
+        "SaaS",
+        "Restore",
+        "Incremental backup"
       ],
       "answer": 1,
-      "explanation": "Correct: (b). Media Encoder renders in the background and handles multiple versions in one queue. (a) is wrong: it does not change the duration. (c) is wrong: colour is set in Lumetri, not the encoder. (d) is wrong: File > Export > Media exports directly from Premiere Pro."
+      "explanation": "Correct: (b). SaaS is the term for: Software as a Service: finished software used over the internet, fully run by the provider. (a) Private cloud means Cloud infrastructure dedicated to a single organisation, whether on its premises or hosted for it alone. (c) Restore means Copying backed-up data back into place after loss, making it usable again. (d) Incremental backup means A backup copying only data changed since the last backup; restoring needs the full backup plus each incremental."
+    },
+    {
+      "q": "What does the term “Restore” mean?",
+      "choices": [
+        "Cloud infrastructure owned by a provider and shared among many customers.",
+        "A backup guideline: three copies, on two different media, with one copy off site.",
+        "Copying backed-up data back into place after loss, making it usable again.",
+        "Stored earlier versions of a file that can be viewed or restored within a retention window."
+      ],
+      "answer": 2,
+      "explanation": "Correct: (c). Restore means: Copying backed-up data back into place after loss, making it usable again. (a) is the definition of Public cloud, not of Restore. (b) is the definition of 3-2-1 rule, not of Restore. (d) is the definition of Version history, not of Restore."
+    },
+    {
+      "q": "Which of the following is TRUE about Sync?",
+      "choices": [
+        "Platform as a Service: renting a managed platform for building and running applications without managing servers.",
+        "Automatically copying changes between devices and cloud storage so all copies match.",
+        "Copying backed-up data back into place after loss, making it usable again.",
+        "Software as a Service: finished software used over the internet, fully run by the provider."
+      ],
+      "answer": 1,
+      "explanation": "Correct: (b). Sync: Automatically copying changes between devices and cloud storage so all copies match. (a) describes PaaS, not Sync. (c) describes Restore, not Sync. (d) describes SaaS, not Sync."
+    },
+    {
+      "q": "A team wants to deploy code without managing servers or operating systems. The model is:",
+      "choices": [
+        "IaaS",
+        "PaaS",
+        "SaaS",
+        "Private cloud hardware"
+      ],
+      "answer": 1,
+      "explanation": "Correct: (b). PaaS provides the managed platform; the team brings code. (a) is wrong: IaaS means managing the OS. (c) is wrong: SaaS is finished software, not a deployment platform. (d) is wrong: owning hardware is the opposite of the requirement."
+    },
+    {
+      "q": "Ransomware encrypts a synced folder and sync spreads the damage. What would have preserved clean files?",
+      "choices": [
+        "Faster sync",
+        "A tested backup with older versions, separate from sync",
+        "Wider sharing",
+        "A second sync account"
+      ],
+      "answer": 1,
+      "explanation": "Correct: (b). Backups hold pre-attack versions sync cannot overwrite. (a) spreads damage faster. (c) widens exposure. (d) mirrors the same encrypted state."
     }
   ],
-  "studyGuide": "\n<h3>Module 10 — ACP Premiere Pro Review: Effects, Color & Export: Quick Reference</h3>\n<p><strong>Core idea:</strong> Correct first, grade second, and export the right version for the right place.</p>\n<p><strong>Effects:</strong> Drag from the Effects panel · adjust in Effect Controls · stopwatch turns on keyframes · save presets · less is more · Warp Stabilizer smooths shake.</p>\n<p><strong>Lumetri:</strong> Basic Correction (white balance, exposure, contrast) → Creative Looks → Curves → Wheels → HSL Secondary · LUTs are saved colour transforms.</p>\n<p><strong>Keyframes:</strong> Animate position, opacity, or any effect over time · speed ramping uses Time Remapping.</p>\n<p><strong>Scopes:</strong> Waveform = exposure · Vectorscope = colour · screens lie, scopes do not.</p>\n<p><strong>Export:</strong> H.264 in MP4 for online · YouTube 1080p or Match Source preset · match the source frame rate · VBR 2-pass for quality · ProRes/DNxHR for masters · Media Encoder queues exports · check the export range.</p>\n<p><strong>Watch out:</strong> Grading before correcting; exporting the Work Area instead of the Entire Sequence.</p>\n<p><strong>Self-check:</strong> Correct then grade a shot, animate a title with keyframes, and export for YouTube and as a master, without looking. If you can, you have this module.</p>\n"
+  "studyGuide": "\n<h3>Module 10 — Cloud Review: Models, Storage, Backup & Virtualization: Quick Reference</h3>\n<p><strong>Core idea:</strong> Place services into IaaS, PaaS, and SaaS and state who manages what.</p>\n<p><strong>Key terms:</strong> IaaS · PaaS · SaaS · Public cloud · Private cloud · Cloud storage · Sync · Sharing permission.</p>\n<p><strong>Remember:</strong></p>\n<ul>\n<li>Place services into IaaS, PaaS, and SaaS and state who manages what.</li>\n<li>Distinguish sync, sharing, and backup, and set permissions deliberately.</li>\n<li>Design backups by the 3-2-1 rule with tested restores.</li>\n</ul>\n<p><strong>Watch out:</strong> Snapshots are not backups, and sync is not backup — tested off-site copies are.</p>\n<p><strong>Self-check:</strong> Explain the module's main idea out loud in plain words, without looking. If you can, you have this module.</p>\n"
 };

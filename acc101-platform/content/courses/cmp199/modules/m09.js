@@ -1,237 +1,234 @@
+// cmp199 - Module 9: Data Analysis Review: pandas, Ethics & Reporting
 module.exports = {
   "number": 9,
-  "slug": "acp-premiere-review-editing-timeline-audio",
-  "title": "ACP Premiere Pro Review: Editing, Timeline & Audio",
+  "slug": "data-review-pandas-ethics-reporting",
+  "title": "Data Analysis Review: pandas, Ethics & Reporting",
   "estTime": "3–4 hours",
   "objectives": [
-    "Set up a Premiere Pro project: import media, create a sequence, and organise the Project panel.",
-    "Edit on the timeline: selection, razor, ripple, rolling, slip, and slide edits.",
-    "Use in and out points, markers, and the Source monitor to choose the best moments.",
-    "Edit audio: levels, fades, the Essential Sound panel, and syncing sound to picture.",
-    "Add titles, captions, and basic transitions that serve the story."
+    "Read pandas operations: read_csv, boolean filters, groupby.",
+    "Explain why scripts beat manual repetition for recurring analysis.",
+    "Apply data minimisation and anonymisation before sharing.",
+    "Build a message-first report with honest limits.",
+    "State what this app cannot do and where real practice happens."
   ],
   "sections": [
     {
-      "heading": "Setting Up: Projects, Sequences, and the Timeline",
-      "html": "<p>A Premiere Pro project is a container: it holds your media, your <strong>sequences</strong> (timelines), and your edits — but the media files themselves stay where they are on your drive, so never move or rename them after importing. Import with <strong>File &gt; Import</strong> or by dragging files into the <strong>Project panel</strong>, and organise with bins (folders) for video, audio, music, and graphics. A <strong>sequence</strong> is one timeline with its own settings: frame size (1920×1080 is the common choice), frame rate (24, 25, or 30 fps), and audio settings. The easiest way to make a sequence is to drag your first clip onto the Timeline panel — Premiere Pro matches the sequence to the clip.</p>\n<p>The interface has four main panels: the <strong>Project panel</strong> (your media), the <strong>Source monitor</strong> (where you preview and trim a clip before using it), the <strong>Program monitor</strong> (what the timeline looks like now), and the <strong>Timeline panel</strong> (where the edit happens). <strong>Video tracks</strong> (V1, V2, V3) stack upward; <strong>audio tracks</strong> (A1, A2, A3) stack downward. The <strong>playhead</strong> is the vertical line showing the current frame. Learn the transport shortcuts: <strong>spacebar</strong> plays and pauses, <strong>J</strong> plays backwards, <strong>K</strong> pauses, <strong>L</strong> plays forwards (press twice for double speed), and the <strong>arrow keys</strong> step one frame at a time.</p>"
+      "heading": "pandas Logic, Reviewed",
+      "html": "<p>read_csv loads a table into a DataFrame; boolean filters select rows by condition; groupby summarises per category like a pivot. The exam tests reading code: given a snippet, predict the output. Clean before grouping — “North” and “north” split totals in code exactly as in spreadsheets. This app cannot run code; real practice happens in free Python and VS Code.</p>\n<p><strong>Python.</strong> A popular, beginner-friendly programming language widely used for data analysis. </p>\n<p><strong>pandas.</strong> A Python library for working with tabular data, built around the DataFrame. </p>\n<p><strong>DataFrame.</strong> The pandas table object: rows and columns of labelled data, like a tidy spreadsheet table. </p>\n<p><div class=\"callout\"><strong>Key idea:</strong> read_csv, filter, groupby — predict outputs. Clean before grouping, in code as in sheets.</div></p>\n"
     },
     {
-      "heading": "Cutting: The Editing Tools",
-      "html": "<p>Cutting is the core skill. The <strong>Selection tool (V)</strong> moves clips and trims their edges by dragging. The <strong>Razor tool (C)</strong> cuts a clip at the playhead — click once and the clip splits in two. The <strong>Track Select Forward tool (A)</strong> grabs everything after a point on a track, so you can move a whole section at once. <strong>Trimming</strong> means dragging a clip's edge to make it longer or shorter; hold <strong>Ctrl/Cmd</strong> while trimming to ripple — the clips after it close the gap automatically.</p>\n<p>The edit types matter for the exam. A <strong>ripple edit</strong> trims a clip and shifts everything after it, so there is no gap. A <strong>rolling edit</strong> moves the cut point between two clips — one gets longer as the other gets shorter, and the total length stays the same. A <strong>slip</strong> moves the footage inside a clip without moving the clip itself (the in and out points slide along the source). A <strong>slide</strong> moves a clip along the timeline while its neighbours stretch or shrink to fill the space. <strong>Insert</strong> (comma key) drops a clip in and pushes everything after it along; <strong>Overwrite</strong> (period key) drops it on top, replacing what is there. And <strong>snapping</strong> (S) makes clip edges and the playhead snap together — turn it off when you need a free, frame-accurate placement.</p>"
+      "heading": "Ethics and Privacy, Reviewed",
+      "html": "<p>Privacy protects personal information; ethics governs fair use. Minimise collection, anonymise before sharing, merge groups too small to protect individuals, and remember combinations can re-identify. Ethics scenarios ask what may be shared and what must be withheld; the safe answer shares summaries, not raw personal data.</p>\n<p><strong>Series.</strong> One column of a DataFrame, holding a single variable’s values. </p>\n<p><strong>read_csv.</strong> The pandas function that loads a CSV file into a DataFrame. </p>\n<p><strong>Data privacy.</strong> Protecting personal information by controlling how it is collected, stored, accessed, shared, and deleted. </p>\n<p><div class=\"callout\"><strong>Key idea:</strong> Minimise, anonymise, merge small groups. Share summaries, never raw personal data.</div></p>\n"
     },
     {
-      "heading": "Choosing the Best Moments: In, Out, and Markers",
-      "html": "<p>Good editing is mostly choosing. In the <strong>Source monitor</strong>, watch a clip and press <strong>I</strong> to mark the in point where the good part starts and <strong>O</strong> to mark the out point where it ends, then drag just that part to the timeline — you never need the whole clip. <strong>Markers (M)</strong> flag moments on the timeline: the beat where the music changes, the line of dialogue that starts the next scene, a mistake to fix. Double-click a marker to add a note.</p>\n<p>Cut on the action, not after it: if someone stands up, cut in the middle of the movement and the viewer's eye follows the motion instead of noticing the cut. Cut on the beat for music videos and montages. Keep a shot as long as it earns its place and no longer — a shot that overstays its welcome is the most common beginner fault. And watch the <strong>safe margins</strong>: keep titles and important action inside the safe area so nothing is cut off on a television or a phone.</p>"
+      "heading": "Reporting, Reviewed",
+      "html": "<p>Dashboards carry few numbers, each with a comparison; reports lead with the takeaway and state sources, coverage, and data dates. A takeaway must claim no more than the numbers support. Reporting scenarios test overclaiming: the dramatic sentence the data cannot carry is always the wrong choice.</p>\n<p><strong>Data ethics.</strong> Using data fairly and responsibly, beyond merely obeying the law. </p>\n<p><strong>Personal data.</strong> Information relating to an identifiable person, such as a name, email address, or location. </p>\n<p><strong>Data minimisation.</strong> Collecting only the data a stated purpose actually needs. </p>\n<p><div class=\"callout\"><strong>Key idea:</strong> Few numbers with comparisons; takeaways sized to evidence; sources and limits stated.</div></p>\n"
     },
     {
-      "heading": "Audio, Titles, Captions, and Transitions",
-      "html": "<p>Viewers forgive a soft picture; they do not forgive bad sound. Keep dialogue peaking around <strong>-12 dB to -6 dB</strong> on the audio meters — never hitting 0 dB, which is clipping (distortion that cannot be fixed later). Drag the <strong>volume line</strong> on a clip up or down, or use the Audio Clip Mixer for finer control. <strong>Fades</strong> stop audio starting and stopping abruptly: a short fade in at the start and a fade out at the end, or a <strong>crossfade</strong> between two clips, keeps the sound smooth.</p>\n<p>The <strong>Essential Sound panel</strong> (Window &gt; Essential Sound) is the fast route: tag a clip as <strong>Dialogue</strong>, <strong>Music</strong>, <strong>Sound Effects</strong>, or <strong>Ambience</strong>, then use the presets — Loudness auto-match for dialogue, <strong>ducking</strong> to drop the music under the voice automatically, and noise reduction for a hissy recording. <strong>Syncing</strong> separate audio (for example, a voice recorded on a phone) means matching the waveforms: line up the spikes, or use Premiere Pro's Synchronize feature. If the audio drifts out of sync over a long clip, the frame rates do not match — check the sequence settings.</p>\n<p>Titles carry information the picture cannot. Use the <strong>Type tool (T)</strong> to click on the Program monitor and type, then style it in the Essential Graphics panel: font, size, colour, and position. A <strong>lower third</strong> is the name-and-title bar at the bottom of the frame — keep it on screen long enough to read (at least 3 seconds) and out of the safe-margin edge. <strong>Captions</strong> (Window &gt; Text &gt; Captions) make a video accessible and are watched by many viewers with the sound off; Premiere Pro can transcribe speech automatically and you correct the result.</p>\n<p><strong>Transitions</strong> join two clips. The <strong>cross dissolve</strong> is the workhorse — a gentle blend that says 'time passed' or 'we are somewhere else now'. A <strong>dip to black</strong> marks a bigger break, and a <strong>wipe</strong> is a stylistic choice for energetic edits. The rule is restraint: if the viewer notices the transition, it is probably the wrong one. A hard cut is the most common transition in professional work, and the right choice most of the time.</p>"
+      "heading": "Computed Review",
+      "html": "<p>Expect filter percentages, groupby averages, and small-group merging calculations. Percentages divide part by whole; group averages divide group totals by group counts; merged-group rates recompute from combined counts, never by averaging percentages. That last trap — averaging percentages — is a favourite.</p>\n<p><strong>Consent.</strong> A person’s clear agreement to a specific use of their data, given with understanding of that use. </p>\n<p><strong>Dashboard.</strong> A one-screen display of the key numbers needed to monitor or run something, designed for a quick glance. </p>\n<p><strong>KPI.</strong> A key performance indicator: one of a few chosen measures that track progress toward a goal. </p>\n<p><div class=\"callout\"><strong>Key idea:</strong> Recompute merged rates from counts. Never average percentages.</div></p>\n"
     },
     {
-      "heading": "Module Recap and Common Mistakes",
-      "html": "<p><strong>Takeaways:</strong></p>\n<ul>\n<li>Setup: import into bins, drag the first clip to the timeline to make a matching sequence; video tracks stack up, audio tracks stack down.</li><li>Cutting: Razor (C) cuts, ripple closes the gap, rolling moves the cut point, slip moves the footage inside a clip, slide moves the clip; insert (,) pushes, overwrite (.) replaces.</li><li>Choosing moments: I and O mark in and out in the Source monitor; M adds markers; cut on the action and on the beat.</li><li>Audio: dialogue -12 to -6 dB, never 0 dB; Essential Sound tags Dialogue/Music/SFX/Ambience; ducking drops music under voice; fades stop abrupt starts.</li><li>Titles and transitions: lower thirds readable for 3+ seconds, captions for accessibility, cross dissolve is the workhorse, hard cuts are the default.</li>\n</ul>\n<div class=\"callout\"><strong>Common mistake:</strong> Moving or renaming media files after importing — Premiere Pro loses the link and shows Media Offline.</div><div class=\"callout\"><strong>Common mistake:</strong> Letting audio hit 0 dB. Clipping cannot be fixed later; keep dialogue at -12 to -6 dB.</div>\n<p><strong>Ready-to-Work link:</strong> If you can build a sequence, cut a scene with ripple and rolling edits, and mix dialogue over ducked music, you have this module. Module 10 is effects, colour, and export.</p>"
+      "heading": "Module Recap and Exam Tactics",
+      "html": "<p>This review covers cmp113 Modules 8, 11, and 12. The data exam ends with ethics and reporting scenarios where the responsible, limited claim wins. When two answers both compute correctly, choose the one that protects people and states its limits.</p>\n<p><strong>Metric.</strong> A measured number used to track something, such as orders per day or average basket value. </p>\n<p><strong>Target.</strong> The value a metric is aiming for, shown beside the actual value so progress can be judged. </p>\n<p><strong>Comparison period.</strong> The earlier period a current number is measured against, such as the same month last year. </p>\n<p><div class=\"callout\"><strong>Key idea:</strong> When computations tie, choose the answer that protects people and states its limits.</div></p>\n"
     }
   ],
   "keyTerms": [
     {
-      "term": "Sequence",
-      "def": "One timeline in a project, with its own frame size, frame rate, and audio settings."
+      "term": "Python",
+      "def": "A popular, beginner-friendly programming language widely used for data analysis."
     },
     {
-      "term": "Project panel",
-      "def": "Where imported media lives, organised in bins."
+      "term": "pandas",
+      "def": "A Python library for working with tabular data, built around the DataFrame."
     },
     {
-      "term": "Source monitor",
-      "def": "Where you preview and trim a clip before placing it on the timeline."
+      "term": "DataFrame",
+      "def": "The pandas table object: rows and columns of labelled data, like a tidy spreadsheet table."
     },
     {
-      "term": "Program monitor",
-      "def": "Shows what the timeline looks like at the playhead."
+      "term": "Series",
+      "def": "One column of a DataFrame, holding a single variable’s values."
     },
     {
-      "term": "Playhead",
-      "def": "The vertical line on the timeline showing the current frame."
+      "term": "read_csv",
+      "def": "The pandas function that loads a CSV file into a DataFrame."
     },
     {
-      "term": "Razor tool",
-      "def": "Cuts a clip at the playhead (shortcut C)."
+      "term": "Data privacy",
+      "def": "Protecting personal information by controlling how it is collected, stored, accessed, shared, and deleted."
     },
     {
-      "term": "Ripple edit",
-      "def": "Trims a clip and shifts everything after it, so no gap is left."
+      "term": "Data ethics",
+      "def": "Using data fairly and responsibly, beyond merely obeying the law."
     },
     {
-      "term": "Rolling edit",
-      "def": "Moves the cut point between two clips; one gets longer as the other gets shorter."
+      "term": "Personal data",
+      "def": "Information relating to an identifiable person, such as a name, email address, or location."
     },
     {
-      "term": "Slip edit",
-      "def": "Moves the footage inside a clip without moving the clip on the timeline."
+      "term": "Data minimisation",
+      "def": "Collecting only the data a stated purpose actually needs."
     },
     {
-      "term": "Slide edit",
-      "def": "Moves a clip along the timeline while its neighbours stretch or shrink."
+      "term": "Consent",
+      "def": "A person’s clear agreement to a specific use of their data, given with understanding of that use."
     },
     {
-      "term": "In / out points",
-      "def": "Marks (I and O) that choose which part of a source clip to use."
+      "term": "Dashboard",
+      "def": "A one-screen display of the key numbers needed to monitor or run something, designed for a quick glance."
     },
     {
-      "term": "Marker",
-      "def": "A flag on the timeline (M) marking a moment, with an optional note."
+      "term": "KPI",
+      "def": "A key performance indicator: one of a few chosen measures that track progress toward a goal."
     },
     {
-      "term": "Essential Sound panel",
-      "def": "Tags clips as Dialogue, Music, SFX, or Ambience and offers presets such as loudness and ducking."
+      "term": "Metric",
+      "def": "A measured number used to track something, such as orders per day or average basket value."
     },
     {
-      "term": "Ducking",
-      "def": "Automatically lowering music under dialogue."
+      "term": "Target",
+      "def": "The value a metric is aiming for, shown beside the actual value so progress can be judged."
     },
     {
-      "term": "Clipping",
-      "def": "Audio distortion when the level hits 0 dB; it cannot be fixed afterwards."
-    },
-    {
-      "term": "Lower third",
-      "def": "A name-and-title bar at the bottom of the frame."
-    },
-    {
-      "term": "Cross dissolve",
-      "def": "A gentle blend between two clips; the most common transition."
+      "term": "Comparison period",
+      "def": "The earlier period a current number is measured against, such as the same month last year."
     }
   ],
   "video": {
-    "title": "Get To Know the Timeline — Adobe Premiere Pro Tutorial",
-    "embedUrl": "https://www.youtube.com/embed/F4szUhz_2DA",
-    "note": "A guided tour of the Premiere Pro timeline: tracks, tools, and trimming. Follow along with your own clips and make the same cuts as the video shows them.",
+    "title": "Complete Python Pandas Data Science Tutorial! (Reading CSV/Excel files, Sorting, Filtering, Groupby)",
+    "embedUrl": "https://www.youtube.com/embed/vmEHCJofslg",
+    "note": "pandas and data-ethics reviews. Predict each script’s output before it runs.",
     "more": [
       {
-        "title": "Premiere Pro Tutorial for Beginners (Filmora)",
-        "url": "https://www.youtube.com/watch?v=CdPqW6mpaIs"
+        "title": "Pandas & Python for Data Analysis by Example – Full Course for Beginners",
+        "url": "https://www.youtube.com/watch?v=gtjxAH8uaP0"
       },
       {
-        "title": "Import Video to Premiere Pro (Filmora)",
-        "url": "https://www.youtube.com/watch?v=th6BMmKPDUE"
+        "title": "Data Privacy and Ethics Explained | How Companies Use Your Data",
+        "url": "https://www.youtube.com/watch?v=a2ARXWLtszY"
+      },
+      {
+        "title": "The best stats you've ever seen - Hans Rosling",
+        "url": "https://www.youtube.com/watch?v=usdJgEwMinM"
       }
     ]
   },
   "assignment": [
     {
-      "prompt": "<p><strong>Problem 1.</strong> You import clips, then rename the video files on your hard drive. Premiere Pro shows 'Media Offline'. What happened, and what is the fix?</p>",
-      "solution": "<p><strong>Answer:</strong> Step 1: Premiere Pro links to media by file path — renaming or moving a file breaks the link. Step 2: Right-click the offline clip and choose Link Media, then point it at the renamed file. Step 3: To avoid it, organise and name files before importing, and never move them afterwards. Step 4: Keep the project file and media in one folder structure.</p>"
+      "prompt": "<p><strong>Problem 1.</strong> In your own words, explain what “Python” means and why it matters in this module. Use one example from the module.</p>",
+      "solution": "<p><strong>Answer:</strong> Step 1: Python — A popular, beginner-friendly programming language widely used for data analysis. Step 2: It matters because it supports this objective: Read pandas operations: read_csv, boolean filters, groupby. Step 3: A good answer names the term correctly, explains it in plain words, and gives one real example from the module sections.</p>"
     },
     {
-      "prompt": "<p><strong>Problem 2.</strong> You trim 2 seconds off the start of a clip in the middle of a timeline and a gap appears. Which edit should you have used, and what does it do?</p>",
-      "solution": "<p><strong>Answer:</strong> Step 1: A ripple edit — it trims the clip and shifts everything after it, so no gap is left. Step 2: Hold Ctrl/Cmd while trimming, or use the Ripple Edit tool (B). Step 3: A plain trim leaves a gap you must close by hand. Step 4: Check the whole timeline after a ripple — everything downstream moves.</p>"
+      "prompt": "<p><strong>Problem 2.</strong> Compare “pandas” and “DataFrame”. How are they different, and when would you use each one?</p>",
+      "solution": "<p><strong>Answer:</strong> Step 1: pandas — A Python library for working with tabular data, built around the DataFrame. Step 2: DataFrame — The pandas table object: rows and columns of labelled data, like a tidy spreadsheet table. Step 3: A good answer states both definitions accurately and gives one situation where each one is the right choice.</p>"
     },
     {
-      "prompt": "<p><strong>Problem 3.</strong> Dialogue peaks at 0 dB and sounds distorted. Music is louder than the voice. What do you fix, in order?</p>",
-      "solution": "<p><strong>Answer:</strong> Step 1: Lower the dialogue clip so it peaks around -12 to -6 dB — the distortion at 0 dB cannot be undone, so re-record if the original is clipped. Step 2: Lower the music further, or use ducking in the Essential Sound panel so the music drops under the voice. Step 3: Add short fades at the start and end of clips. Step 4: Listen through headphones before exporting.</p>"
+      "prompt": "<p><strong>Problem 3.</strong> Group A: 5 dissatisfied of 20. Group B: 1 dissatisfied of 10. A report averages the percentages (25% and 10%) to claim 17.5%. What is the correct combined rate?</p>",
+      "solution": "<p><strong>Answer:</strong> Step 1: Combined dissatisfied = 5 + 1 = 6; combined people = 20 + 10 = 30. Step 2: Correct rate = 6 ÷ 30 = 20%. Step 3: Averaging percentages (17.5%) is wrong because the groups differ in size; recompute from counts.</p>"
     },
     {
-      "prompt": "<p><strong>Problem 4.</strong> You need a 5-second moment from a 2-minute interview clip. What is the fastest way to get it onto the timeline?</p>",
-      "solution": "<p><strong>Answer:</strong> Step 1: Open the clip in the Source monitor. Step 2: Play it and press I where the good part starts and O where it ends. Step 3: Drag the marked section to the timeline, or use comma (insert) or period (overwrite). Step 4: Only the marked 5 seconds lands on the timeline — the rest of the clip stays in the Project panel.</p>"
+      "prompt": "<p><strong>Problem 4.</strong> A classmate says they do not understand this module's main idea: “Explain why scripts beat manual repetition for recurring analysis.” Explain it to them in three short sentences, in plain words.</p>",
+      "solution": "<p><strong>Answer:</strong> Step 1: Start with the plain idea — Explain why scripts beat manual repetition for recurring analysis. Step 2: Give one concrete example from the module sections. Step 3: End with what the classmate should be able to do or spot after learning it. A good answer uses no jargon without explaining it.</p>"
     },
     {
-      "prompt": "<p><strong>Problem 5.</strong> A lower third appears for 1 second and viewers cannot read it. What is wrong, and what is the fix?</p>",
-      "solution": "<p><strong>Answer:</strong> Step 1: It is on screen too briefly — a lower third needs at least 3 seconds to read. Step 2: Drag its edge to extend it. Step 3: Check it sits inside the safe margins and the text is large enough. Step 4: Play it back at full speed and read it yourself — if you cannot, the viewer cannot either.</p>"
+      "prompt": "<p><strong>Problem 5.</strong> Write a short scenario (3–4 sentences) in which someone gets “Data privacy” wrong, and explain what the correct understanding or action would be.</p>",
+      "solution": "<p><strong>Answer:</strong> Step 1: The scenario shows the mistake clearly. Step 2: The correct view is: Data privacy — Protecting personal information by controlling how it is collected, stored, accessed, shared, and deleted. Step 3: The fix follows from that definition and from the module's accuracy and safety rules. A good answer names the mistake, the correct fact, and the correct action.</p>"
     },
     {
-      "prompt": "<p><strong>Problem 6.</strong> Two clips show the same scene from different angles, and the cut between them feels jarring. What technique smooths it?</p>",
-      "solution": "<p><strong>Answer:</strong> Step 1: Cut on the action — make the cut in the middle of a movement so the eye follows the motion. Step 2: Or use a rolling edit to shift the cut point a few frames earlier or later. Step 3: Check the audio — a cut that lands on a word boundary feels smoother than one mid-word. Step 4: A cross dissolve can help, but a well-timed hard cut is usually better.</p>"
+      "prompt": "<p><strong>Problem 6.</strong> What is the single most important accuracy or safety point in this module, and what could go wrong if someone ignores it?</p>",
+      "solution": "<p><strong>Answer:</strong> Step 1: Name the point — it comes from this module's objectives: State what this app cannot do and where real practice happens. Step 2: Explain why it matters in plain words. Step 3: Describe one realistic consequence of ignoring it, and the correct habit instead. A good answer is specific to this module, not a general statement about being careful.</p>"
     }
   ],
   "quiz": [
     {
-      "q": "How do you make a sequence that matches your first clip?",
+      "q": "Capstone review: what does the term “Python” mean?",
       "choices": [
-        "File > New > Sequence and guess the settings",
-        "Drag the clip onto the Timeline panel",
-        "Import the clip twice",
-        "Rename the project"
+        "Collecting only the data a stated purpose actually needs.",
+        "One column of a DataFrame, holding a single variable’s values.",
+        "A popular, beginner-friendly programming language widely used for data analysis.",
+        "The pandas table object: rows and columns of labelled data, like a tidy spreadsheet table."
       ],
-      "answer": 1,
-      "explanation": "Correct: (b). Dragging a clip to the timeline creates a sequence matched to that clip's settings. (a) is wrong: guessing settings risks a mismatch. (c) is wrong: importing twice just makes two copies. (d) is wrong: renaming the project changes nothing about the sequence."
+      "answer": 2,
+      "explanation": "Correct: (c). Python means: A popular, beginner-friendly programming language widely used for data analysis. (a) is the definition of Data minimisation, not of Python. (b) is the definition of Series, not of Python. (d) is the definition of DataFrame, not of Python."
     },
     {
-      "q": "What does a ripple edit do?",
+      "q": "Capstone review: which term means: The pandas function that loads a CSV file into a DataFrame.",
       "choices": [
-        "Moves the footage inside a clip",
-        "Trims a clip and shifts everything after it so no gap is left",
-        "Moves the cut point between two clips",
-        "Deletes the whole track"
+        "read_csv",
+        "Metric",
+        "pandas",
+        "Personal data"
       ],
-      "answer": 1,
-      "explanation": "Correct: (b). A ripple edit trims and closes the gap by shifting downstream clips. (a) is wrong: that is a slip edit. (c) is wrong: that is a rolling edit. (d) is wrong: a ripple edit never deletes a track."
+      "answer": 0,
+      "explanation": "Correct: (a). read_csv is the term for: The pandas function that loads a CSV file into a DataFrame. (b) Metric means A measured number used to track something, such as orders per day or average basket value. (c) pandas means A Python library for working with tabular data, built around the DataFrame. (d) Personal data means Information relating to an identifiable person, such as a name, email address, or location."
     },
     {
-      "q": "What do I and O do in the Source monitor?",
+      "q": "Which of the following is TRUE about Data minimisation?",
       "choices": [
-        "Import and overwrite",
-        "Mark the in point and out point of the part to use",
-        "Insert and open",
-        "Zoom in and out"
+        "The value a metric is aiming for, shown beside the actual value so progress can be judged.",
+        "The earlier period a current number is measured against, such as the same month last year.",
+        "Collecting only the data a stated purpose actually needs.",
+        "A measured number used to track something, such as orders per day or average basket value."
       ],
-      "answer": 1,
-      "explanation": "Correct: (b). I marks where the good part starts, O marks where it ends. (a) is wrong: import is File > Import and overwrite is the period key. (c) is wrong: insert is the comma key. (d) is wrong: zooming is + and -."
+      "answer": 2,
+      "explanation": "Correct: (c). Data minimisation: Collecting only the data a stated purpose actually needs. (a) describes Target, not Data minimisation. (b) describes Comparison period, not Data minimisation. (d) describes Metric, not Data minimisation."
     },
     {
-      "q": "Where should dialogue peak on the audio meters?",
+      "q": "Capstone review: which term means: The pandas table object: rows and columns of labelled data, like a tidy spreadsheet table.",
       "choices": [
-        "0 dB",
-        "Around -12 dB to -6 dB",
-        "+6 dB",
-        "-40 dB"
+        "pandas",
+        "DataFrame",
+        "Comparison period",
+        "Personal data"
       ],
       "answer": 1,
-      "explanation": "Correct: (b). Dialogue should peak around -12 to -6 dB, leaving headroom. (a) is wrong: 0 dB is clipping, which distorts and cannot be fixed. (c) is wrong: +6 dB is beyond clipping. (d) is wrong: -40 dB is far too quiet."
+      "explanation": "Correct: (b). DataFrame is the term for: The pandas table object: rows and columns of labelled data, like a tidy spreadsheet table. (a) pandas means A Python library for working with tabular data, built around the DataFrame. (c) Comparison period means The earlier period a current number is measured against, such as the same month last year. (d) Personal data means Information relating to an identifiable person, such as a name, email address, or location."
     },
     {
-      "q": "What is ducking in the Essential Sound panel?",
+      "q": "What does the term “KPI” mean?",
       "choices": [
-        "Making the video quieter",
-        "Automatically lowering music under dialogue",
-        "Removing background noise",
-        "Adding echo"
+        "The value a metric is aiming for, shown beside the actual value so progress can be judged.",
+        "A Python library for working with tabular data, built around the DataFrame.",
+        "A key performance indicator: one of a few chosen measures that track progress toward a goal.",
+        "A measured number used to track something, such as orders per day or average basket value."
       ],
-      "answer": 1,
-      "explanation": "Correct: (b). Ducking drops the music level whenever dialogue is present. (a) is wrong: ducking affects the audio mix, not the video. (c) is wrong: noise reduction is a separate Essential Sound option. (d) is wrong: echo is an effect, not ducking."
+      "answer": 2,
+      "explanation": "Correct: (c). KPI means: A key performance indicator: one of a few chosen measures that track progress toward a goal. (a) is the definition of Target, not of KPI. (b) is the definition of pandas, not of KPI. (d) is the definition of Metric, not of KPI."
     },
     {
-      "q": "What happens if you rename a media file after importing it?",
+      "q": "Which of the following is TRUE about Data ethics?",
       "choices": [
-        "Nothing — Premiere Pro finds it",
-        "Premiere Pro shows Media Offline until you relink it",
-        "The project deletes itself",
-        "The clip is automatically re-imported"
+        "A one-screen display of the key numbers needed to monitor or run something, designed for a quick glance.",
+        "Using data fairly and responsibly, beyond merely obeying the law.",
+        "Information relating to an identifiable person, such as a name, email address, or location.",
+        "Protecting personal information by controlling how it is collected, stored, accessed, shared, and deleted."
       ],
       "answer": 1,
-      "explanation": "Correct: (b). Premiere Pro links by file path, so a rename breaks the link and shows Media Offline. (a) is wrong: it does not search for moved files. (c) is wrong: the project is not deleted. (d) is wrong: relinking is manual."
+      "explanation": "Correct: (b). Data ethics: Using data fairly and responsibly, beyond merely obeying the law. (a) describes Dashboard, not Data ethics. (c) describes Personal data, not Data ethics. (d) describes Data privacy, not Data ethics."
     },
     {
-      "q": "Which tool cuts a clip at the playhead?",
+      "q": "df[df[\"region\"]==\"North\"] returns what?",
       "choices": [
-        "Selection tool (V)",
-        "Razor tool (C)",
-        "Type tool (T)",
-        "Hand tool (H)"
+        "The original table with North rows deleted",
+        "A new table containing only North rows",
+        "A sorted table",
+        "An error"
       ],
       "answer": 1,
-      "explanation": "Correct: (b). The Razor tool (C) cuts a clip where you click. (a) is wrong: the Selection tool moves and trims clips. (c) is wrong: the Type tool adds text. (d) is wrong: the Hand tool moves around the canvas."
+      "explanation": "Correct: (b). A boolean filter returns rows meeting the condition. (a) reverses the logic. (c) is wrong: filtering does not sort. (d) is wrong: the syntax is valid."
     },
     {
-      "q": "How long should a lower third stay on screen at minimum?",
+      "q": "A report must break results down by a department of 2 people. The responsible approach:",
       "choices": [
-        "Half a second",
-        "At least 3 seconds",
-        "10 seconds",
-        "The whole video"
+        "Publish the pair’s results; accuracy first",
+        "Merge the small group into a larger one so individuals cannot be identified",
+        "Publish with names removed but department named",
+        "Ask the pair to consent to exposure"
       ],
       "answer": 1,
-      "explanation": "Correct: (b). A lower third needs at least 3 seconds for a viewer to read it. (a) is wrong: half a second is unreadable. (c) is wrong: 10 seconds is longer than needed and blocks the picture. (d) is wrong: a lower third is a temporary title, not a permanent overlay."
+      "explanation": "Correct: (b). Aggregation protects small groups. (a) exposes individuals. (c) still identifies the pair through the department. (d) is wrong: consent under workplace pressure is not a safeguard."
     }
   ],
-  "studyGuide": "\n<h3>Module 9 — ACP Premiere Pro Review: Editing, Timeline & Audio: Quick Reference</h3>\n<p><strong>Core idea:</strong> Choose the best moments, cut on the action, and protect the audio — viewers forgive soft pictures, not bad sound.</p>\n<p><strong>Setup:</strong> Import into bins · drag the first clip to the timeline to make a matching sequence · video tracks stack up, audio tracks stack down · never move media after importing.</p>\n<p><strong>Cutting:</strong> Razor (C) cuts · ripple closes the gap · rolling moves the cut · slip moves footage inside a clip · slide moves the clip · insert (,) pushes · overwrite (.) replaces.</p>\n<p><strong>Choosing:</strong> I and O mark in/out in the Source monitor · M adds markers · cut on the action and on the beat.</p>\n<p><strong>Audio:</strong> Dialogue -12 to -6 dB, never 0 dB · Essential Sound tags Dialogue/Music/SFX/Ambience · ducking drops music under voice · fades stop abrupt starts.</p>\n<p><strong>Titles:</strong> Lower thirds 3+ seconds · captions for accessibility · cross dissolve is the workhorse · hard cuts are the default.</p>\n<p><strong>Watch out:</strong> Renaming media after import (Media Offline); audio clipping at 0 dB.</p>\n<p><strong>Self-check:</strong> Build a sequence, cut a scene with ripple and rolling edits, and mix dialogue over ducked music, without looking. If you can, you have this module.</p>\n"
+  "studyGuide": "\n<h3>Module 9 — Data Analysis Review: pandas, Ethics & Reporting: Quick Reference</h3>\n<p><strong>Core idea:</strong> Read pandas operations: read_csv, boolean filters, groupby.</p>\n<p><strong>Key terms:</strong> Python · pandas · DataFrame · Series · read_csv · Data privacy · Data ethics · Personal data.</p>\n<p><strong>Remember:</strong></p>\n<ul>\n<li>Read pandas operations: read_csv, boolean filters, groupby.</li>\n<li>Explain why scripts beat manual repetition for recurring analysis.</li>\n<li>Apply data minimisation and anonymisation before sharing.</li>\n</ul>\n<p><strong>Watch out:</strong> Never average percentages — recompute combined rates from counts.</p>\n<p><strong>Self-check:</strong> Explain the module's main idea out loud in plain words, without looking. If you can, you have this module.</p>\n"
 };

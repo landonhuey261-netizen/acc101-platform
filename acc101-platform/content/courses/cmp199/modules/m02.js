@@ -1,241 +1,234 @@
+// cmp199 - Module 2: A+ Core 1 Review: Networking & Mobile Devices
 module.exports = {
   "number": 2,
-  "slug": "a-plus-core-1-review-networking-mobile",
+  "slug": "aplus-core1-networking-review",
   "title": "A+ Core 1 Review: Networking & Mobile Devices",
   "estTime": "3–4 hours",
   "objectives": [
-    "Explain IPv4 and IPv6 addressing, subnetting basics, and what DHCP, DNS, and APIPA do.",
-    "Match common ports and protocols (HTTP, HTTPS, DNS, DHCP, FTP, SSH, RDP, SMB, SMTP, POP3, IMAP) to their jobs.",
-    "Compare wired and wireless networking: 802.11 standards, channels, SSIDs, and WPA2/WPA3 security.",
-    "Set up a basic SOHO network: router, switch, access point, and the order to configure them.",
-    "Configure mobile devices: cellular data, Bluetooth, hotspots, tethering, MDM, and sync."
+    "Recall the key ports and protocols Core 1 tests.",
+    "Explain DHCP, DNS, and APIPA addressing in troubleshooting terms.",
+    "Compare Wi-Fi bands, channels, and security standards.",
+    "Describe the SOHO network setup order.",
+    "Recall mobile-device hardware and connectivity facts."
   ],
   "sections": [
     {
-      "heading": "IP Addresses: IPv4, IPv6, and How Devices Find Each Other",
-      "html": "<p>Every device on a network needs an address. <strong>IPv4</strong> addresses look like 192.168.1.10 — four numbers, each 0–255, separated by dots. A <strong>subnet mask</strong> (such as 255.255.255.0) divides the address into the network part and the host part. <strong>Private ranges</strong> (192.168.x.x, 10.x.x.x, 172.16–31.x.x) are for home and office networks; your router translates them to one public address. <strong>IPv6</strong> addresses are much longer (for example 2001:db8::1) because the world ran out of IPv4 addresses, and they are written in hexadecimal with colons.</p>\n<p>Two services make addressing work. <strong>DHCP</strong> hands out addresses automatically, along with the subnet mask, the default gateway (the router), and the DNS server — a device with no DHCP server gets an <strong>APIPA</strong> address starting 169.254, which means it cannot reach the internet. <strong>DNS</strong> turns names into addresses: when you type a website name, DNS finds its IP address. If a site works by IP but not by name, DNS is the suspect; if nothing works at all, check the address and the gateway first.</p>"
+      "heading": "Ports and Protocols",
+      "html": "<p>Memorise the working set: 21 FTP, 22 SSH, 23 Telnet (old and unencrypted — avoid), 25 SMTP, 53 DNS, 67/68 DHCP, 80 HTTP, 110 POP3, 143 IMAP, 443 HTTPS, 445 SMB, 3389 RDP. TCP resends lost data reliably; UDP is fast and unchecked. Port questions are pure recall wearing scenario clothes.</p>\n<p><strong>DNS.</strong> The service that turns names into IP addresses; port 53. </p>\n<p><strong>DHCP.</strong> The service that automatically hands out IP addresses to devices; ports 67/68. </p>\n<p><strong>APIPA.</strong> Automatic private addressing in the 169.254 range, used when no DHCP server answers. </p>\n<p><div class=\"callout\"><strong>Key idea:</strong> 53 DNS, 67/68 DHCP, 443 HTTPS, 3389 RDP. The port list is free marks if memorised.</div></p>\n"
     },
     {
-      "heading": "Ports and Protocols: The Numbers the Exam Loves",
-      "html": "<p>A <strong>port</strong> is a numbered door on a device: the IP address finds the machine, the port finds the service. <strong>TCP</strong> is reliable — it checks that data arrived and resends what was lost, which is why web pages, email, and file transfers use it. <strong>UDP</strong> is fast and does not check — used for streaming, DNS lookups, and voice/video calls where a lost packet matters less than delay.</p>\n<p>Memorise these: <strong>21</strong> FTP (file transfer), <strong>22</strong> SSH (secure remote shell), <strong>23</strong> Telnet (old, unencrypted — avoid), <strong>25</strong> SMTP (sending mail), <strong>53</strong> DNS, <strong>67/68</strong> DHCP, <strong>80</strong> HTTP (unencrypted web), <strong>110</strong> POP3 (mail download), <strong>143</strong> IMAP (mail sync), <strong>443</strong> HTTPS (encrypted web), <strong>445</strong> SMB (Windows file sharing), <strong>3389</strong> RDP (remote desktop). The exam asks these constantly — learn them as pairs: service, number, TCP or UDP, encrypted or not.</p>"
+      "heading": "Addressing: DHCP, DNS, APIPA",
+      "html": "<p>DHCP hands out IP addresses; DNS turns names into addresses. An address beginning 169.254 means APIPA — no DHCP server answered, so the device addressed itself. The classic diagnostic: ping by IP works but ping by name fails means DNS is broken. IPv4 is four dotted numbers; IPv6 is long hexadecimal.</p>\n<p><strong>TCP.</strong> A reliable transport protocol that resends lost data. </p>\n<p><strong>UDP.</strong> A fast transport protocol that does not check delivery. </p>\n<p><strong>WPA3.</strong> The current Wi-Fi security standard; WEP is broken and must not be used. </p>\n<p><div class=\"callout\"><strong>Key idea:</strong> 169.254 means no DHCP answered. IP works, name fails: blame DNS.</div></p>\n"
     },
     {
-      "heading": "Wired and Wireless: Cables, Wi-Fi, and Channels",
-      "html": "<p>Wired networking runs on <strong>twisted-pair Ethernet</strong>: Cat5e handles gigabit, Cat6 and Cat6a handle 10 gigabit over short runs, and the <strong>T568A/T568B</strong> colour schemes set the wire order (both ends the same for a straight-through cable). <strong>Plenum-rated</strong> cable is for air-handling spaces; <strong>shielded (STP)</strong> cable resists interference near power lines. Fibre carries data as light: <strong>multimode</strong> for short runs inside a building, <strong>single-mode</strong> for long runs between buildings.</p>\n<p>Wi-Fi uses the <strong>802.11</strong> standards: 802.11n (Wi-Fi 4), 802.11ac (Wi-Fi 5, 5 GHz only), and <strong>802.11ax (Wi-Fi 6/6E)</strong>, the current standard, which is faster and handles many devices better. The <strong>2.4 GHz</strong> band reaches further but is crowded and slower; <strong>5 GHz</strong> is faster but shorter range; <strong>6 GHz</strong> (Wi-Fi 6E) adds clean spectrum. On 2.4 GHz use only channels 1, 6, or 11 — the only three that do not overlap. The <strong>SSID</strong> is the network name, and <strong>WPA3</strong> is the current security standard; WPA2 is the previous one, and WEP is broken and must never be used.</p>"
+      "heading": "Wi-Fi: Bands, Channels, Security",
+      "html": "<p>802.11ax (Wi-Fi 6) is current. The 2.4 GHz band reaches further; 5 GHz is faster. On 2.4 GHz use channels 1, 6, or 11 to avoid overlap. WPA3 is the current security standard; WEP is broken and must never be chosen. Wireless questions test band trade-offs and security selection.</p>\n<p><strong>802.11ax.</strong> Wi-Fi 6, the current mainstream wireless standard. </p>\n<p><strong>SOHO.</strong> Small office / home office networking, with its standard modem-router setup order. </p>\n<p><strong>RDP.</strong> Remote Desktop Protocol, port 3389, for remote graphical access. </p>\n<p><div class=\"callout\"><strong>Key idea:</strong> 2.4 GHz for reach, 5 GHz for speed, channels 1/6/11, WPA3 always, WEP never.</div></p>\n"
     },
     {
-      "heading": "Setting Up a SOHO Network, and Mobile Devices",
-      "html": "<p>A <strong>SOHO</strong> (small office/home office) network has a simple shape: the <strong>modem</strong> brings the internet in (cable, DSL, or fibre ONT), the <strong>router</strong> shares it and hands out addresses, the <strong>switch</strong> adds wired ports, and the <strong>access point</strong> adds Wi-Fi. In most homes one box does modem, router, switch, and access point together. A <strong>firewall</strong> sits at the edge and blocks unwanted incoming traffic; <strong>NAT</strong> lets many private addresses share one public address.</p>\n<p>Set it up in order: connect the modem and confirm the internet light, connect the router and log in, change the default admin password, set a strong Wi-Fi password with WPA3, give the network a sensible SSID, and check that DHCP is on. Then test: a wired device first, then Wi-Fi, then a phone on the guest network. Keep the firmware updated — an old router firmware is one of the most common ways a home network gets attacked. A <strong>VLAN</strong> splits one switch into separate virtual networks (for example, keeping guest Wi-Fi away from office computers), and a <strong>VPN</strong> encrypts traffic over the internet so a remote worker connects safely.</p>\n<p>Phones and tablets connect in several ways. <strong>Cellular data</strong> runs on 4G LTE and <strong>5G</strong>; 5G is faster where it is available, 4G is the fallback. A <strong>SIM</strong> (or eSIM) identifies the device to the carrier; without it, there is no cellular service. A <strong>hotspot</strong> shares the phone's cellular connection over Wi-Fi, and <strong>tethering</strong> shares it over USB or Bluetooth. <strong>Bluetooth</strong> pairs short-range accessories — headphones, keyboards, car audio — and <strong>NFC</strong> handles tap-to-pay and quick pairing at very short range.</p>\n<p>Businesses manage fleets of phones with <strong>MDM (mobile device management)</strong>: it can push apps, enforce a lock screen, wipe a lost phone remotely, and separate work data from personal data. <strong>BYOD</strong> (bring your own device) means staff use their own phones for work; <strong>COPE</strong> (corporate-owned, personally enabled) means the company owns the phone but allows personal use. <strong>Synchronisation</strong> keeps mail, contacts, and calendars the same on every device — when sync breaks, check the account password and the sync settings before anything else. GPS, the accelerometer, and the gyroscope are the sensors apps rely on, and a phone that will not charge is usually a dirty port, a bad cable, or a worn battery — in that order.</p>"
+      "heading": "SOHO Setup and Mobile Devices",
+      "html": "<p>A small-office setup runs in order: modem, router, change the default admin password, set WPA3 Wi-Fi, then test wired before wireless. Mobile devices add their own facts: laptop displays and batteries, docking, mobile device management, and synchronisation. The exam loves the setup order and the default-password step.</p>\n<p><strong>HTTPS.</strong> Secure web traffic, port 443. </p>\n<p><strong>SSH.</strong> Secure shell for encrypted remote command-line access, port 22. </p>\n<p><strong>Gateway.</strong> The router address a device uses to reach other networks. </p>\n<p><div class=\"callout\"><strong>Key idea:</strong> Modem, router, change the password, WPA3, test wired first. Order is the answer.</div></p>\n"
     },
     {
-      "heading": "Module Recap and Common Mistakes",
-      "html": "<p><strong>Takeaways:</strong></p>\n<ul>\n<li>IP: IPv4 is four dotted numbers, IPv6 is long hex; DHCP hands out addresses, DNS turns names into addresses, APIPA 169.254 means no DHCP server.</li><li>Ports to know: 21 FTP, 22 SSH, 25 SMTP, 53 DNS, 80 HTTP, 110 POP3, 143 IMAP, 443 HTTPS, 445 SMB, 3389 RDP.</li><li>Wi-Fi: 802.11ax (Wi-Fi 6) is current, 2.4 GHz reaches further, 5 GHz is faster, use channels 1/6/11 on 2.4 GHz, WPA3 is the current security.</li><li>SOHO setup order: modem, router, change the admin password, WPA3 Wi-Fi, test wired then wireless.</li><li>Mobile: 5G/4G cellular, SIM identifies the device, hotspot shares data, MDM manages and can wipe company phones.</li>\n</ul>\n<div class=\"callout\"><strong>Common mistake:</strong> Confusing DNS and DHCP — DNS resolves names, DHCP hands out addresses. If a site works by IP but not by name, blame DNS.</div><div class=\"callout\"><strong>Common mistake:</strong> Using WEP or an open network. WEP is broken; WPA3 (or WPA2 at minimum) is the answer.</div>\n<p><strong>Ready-to-Work link:</strong> If you can recite the ten key ports, explain DHCP vs DNS, and set up a SOHO network in order, you have this module. Module 3 is troubleshooting: the six-step method applied to hardware and networks.</p>"
+      "heading": "Module Recap and Exam Tactics",
+      "html": "<p>Networking questions reward the diagnostic sequence: address, gateway, IP, name, path. Mobile questions reward component identification. When a stem mentions 169.254, answer DHCP failure without hesitation. When it mentions name resolution failing, answer DNS. Pattern recognition is speed, and speed is marks.</p>\n<p><strong>MDM.</strong> Mobile device management: centrally configuring and securing phones and tablets. </p>\n<p><strong>Docking station.</strong> A base that connects a laptop to power, displays, and peripherals at once. </p>\n<p><strong>Channel (Wi-Fi).</strong> A frequency slice within a band; on 2.4 GHz, channels 1, 6, and 11 avoid overlap. </p>\n<p><div class=\"callout\"><strong>Key idea:</strong> Recognise the patterns: 169.254 is DHCP, name-failure is DNS, WEP is always wrong.</div></p>\n"
     }
   ],
   "keyTerms": [
     {
-      "term": "IPv4 address",
-      "def": "Four numbers 0–255 separated by dots, for example 192.168.1.10; identifies a device on a network."
-    },
-    {
-      "term": "IPv6 address",
-      "def": "A much longer hexadecimal address with colons, for example 2001:db8::1; the replacement for IPv4."
-    },
-    {
-      "term": "Subnet mask",
-      "def": "A number such as 255.255.255.0 that divides an IP address into the network part and the host part."
+      "term": "DNS",
+      "def": "The service that turns names into IP addresses; port 53."
     },
     {
       "term": "DHCP",
-      "def": "Dynamic Host Configuration Protocol: hands out IP addresses, subnet mask, gateway, and DNS automatically."
-    },
-    {
-      "term": "DNS",
-      "def": "Domain Name System: turns website names into IP addresses."
+      "def": "The service that automatically hands out IP addresses to devices; ports 67/68."
     },
     {
       "term": "APIPA",
-      "def": "Automatic Private IP Addressing: a 169.254.x.x address a device gives itself when no DHCP server answers."
-    },
-    {
-      "term": "Default gateway",
-      "def": "The router address a device uses to reach other networks and the internet."
+      "def": "Automatic private addressing in the 169.254 range, used when no DHCP server answers."
     },
     {
       "term": "TCP",
-      "def": "Transmission Control Protocol: reliable, checks delivery, resends lost data — used for web, email, files."
+      "def": "A reliable transport protocol that resends lost data."
     },
     {
       "term": "UDP",
-      "def": "User Datagram Protocol: fast, no delivery check — used for streaming, DNS, and voice/video."
-    },
-    {
-      "term": "Port",
-      "def": "A numbered door on a device that identifies the service: 80 is HTTP, 443 is HTTPS, 53 is DNS."
-    },
-    {
-      "term": "802.11ax",
-      "def": "Wi-Fi 6: the current Wi-Fi standard, faster and better with many devices than 802.11ac."
-    },
-    {
-      "term": "SSID",
-      "def": "Service Set Identifier: the name of a Wi-Fi network."
+      "def": "A fast transport protocol that does not check delivery."
     },
     {
       "term": "WPA3",
-      "def": "Wi-Fi Protected Access 3: the current Wi-Fi security standard; WPA2 is the previous one, WEP is broken."
+      "def": "The current Wi-Fi security standard; WEP is broken and must not be used."
+    },
+    {
+      "term": "802.11ax",
+      "def": "Wi-Fi 6, the current mainstream wireless standard."
     },
     {
       "term": "SOHO",
-      "def": "Small office/home office: a small network built around a modem, router, switch, and access point."
+      "def": "Small office / home office networking, with its standard modem-router setup order."
     },
     {
-      "term": "VLAN",
-      "def": "Virtual LAN: splits one switch into separate virtual networks to keep traffic apart."
+      "term": "RDP",
+      "def": "Remote Desktop Protocol, port 3389, for remote graphical access."
     },
     {
-      "term": "VPN",
-      "def": "Virtual private network: encrypts traffic over the internet so a remote connection is private."
+      "term": "HTTPS",
+      "def": "Secure web traffic, port 443."
+    },
+    {
+      "term": "SSH",
+      "def": "Secure shell for encrypted remote command-line access, port 22."
+    },
+    {
+      "term": "Gateway",
+      "def": "The router address a device uses to reach other networks."
     },
     {
       "term": "MDM",
-      "def": "Mobile device management: manages company phones — apps, lock screens, remote wipe."
+      "def": "Mobile device management: centrally configuring and securing phones and tablets."
     },
     {
-      "term": "NFC",
-      "def": "Near-field communication: very short-range wireless for tap-to-pay and quick pairing."
+      "term": "Docking station",
+      "def": "A base that connects a laptop to power, displays, and peripherals at once."
+    },
+    {
+      "term": "Channel (Wi-Fi)",
+      "def": "A frequency slice within a band; on 2.4 GHz, channels 1, 6, and 11 avoid overlap."
     }
   ],
   "video": {
     "title": "CompTIA A+ Core 1 Course | Networking (220-1201 Exam)",
     "embedUrl": "https://www.youtube.com/embed/ksQJo6cu28Y",
-    "note": "A full Core 1 networking walk-through: TCP/IP, ports, network hardware, wireless, and troubleshooting. Watch it once through, then re-watch the ports section and write the ten key ports from memory.",
+    "note": "Core 1 networking reviews. Drill the port list and the APIPA/DNS patterns until they are automatic.",
     "more": [
       {
-        "title": "Introduction to IP — CompTIA A+ 220-1201 (Professor Messer)",
+        "title": "Introduction to IP - CompTIA A+ 220-1201 - 2.1",
         "url": "https://www.youtube.com/watch?v=RRFjKXxYJdM"
       },
       {
-        "title": "Laptop Hardware — CompTIA A+ 220-1201 (Professor Messer)",
+        "title": "Laptop Hardware - CompTIA A+ 220-1201 - 1.1",
         "url": "https://www.youtube.com/watch?v=zODZ0i-Iark"
+      },
+      {
+        "title": "Networking Will Finally Make Sense After This",
+        "url": "https://www.youtube.com/watch?v=cJp3jGulgiM"
       }
     ]
   },
   "assignment": [
     {
-      "prompt": "<p><strong>Problem 1.</strong> A laptop has the address 169.254.14.8 and cannot reach the internet, but other computers on the same network work fine. What does the address tell you, and what is the first fix to try?</p>",
-      "solution": "<p><strong>Answer:</strong> Step 1: 169.254.x.x is an APIPA address — the laptop got no answer from the DHCP server. Step 2: The problem is this laptop's connection, not the network (others work). Step 3: First fix: check the cable or Wi-Fi connection, then release and renew the address. Step 4: If it still fails, check the DHCP server and the switch port.</p>"
+      "prompt": "<p><strong>Problem 1.</strong> In your own words, explain what “DNS” means and why it matters in this module. Use one example from the module.</p>",
+      "solution": "<p><strong>Answer:</strong> Step 1: DNS — The service that turns names into IP addresses; port 53. Step 2: It matters because it supports this objective: Recall the key ports and protocols Core 1 tests. Step 3: A good answer names the term correctly, explains it in plain words, and gives one real example from the module sections.</p>"
     },
     {
-      "prompt": "<p><strong>Problem 2.</strong> A user can reach a website by typing its IP address but not by typing its name. Which service is at fault, and what do you check?</p>",
-      "solution": "<p><strong>Answer:</strong> Step 1: DNS is at fault — name resolution fails while the network path works. Step 2: Check the DNS server address on the device. Step 3: Try a known public DNS server to test. Step 4: Flush the DNS cache and try again. Step 5: If other devices fail too, the DNS server itself is down.</p>"
+      "prompt": "<p><strong>Problem 2.</strong> Compare “DHCP” and “APIPA”. How are they different, and when would you use each one?</p>",
+      "solution": "<p><strong>Answer:</strong> Step 1: DHCP — The service that automatically hands out IP addresses to devices; ports 67/68. Step 2: APIPA — Automatic private addressing in the 169.254 range, used when no DHCP server answers. Step 3: A good answer states both definitions accurately and gives one situation where each one is the right choice.</p>"
     },
     {
-      "prompt": "<p><strong>Problem 3.</strong> A small office has 8 wired computers and 10 phones on Wi-Fi. List the boxes you need and the order you set them up.</p>",
-      "solution": "<p><strong>Answer:</strong> Step 1: Modem (or fibre ONT) brings the internet in. Step 2: Router shares the connection, runs DHCP and the firewall. Step 3: Switch adds wired ports for the 8 computers. Step 4: Access point adds Wi-Fi for the phones. Step 5: Configure in that order, change the admin password, set WPA3 Wi-Fi, then test wired first and wireless second.</p>"
+      "prompt": "<p><strong>Problem 3.</strong> A user’s PC shows address 169.254.10.5. A colleague suggests replacing the network card. What does the address actually indicate, and what is the correct first check?</p>",
+      "solution": "<p><strong>Answer:</strong> Step 1: 169.254.x.x is APIPA — the PC received no DHCP lease and addressed itself. Step 2: The first check is the DHCP path: cable or Wi-Fi association, then the router/DHCP service. Step 3: Replacing the network card is premature; the address already names the fault class.</p>"
     },
     {
-      "prompt": "<p><strong>Problem 4.</strong> A neighbour's Wi-Fi is slow in a block of flats. The router is on 2.4 GHz channel 6 and there are 12 nearby networks. What two changes do you suggest?</p>",
-      "solution": "<p><strong>Answer:</strong> Step 1: Move to 5 GHz if the devices support it — it is faster and less crowded. Step 2: If staying on 2.4 GHz, pick channel 1 or 11 (the only non-overlapping channels besides 6) after checking which is least used. Step 3: Check for interference from microwaves and thick walls, and move the router to a central spot.</p>"
+      "prompt": "<p><strong>Problem 4.</strong> A classmate says they do not understand this module's main idea: “Explain DHCP, DNS, and APIPA addressing in troubleshooting terms.” Explain it to them in three short sentences, in plain words.</p>",
+      "solution": "<p><strong>Answer:</strong> Step 1: Start with the plain idea — Explain DHCP, DNS, and APIPA addressing in troubleshooting terms. Step 2: Give one concrete example from the module sections. Step 3: End with what the classmate should be able to do or spot after learning it. A good answer uses no jargon without explaining it.</p>"
     },
     {
-      "prompt": "<p><strong>Problem 5.</strong> A company phone is lost with customer data on it. What should MDM let the IT team do, and what policy should have been in place?</p>",
-      "solution": "<p><strong>Answer:</strong> Step 1: MDM should let IT remotely lock and then wipe the phone. Step 2: A lock screen (PIN/biometric) and encryption should have been enforced by MDM. Step 3: Work data should be separated from personal data so the wipe only removes company data. Step 4: Report the loss and change any passwords the phone could access.</p>"
+      "prompt": "<p><strong>Problem 5.</strong> Write a short scenario (3–4 sentences) in which someone gets “WPA3” wrong, and explain what the correct understanding or action would be.</p>",
+      "solution": "<p><strong>Answer:</strong> Step 1: The scenario shows the mistake clearly. Step 2: The correct view is: WPA3 — The current Wi-Fi security standard; WEP is broken and must not be used. Step 3: The fix follows from that definition and from the module's accuracy and safety rules. A good answer names the mistake, the correct fact, and the correct action.</p>"
     },
     {
-      "prompt": "<p><strong>Problem 6.</strong> A user wants to share their phone's internet with a laptop on a train. What are the two options, and which uses less battery?</p>",
-      "solution": "<p><strong>Answer:</strong> Step 1: Option one is a Wi-Fi hotspot — the phone shares its cellular connection over Wi-Fi. Step 2: Option two is USB tethering — the phone shares over a cable. Step 3: USB tethering uses less battery and charges the phone at the same time. Step 4: Warn them that hotspot use eats their mobile data allowance.</p>"
+      "prompt": "<p><strong>Problem 6.</strong> What is the single most important accuracy or safety point in this module, and what could go wrong if someone ignores it?</p>",
+      "solution": "<p><strong>Answer:</strong> Step 1: Name the point — it comes from this module's objectives: Recall mobile-device hardware and connectivity facts. Step 2: Explain why it matters in plain words. Step 3: Describe one realistic consequence of ignoring it, and the correct habit instead. A good answer is specific to this module, not a general statement about being careful.</p>"
     }
   ],
   "quiz": [
     {
-      "q": "What does a 169.254.x.x address mean?",
+      "q": "What does the term “DNS” mean?",
       "choices": [
-        "The device has a static public address",
-        "No DHCP server answered, so the device gave itself an APIPA address",
-        "The DNS server is working",
-        "The device is on a VPN"
+        "The service that turns names into IP addresses; port 53.",
+        "The router address a device uses to reach other networks.",
+        "A reliable transport protocol that resends lost data.",
+        "A base that connects a laptop to power, displays, and peripherals at once."
       ],
-      "answer": 1,
-      "explanation": "Correct: (b). 169.254.x.x is APIPA — the device got no DHCP answer. (a) is wrong: APIPA is automatic, not a static public address. (c) is wrong: DNS has nothing to do with this address range. (d) is wrong: a VPN gives a different address from the VPN server."
+      "answer": 0,
+      "explanation": "Correct: (a). DNS means: The service that turns names into IP addresses; port 53. (b) is the definition of Gateway, not of DNS. (c) is the definition of TCP, not of DNS. (d) is the definition of Docking station, not of DNS."
     },
     {
-      "q": "Which port does HTTPS use?",
+      "q": "Which term means: A fast transport protocol that does not check delivery.",
       "choices": [
-        "80",
-        "21",
-        "443",
-        "25"
-      ],
-      "answer": 2,
-      "explanation": "Correct: (c). HTTPS uses port 443. (a) is wrong: 80 is unencrypted HTTP. (b) is wrong: 21 is FTP. (d) is wrong: 25 is SMTP, for sending mail."
-    },
-    {
-      "q": "Which Wi-Fi security should you use today?",
-      "choices": [
-        "WEP",
-        "Open network",
-        "WPA2 or WPA3",
-        "No password, hidden SSID"
-      ],
-      "answer": 2,
-      "explanation": "Correct: (c). WPA3 is current and WPA2 is acceptable; WEP is broken. (a) is wrong: WEP can be cracked in minutes. (b) is wrong: an open network lets anyone in. (d) is wrong: hiding the SSID is not security — anyone can still find the network."
-    },
-    {
-      "q": "On 2.4 GHz Wi-Fi, which channels do not overlap?",
-      "choices": [
-        "2, 5, and 8",
-        "1, 6, and 11",
-        "3, 7, and 12",
-        "Any channel is fine"
-      ],
-      "answer": 1,
-      "explanation": "Correct: (b). Only channels 1, 6, and 11 do not overlap on 2.4 GHz. (a) and (c) are wrong: those channels overlap their neighbours and cause interference. (d) is wrong: overlapping channels are the most common cause of slow Wi-Fi in flats."
-    },
-    {
-      "q": "What is the job of DHCP?",
-      "choices": [
-        "Turn website names into IP addresses",
-        "Hand out IP addresses, subnet mask, gateway, and DNS automatically",
-        "Encrypt web traffic",
-        "Share files between computers"
-      ],
-      "answer": 1,
-      "explanation": "Correct: (b). DHCP automatically assigns addresses and network settings. (a) is wrong: that is DNS. (c) is wrong: encryption is the job of TLS/HTTPS. (d) is wrong: file sharing is SMB."
-    },
-    {
-      "q": "A company wants to wipe a lost phone remotely. What do they need?",
-      "choices": [
-        "A bigger battery",
-        "MDM (mobile device management)",
-        "A faster charger",
-        "Bluetooth headphones"
-      ],
-      "answer": 1,
-      "explanation": "Correct: (b). MDM can push apps, enforce lock screens, and remotely wipe a lost device. (a) is wrong: battery size has nothing to do with remote management. (c) is wrong: a charger does not manage the phone. (d) is wrong: headphones are an accessory, not a management tool."
-    },
-    {
-      "q": "Which protocol is reliable and resends lost data?",
-      "choices": [
+        "RDP",
+        "Channel (Wi-Fi)",
         "UDP",
-        "TCP",
-        "ICMP",
-        "NFC"
+        "WPA3"
       ],
-      "answer": 1,
-      "explanation": "Correct: (b). TCP checks delivery and resends lost data; web pages and email use it. (a) is wrong: UDP is fast but does not check delivery. (c) is wrong: ICMP is for diagnostics such as ping. (d) is wrong: NFC is short-range wireless for tap-to-pay."
+      "answer": 2,
+      "explanation": "Correct: (c). UDP is the term for: A fast transport protocol that does not check delivery. (a) RDP means Remote Desktop Protocol, port 3389, for remote graphical access. (b) Channel (Wi-Fi) means A frequency slice within a band; on 2.4 GHz, channels 1, 6, and 11 avoid overlap. (d) WPA3 means The current Wi-Fi security standard; WEP is broken and must not be used."
     },
     {
-      "q": "What does a router do in a SOHO network?",
+      "q": "Which of the following is TRUE about RDP?",
       "choices": [
-        "Prints documents",
-        "Shares one internet connection, hands out addresses, and runs the firewall",
-        "Stores backup files",
-        "Charges phones"
+        "The router address a device uses to reach other networks.",
+        "Remote Desktop Protocol, port 3389, for remote graphical access.",
+        "A frequency slice within a band; on 2.4 GHz, channels 1, 6, and 11 avoid overlap.",
+        "Secure web traffic, port 443."
       ],
       "answer": 1,
-      "explanation": "Correct: (b). The router shares the connection, runs DHCP and NAT, and firewalls the edge. (a) is wrong: printing is the printer's job. (c) is wrong: backups live on a drive or in the cloud, not the router. (d) is wrong: a router does not charge phones."
+      "explanation": "Correct: (b). RDP: Remote Desktop Protocol, port 3389, for remote graphical access. (a) describes Gateway, not RDP. (c) describes Channel (Wi-Fi), not RDP. (d) describes HTTPS, not RDP."
+    },
+    {
+      "q": "Which term means: Automatic private addressing in the 169.254 range, used when no DHCP server answers.",
+      "choices": [
+        "SSH",
+        "DNS",
+        "APIPA",
+        "RDP"
+      ],
+      "answer": 2,
+      "explanation": "Correct: (c). APIPA is the term for: Automatic private addressing in the 169.254 range, used when no DHCP server answers. (a) SSH means Secure shell for encrypted remote command-line access, port 22. (b) DNS means The service that turns names into IP addresses; port 53. (d) RDP means Remote Desktop Protocol, port 3389, for remote graphical access."
+    },
+    {
+      "q": "What does the term “Gateway” mean?",
+      "choices": [
+        "The router address a device uses to reach other networks.",
+        "Secure shell for encrypted remote command-line access, port 22.",
+        "A frequency slice within a band; on 2.4 GHz, channels 1, 6, and 11 avoid overlap.",
+        "Remote Desktop Protocol, port 3389, for remote graphical access."
+      ],
+      "answer": 0,
+      "explanation": "Correct: (a). Gateway means: The router address a device uses to reach other networks. (b) is the definition of SSH, not of Gateway. (c) is the definition of Channel (Wi-Fi), not of Gateway. (d) is the definition of RDP, not of Gateway."
+    },
+    {
+      "q": "Which of the following is TRUE about 802.11ax?",
+      "choices": [
+        "The service that turns names into IP addresses; port 53.",
+        "Secure shell for encrypted remote command-line access, port 22.",
+        "Wi-Fi 6, the current mainstream wireless standard.",
+        "The current Wi-Fi security standard; WEP is broken and must not be used."
+      ],
+      "answer": 2,
+      "explanation": "Correct: (c). 802.11ax: Wi-Fi 6, the current mainstream wireless standard. (a) describes DNS, not 802.11ax. (b) describes SSH, not 802.11ax. (d) describes WPA3, not 802.11ax."
+    },
+    {
+      "q": "A PC can ping a server by IP address but not by name. What is broken?",
+      "choices": [
+        "DHCP",
+        "DNS",
+        "The monitor",
+        "The power supply"
+      ],
+      "answer": 1,
+      "explanation": "Correct: (b). IP connectivity works; name resolution fails, which is DNS. (a) is wrong: the PC has a working address. (c) and (d) are wrong: display and power faults do not selectively break names."
+    },
+    {
+      "q": "Setting up a home router, what comes immediately after connecting the modem and router?",
+      "choices": [
+        "Enable WEP for compatibility",
+        "Change the default admin password and set WPA3 Wi-Fi",
+        "Disable the firewall",
+        "Open all ports"
+      ],
+      "answer": 1,
+      "explanation": "Correct: (b). Default credentials and weak Wi-Fi security are the first things to fix. (a) is wrong: WEP is broken. (c) and (d) remove protections the setup exists to provide."
     }
   ],
-  "studyGuide": "\n<h3>Module 2 — A+ Core 1 Review: Networking & Mobile Devices: Quick Reference</h3>\n<p><strong>Core idea:</strong> IP finds the machine, the port finds the service, DNS resolves names, DHCP hands out addresses.</p>\n<p><strong>Ports:</strong> 21 FTP · 22 SSH · 25 SMTP · 53 DNS · 80 HTTP · 110 POP3 · 143 IMAP · 443 HTTPS · 445 SMB · 3389 RDP.</p>\n<p><strong>IP:</strong> IPv4 dotted numbers · IPv6 long hex · APIPA 169.254 = no DHCP · gateway = the router.</p>\n<p><strong>Wi-Fi:</strong> 802.11ax (Wi-Fi 6) current · 2.4 GHz far, 5 GHz fast · channels 1/6/11 · WPA3 current, WEP broken.</p>\n<p><strong>SOHO:</strong> Modem → router → switch → access point · change the admin password · update firmware.</p>\n<p><strong>Mobile:</strong> 5G/4G cellular · SIM identifies the device · hotspot shares data · MDM manages and wipes.</p>\n<p><strong>Watch out:</strong> DNS vs DHCP confusion; WEP is never the answer.</p>\n<p><strong>Self-check:</strong> Recite the ten key ports, explain APIPA, and describe a SOHO setup in order, without looking. If you can, you have this module.</p>\n"
+  "studyGuide": "\n<h3>Module 2 — A+ Core 1 Review: Networking & Mobile Devices: Quick Reference</h3>\n<p><strong>Core idea:</strong> Recall the key ports and protocols Core 1 tests.</p>\n<p><strong>Key terms:</strong> DNS · DHCP · APIPA · TCP · UDP · WPA3 · 802.11ax · SOHO.</p>\n<p><strong>Remember:</strong></p>\n<ul>\n<li>Recall the key ports and protocols Core 1 tests.</li>\n<li>Explain DHCP, DNS, and APIPA addressing in troubleshooting terms.</li>\n<li>Compare Wi-Fi bands, channels, and security standards.</li>\n</ul>\n<p><strong>Watch out:</strong> 169.254 means DHCP failure; name-failure with working IP means DNS.</p>\n<p><strong>Self-check:</strong> Explain the module's main idea out loud in plain words, without looking. If you can, you have this module.</p>\n"
 };

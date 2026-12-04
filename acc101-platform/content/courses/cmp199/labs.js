@@ -1,3 +1,5 @@
+// cmp199 — Scenario labs.
+// Each row is checked on a single numeric input in column 1: an option number or a computed value.
 module.exports = [
   {
     "id": "aplus-troubleshooting-lab",
@@ -149,14 +151,42 @@ module.exports = [
             "hint": "4 TB minus the 2 TB MBR limit is 2 TB — so the drive needs GPT."
           }
         ]
+      },
+      {
+        "label": "COMPUTED — A restore needs Sunday’s full backup plus Monday and Tuesday incrementals. How many backup pieces are restored in total? (Enter the number.)",
+        "cells": [
+          ""
+        ],
+        "inputs": [
+          {
+            "col": 1,
+            "key": "restore_pieces",
+            "expected": 3,
+            "hint": "Full plus two incrementals = 3 pieces, restored in date order."
+          }
+        ]
+      },
+      {
+        "label": "DECISION — The fix works. To close the job professionally you: 1) Leave immediately 2) Verify full functionality, implement preventive measures, and document findings and actions 3) Delete the ticket 4) Blame the user in the notes",
+        "cells": [
+          ""
+        ],
+        "inputs": [
+          {
+            "col": 1,
+            "key": "close_job",
+            "expected": 2,
+            "hint": "Steps 5 and 6 of the methodology: verify and document. The exam punishes skipping them."
+          }
+        ]
       }
     ]
   },
   {
-    "id": "photoshop-client-brief-lab",
-    "title": "Photoshop Client-Brief Lab",
-    "introHtml": "<p><strong>Case — a client brief for a product photo.</strong> A local business owner needs one product photo for their website: a clean, colour-correct shot of a handmade candle, with the background tidied, the label readable, and the file ready for the web. You have the raw photo and Photoshop. Work the brief step by step — the right tool, in the right order, with the right settings — and check every number before you enter it.</p>",
-    "taskHtml": "<p><strong>Step 0 — Accuracy first.</strong> Before you edit anything: duplicate the Background layer and work on the copy, so the original pixels are never touched. Check the brief once more — who the photo is for, what it must do, and what 'done' looks like — because an edit made against the wrong brief is wasted work. The first scored row is an accuracy decision — get it right before anything else moves. This lab teaches knowledge and decision-making only; the real edit happens in Photoshop, and the app cannot grade creative work.</p><p>Enter the number of the correct option (or the computed value where the row asks for one) for each decision point.</p><p>Work each number on paper before entering it. In a client job, the settings are the deliverable.</p>",
+    "id": "data-report-lab",
+    "title": "Data Report Lab: From Messy File to Honest Report",
+    "introHtml": "<p><strong>Case — the quarterly sales report.</strong> A manager needs a one-page report from a messy sales file: duplicates, mixed spellings, a suspicious spike, and a chart that flatters the numbers. You will clean, summarise, and report honestly. This app cannot run your spreadsheet; work each number on paper first.</p>",
+    "taskHtml": "<p><strong>Step 0 — Privacy first.</strong> Before analysis: save an untouched raw copy, remove customer identifiers from the working copy, and merge any group too small to protect individuals. Enter the option number or computed value for each row.</p>",
     "headers": [
       "Decision point",
       "Your call"
@@ -164,152 +194,180 @@ module.exports = [
     "passing": 70,
     "rows": [
       {
-        "label": "ACCURACY CALL — You open the client's photo. Your first move is: 1) Start editing the Background layer directly 2) Duplicate the Background layer and work on the copy, so the original stays safe 3) Flatten the image immediately 4) Delete the background with the Eraser",
+        "label": "PRIVACY CALL — First action with the sales file: 1) Email it to the manager raw 2) Save a raw copy and strip customer names and emails from the working copy 3) Delete rows with blanks 4) Build the chart immediately",
         "cells": [
           ""
         ],
         "inputs": [
           {
             "col": 1,
-            "key": "safety_ps",
+            "key": "data-report-lab_1",
             "expected": 2,
-            "hint": "Always work on a copy — never edit the original pixels directly."
+            "hint": "Raw copy plus identifier removal precedes all analysis and sharing."
           }
         ]
       },
       {
-        "label": "The photo has a small speck of dust on the candle and a blemish on the label. Which tool do you reach for first? 1) Clone Stamp 2) Spot Healing Brush 3) Pen tool 4) Crop tool",
+        "label": "COMPUTED — The file has 900 rows; deduplication by order number removes 60. How many unique orders remain? (Enter the number.)",
         "cells": [
           ""
         ],
         "inputs": [
           {
             "col": 1,
-            "key": "spot_heal",
+            "key": "data-report-lab_2",
+            "expected": 840,
+            "hint": "900 − 60 = 840."
+          }
+        ]
+      },
+      {
+        "label": "DECISION — Region spellings include “North”, “north”, and “North ”. Your call: 1) Report three regions 2) Standardise and trim so they form one value 3) Delete two spellings’ rows 4) Rename the column",
+        "cells": [
+          ""
+        ],
+        "inputs": [
+          {
+            "col": 1,
+            "key": "data-report-lab_3",
             "expected": 2,
-            "hint": "The Spot Healing Brush removes small blemishes automatically from the surroundings."
+            "hint": "Standardise text so categories match before counting."
           }
         ]
       },
       {
-        "label": "A stranger's hand is visible at the edge of the frame and must go. Which tool removes the whole hand? 1) Spot Healing Brush 2) Content-Aware Fill 3) Magic Wand 4) Type tool",
+        "label": "COMPUTED — North sales after cleaning: 300, 200, 400, 100. What is the North total? (Enter the number.)",
         "cells": [
           ""
         ],
         "inputs": [
           {
             "col": 1,
-            "key": "caf_hand",
+            "key": "data-report-lab_4",
+            "expected": 1000,
+            "hint": "300 + 200 + 400 + 100 = 1,000."
+          }
+        ]
+      },
+      {
+        "label": "COMPUTED — North has 40 orders totalling 12,000 in the pivot; South has 20 orders totalling 9,000. Which region has the higher average order value? 1) North 2) South (Enter 1 or 2.)",
+        "cells": [
+          ""
+        ],
+        "inputs": [
+          {
+            "col": 1,
+            "key": "data-report-lab_5",
             "expected": 2,
-            "hint": "Content-Aware Fill removes a whole object by inventing matching pixels."
+            "hint": "North average = 300; South average = 450. South leads on average."
           }
         ]
       },
       {
-        "label": "The photo looks orange because it was shot under tungsten light. What fixes the colour cast? 1) More sharpening 2) White balance correction 3) A higher resolution 4) A different file format",
+        "label": "DECISION — The pivot grand total disagrees with SUM of the source column. First check: 1) Chart colours 2) Source range coverage and refresh 3) Font sizes 4) File name",
         "cells": [
           ""
         ],
         "inputs": [
           {
             "col": 1,
-            "key": "wb_cast",
+            "key": "data-report-lab_6",
             "expected": 2,
-            "hint": "White balance removes the colour cast so whites look white."
+            "hint": "Range and refresh are the usual culprits."
           }
         ]
       },
       {
-        "label": "You want the candle to stand out from its background without deleting anything. What do you use? 1) The Eraser tool 2) A layer mask — black hides, white reveals 3) Flatten Image 4) The Crop tool",
+        "label": "COMPUTED — Daily sales: 50, 52, 48, 51, 49, 50, 300. What is the median? (Enter the number.)",
         "cells": [
           ""
         ],
         "inputs": [
           {
             "col": 1,
-            "key": "mask_choice",
-            "expected": 2,
-            "hint": "A layer mask hides without deleting — black hides, white reveals."
-          }
-        ]
-      },
-      {
-        "label": "The client wants the candle photo to look good on their website AND in a printed flyer. Which colour mode and resolution do you use for the PRINT version? 1) RGB, 72 PPI 2) CMYK, 300 PPI 3) sRGB, 72 PPI 4) Grayscale, 300 PPI",
-        "cells": [
-          ""
-        ],
-        "inputs": [
-          {
-            "col": 1,
-            "key": "print_settings",
-            "expected": 2,
-            "hint": "Print wants CMYK at 300 PPI; the web wants sRGB at 72 PPI."
-          }
-        ]
-      },
-      {
-        "label": "COMPUTED — The website displays the photo at 1200 pixels wide. The original is 6000 pixels wide. By what factor must you scale it down? Enter the number only (6000 / 1200).",
-        "cells": [
-          ""
-        ],
-        "inputs": [
-          {
-            "col": 1,
-            "key": "scale_factor",
-            "expected": 5,
-            "hint": "6000 / 1200 = 5 — the image must be scaled down by a factor of 5."
-          }
-        ]
-      },
-      {
-        "label": "Which file format do you export for the website, and why? 1) JPEG at quality 70–80 — small, good for photos, sRGB 2) TIFF — best for the web 3) PSD — keeps layers for the browser 4) BMP — uncompressed is best",
-        "cells": [
-          ""
-        ],
-        "inputs": [
-          {
-            "col": 1,
-            "key": "web_format",
-            "expected": 1,
-            "hint": "JPEG at quality 70–80 is the web standard for photos; TIFF and PSD are not web formats."
-          }
-        ]
-      },
-      {
-        "label": "COMPUTED — You sharpen the photo after resizing. The Unsharp Mask Amount is set to 100%. You decide that is too strong and halve it. What is the new Amount? Enter the number only.",
-        "cells": [
-          ""
-        ],
-        "inputs": [
-          {
-            "col": 1,
-            "key": "sharpen_half",
+            "key": "data-report-lab_7",
             "expected": 50,
-            "hint": "Half of 100% is 50%."
+            "hint": "Sorted: 48, 49, 50, 50, 51, 52, 300. Median = 50."
           }
         ]
       },
       {
-        "label": "Before sending the photo to the client, what is the last check? 1) Check the file name only 2) Open the exported file in a browser and look at it — resolution, colour mode, and file size all correct 3) Delete the PSD master 4) Email it without looking",
+        "label": "DECISION — The 300 day: your call? 1) Delete it 2) Investigate against the source before deciding 3) Replace it with 50 4) Report the mean only",
         "cells": [
           ""
         ],
         "inputs": [
           {
             "col": 1,
-            "key": "final_check",
+            "key": "data-report-lab_8",
             "expected": 2,
-            "hint": "Open the export and look at it — never trust the settings alone. Keep the PSD master."
+            "hint": "Outliers are investigated, never silently removed."
+          }
+        ]
+      },
+      {
+        "label": "COMPUTED — A draft chart compares 96 and 100 with the axis starting at 90 (visible lengths 6 and 10). The second bar looks how many times taller? (Enter a number like 1.67.)",
+        "cells": [
+          ""
+        ],
+        "inputs": [
+          {
+            "col": 1,
+            "key": "data-report-lab_9",
+            "expected": 1.67,
+            "hint": "10 ÷ 6 ≈ 1.67, while the true ratio is about 1.04. Fix the axis to zero."
+          }
+        ]
+      },
+      {
+        "label": "DECISION — The report’s takeaway claims “sales doubled” but data shows 100 to 150. Your call: 1) Keep the claim 2) Correct it to a 50% rise, matching the data 3) Remove the chart 4) Add a second axis",
+        "cells": [
+          ""
+        ],
+        "inputs": [
+          {
+            "col": 1,
+            "key": "data-report-lab_10",
+            "expected": 2,
+            "hint": "Takeaways claim no more than the numbers support: 100 to 150 is +50%."
+          }
+        ]
+      },
+      {
+        "label": "COMPUTED — Satisfaction: Group A 5 dissatisfied of 20; Group B 1 of 10. Correct combined dissatisfaction rate? (Enter the percentage number.)",
+        "cells": [
+          ""
+        ],
+        "inputs": [
+          {
+            "col": 1,
+            "key": "data-report-lab_11",
+            "expected": 20,
+            "hint": "(5+1) ÷ (20+10) = 6 ÷ 30 = 20%. Never average percentages."
+          }
+        ]
+      },
+      {
+        "label": "DECISION — The finished report includes: 1) Headline only 2) Takeaway, charts from zero, sources, methods, limits, and data date 3) Raw customer appendix 4) No dates",
+        "cells": [
+          ""
+        ],
+        "inputs": [
+          {
+            "col": 1,
+            "key": "data-report-lab_12",
+            "expected": 2,
+            "hint": "Honest reports state sources, methods, limits, and dates."
           }
         ]
       }
     ]
   },
   {
-    "id": "premiere-storyboard-lab",
-    "title": "Premiere Pro Storyboard Lab",
-    "introHtml": "<p><strong>Case — cut a 60-second video to a storyboard.</strong> A local business owner needs a 60-second video for their website: a handmade candle, from workshop to finished product, with a voiceover, music, and a call to action at the end. You have the storyboard, the clips, the voiceover, and a music track. Cut it to the storyboard, keep the audio clean, and export it properly — and check every number before you enter it.</p>",
-    "taskHtml": "<p><strong>Step 0 — Accuracy first.</strong> Before you cut anything: read the storyboard end to end, check that every clip is imported and linked (never move or rename media after importing), and confirm the sequence matches the clips (1920×1080, same frame rate as the source). A video cut against the wrong storyboard, or with offline media, is wasted work. The first scored row is an accuracy decision — get it right before anything else moves. This lab teaches knowledge and decision-making only; the real edit happens in Premiere Pro, and the app cannot grade creative work.</p><p>Enter the number of the correct option (or the computed value where the row asks for one) for each decision point.</p><p>Work each number on paper before entering it. In a client job, the timings are the deliverable.</p>",
+    "id": "cloud-ai-automation-lab",
+    "title": "Cloud/AI Automation Lab: Design a Safe Workflow",
+    "introHtml": "<p><strong>Case — automating order handling.</strong> A shop wants cloud storage for orders, AI-drafted customer replies, and automatic notifications — without privacy leaks, runaway costs, or errors reaching customers. You will design the workflow and compute its costs. This app cannot run automations; work each decision on paper first.</p>",
+    "taskHtml": "<p><strong>Step 0 — Safety first.</strong> Before connecting anything: MFA on every account, least-privilege access for the workflow, personal data kept out of AI prompts unless protected terms and policy allow it, and a human review gate before customer-facing output. Enter the option number or computed value for each row.</p>",
     "headers": [
       "Decision point",
       "Your call"
@@ -317,142 +375,170 @@ module.exports = [
     "passing": 70,
     "rows": [
       {
-        "label": "ACCURACY CALL — You open the project. Your first move is: 1) Start cutting immediately 2) Read the storyboard end to end, confirm all media is linked, and check the sequence matches the clips 3) Rename the video files on the hard drive 4) Export first, edit later",
+        "label": "SAFETY CALL — First design decision for the AI reply step: 1) Send full customer histories to the AI 2) Send only needed text with identifiers removed, under protective data terms, with human review before sending 3) Let AI send replies directly 4) Share the mailbox password with the workflow",
         "cells": [
           ""
         ],
         "inputs": [
           {
             "col": 1,
-            "key": "safety_pr",
+            "key": "cloud-ai-automation-lab_1",
             "expected": 2,
-            "hint": "Read the storyboard, check the media links, and confirm the sequence settings before cutting."
+            "hint": "Minimise data, protect terms, and gate output with human review."
           }
         ]
       },
       {
-        "label": "The storyboard says the hook must land in the first 5 seconds. What goes there? 1) The company logo for 5 seconds 2) The most striking shot — the finished candle, lit — with the opening line of the voiceover 3) A black screen 4) The credits",
+        "label": "DECISION — Orders need a server the team fully controls. Model: 1) SaaS 2) IaaS 3) A shared document 4) Email",
         "cells": [
           ""
         ],
         "inputs": [
           {
             "col": 1,
-            "key": "hook_first",
+            "key": "cloud-ai-automation-lab_2",
             "expected": 2,
-            "hint": "The hook is the strongest shot with the opening line — it keeps viewers watching."
+            "hint": "IaaS gives infrastructure control; SaaS is finished software."
           }
         ]
       },
       {
-        "label": "You need a 5-second moment from a 2-minute workshop clip. What is the fastest way to get it onto the timeline? 1) Drag the whole clip in and trim it there 2) Mark I and O in the Source monitor, then drag just that part to the timeline 3) Delete the rest of the file 4) Speed the whole clip up",
+        "label": "COMPUTED — The server costs 0.05/hour and should run 8 hours/day × 22 days. Monthly cost? (Enter the number.)",
         "cells": [
           ""
         ],
         "inputs": [
           {
             "col": 1,
-            "key": "in_out",
+            "key": "cloud-ai-automation-lab_3",
+            "expected": 8.8,
+            "hint": "8 × 22 = 176 hours × 0.05 = 8.80."
+          }
+        ]
+      },
+      {
+        "label": "COMPUTED — Left running 24/7 for 30 days instead: monthly cost? (Enter the number.)",
+        "cells": [
+          ""
+        ],
+        "inputs": [
+          {
+            "col": 1,
+            "key": "cloud-ai-automation-lab_4",
+            "expected": 36,
+            "hint": "720 hours × 0.05 = 36.00. Forgotten resources bill silently."
+          }
+        ]
+      },
+      {
+        "label": "DECISION — Backups for order data follow: 1) Sync only 2) 3-2-1 with tested restores and an off-site copy 3) A drive beside the server 4) Monthly screenshots",
+        "cells": [
+          ""
+        ],
+        "inputs": [
+          {
+            "col": 1,
+            "key": "cloud-ai-automation-lab_5",
             "expected": 2,
-            "hint": "I and O mark the in and out points, so only the good 5 seconds lands on the timeline."
+            "hint": "Three copies, two media, one off site, restores tested."
           }
         ]
       },
       {
-        "label": "COMPUTED — The storyboard has 6 shots. The video must be 60 seconds. If the shots were equal length, how many seconds would each shot be? Enter the number only.",
+        "label": "COMPUTED — Each order run uses 3 automation tasks. At 350 orders/month, tasks used? (Enter the number.)",
         "cells": [
           ""
         ],
         "inputs": [
           {
             "col": 1,
-            "key": "shot_length",
-            "expected": 10,
-            "hint": "60 seconds / 6 shots = 10 seconds per shot."
+            "key": "cloud-ai-automation-lab_6",
+            "expected": 1050,
+            "hint": "350 × 3 = 1,050 tasks."
           }
         ]
       },
       {
-        "label": "The voiceover peaks at 0 dB and sounds distorted, and the music is louder than the voice. What do you fix first? 1) Add more music 2) Lower the voiceover so it peaks around -12 to -6 dB, then duck the music under it 3) Delete the voiceover 4) Turn the volume up",
+        "label": "DECISION — The plan includes 1,000 tasks. At 1,050 the shop should: 1) Ignore it 2) Budget the overage or upgrade — cost scales with volume 3) Delete the workflow 4) Disable backups",
         "cells": [
           ""
         ],
         "inputs": [
           {
             "col": 1,
-            "key": "audio_fix",
+            "key": "cloud-ai-automation-lab_7",
             "expected": 2,
-            "hint": "Dialogue at -12 to -6 dB, never 0 dB; duck the music under the voice."
+            "hint": "Plan capacity must match volume; overages are a budgeting decision."
           }
         ]
       },
       {
-        "label": "You trim 2 seconds off a clip in the middle of the timeline and a gap appears. Which edit should you have used? 1) A rolling edit 2) A ripple edit — it trims and closes the gap 3) A slip edit 4) The Delete key",
+        "label": "DECISION — Double submissions send two confirmations. Missing element: 1) Duplicate handling 2) More actions 3) Faster triggers 4) Bigger storage",
         "cells": [
           ""
         ],
         "inputs": [
           {
             "col": 1,
-            "key": "ripple_gap",
+            "key": "cloud-ai-automation-lab_8",
+            "expected": 1,
+            "hint": "Check whether the event was already processed."
+          }
+        ]
+      },
+      {
+        "label": "COMPUTED — AI drafts: 600/month, 5% contain errors. Faulty drafts monthly? (Enter the number.)",
+        "cells": [
+          ""
+        ],
+        "inputs": [
+          {
+            "col": 1,
+            "key": "cloud-ai-automation-lab_9",
+            "expected": 30,
+            "hint": "600 × 0.05 = 30 — caught by the review gate, not sent."
+          }
+        ]
+      },
+      {
+        "label": "DECISION — The workflow holds the owner’s admin credentials. The violation: 1) Elasticity 2) Least privilege — scope access to only what the workflow needs 3) Iteration 4) Determinism",
+        "cells": [
+          ""
+        ],
+        "inputs": [
+          {
+            "col": 1,
+            "key": "cloud-ai-automation-lab_10",
             "expected": 2,
-            "hint": "A ripple edit trims and shifts everything after it, so no gap is left."
+            "hint": "Scoped access confines damage from bugs or compromise."
           }
         ]
       },
       {
-        "label": "The storyboard calls for the candle's colour to look the same in every shot. What do you do first? 1) Apply a Creative Look to all shots 2) Colour-correct first — match white balance and exposure — then grade 3) Export and hope 4) Change the frame rate",
+        "label": "DECISION — Before launch, test with: 1) Real orders only 2) Edge cases: empty fields, duplicates, long messages 3) No tests 4) Customer data in prompts",
         "cells": [
           ""
         ],
         "inputs": [
           {
             "col": 1,
-            "key": "color_order",
+            "key": "cloud-ai-automation-lab_11",
             "expected": 2,
-            "hint": "Correct first so shots match, then grade for style."
+            "hint": "Edge-case testing on sample data finds failures safely."
           }
         ]
       },
       {
-        "label": "COMPUTED — The video is 74 seconds long and must be 60 seconds. How many seconds must you cut? Enter the number only.",
+        "label": "DECISION — Monthly review covers: 1) Nothing 2) Run history, error rates, task costs, access scope, backup tests 3) Only the invoice total 4) Only AI output style",
         "cells": [
           ""
         ],
         "inputs": [
           {
             "col": 1,
-            "key": "cut_seconds",
-            "expected": 14,
-            "hint": "74 - 60 = 14 seconds to cut — trim the weakest shot, not the strongest."
-          }
-        ]
-      },
-      {
-        "label": "The lower third with the business name appears for 1 second and viewers cannot read it. What is the fix? 1) Make the text smaller 2) Extend it to at least 3 seconds 3) Remove it 4) Move it off screen",
-        "cells": [
-          ""
-        ],
-        "inputs": [
-          {
-            "col": 1,
-            "key": "lower_third",
+            "key": "cloud-ai-automation-lab_12",
             "expected": 2,
-            "hint": "A lower third needs at least 3 seconds for a viewer to read it."
-          }
-        ]
-      },
-      {
-        "label": "Which export settings do you use for the client's website? 1) ProRes, for the web 2) H.264 in MP4, YouTube 1080p preset, Entire Sequence 3) Uncompressed AVI 4) GIF",
-        "cells": [
-          ""
-        ],
-        "inputs": [
-          {
-            "col": 1,
-            "key": "export_choice",
-            "expected": 2,
-            "hint": "H.264 in MP4 is the web standard; export the Entire Sequence, not the Work Area."
+            "hint": "Review reliability, cost, access, and backups — drift grows failures and bills."
           }
         ]
       }
