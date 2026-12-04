@@ -881,6 +881,58 @@ const PROGRAMS = [
       'no college credit, degree, license, OSHA card, or ' +
       'certification.',
   },
+  {
+    name: 'Criminal Justice program',
+    slug: 'criminal-justice',
+    order: [
+      'crj101',
+      'crj102',
+      'crj103',
+      'crj104',
+      'crj105',
+      'crj106',
+      'crj107',
+      'crj108',
+      'crj109',
+      'crj110',
+      'crj111',
+      'crj112',
+      'crj201',
+    ],
+    prereqs: {
+      crj102: 'crj101',
+      crj103: 'crj101',
+      crj104: 'crj103',
+      crj105: 'crj101',
+      crj106: 'crj104',
+      crj107: 'crj101',
+      crj108: 'crj102',
+      crj109: 'crj102',
+      crj110: 'crj101',
+      crj111: 'crj101',
+      crj112: 'crj108',
+    },
+    blurb:
+      'Thirteen courses taken in order, modeled on John Jay College ' +
+      'of Criminal Justice (CUNY) \u2014 the American criminal justice ' +
+      'system, criminology, criminal law, constitutional rights, ' +
+      'police studies, courts and sentencing, corrections, research ' +
+      'methods and statistics, crime prevention, ethics, forensics ' +
+      'and cybercrime basics, and policy, ending in a research-' +
+      'project capstone. This program teaches criminal justice ' +
+      'knowledge only: it grants no college credit, degree, license, ' +
+      'or certification and no law-enforcement authority \u2014 ' +
+      'police and corrections careers require agency hiring, ' +
+      'background checks, and academies as separate later steps.',
+    capstoneLine:
+      'This is the final step of the program \u2014 the capstone. ' +
+      'When the tracker on this page shows READY, your research ' +
+      'project is yours to keep: the comprehensive exams here are ' +
+      'the app\u2019s own benchmarks, not an external pass mark, ' +
+      'and completing this program grants no college credit, ' +
+      'degree, license, certification, or law-enforcement ' +
+      'authority.',
+  },
 ];
 
 const PROGRAM_NAME = PROGRAMS[0].name;

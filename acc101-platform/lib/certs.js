@@ -156,6 +156,13 @@ const CMAN_CAPSTONE_WHERE =
   'certifications are issued by outside bodies through their own ' +
   'processes, all outside this app.';
 
+const CRJ_CAPSTONE_WHERE =
+  'There is no outside exam for this capstone \u2014 the comprehensive ' +
+  'exams, research project, and ethics attestation are this ' +
+  'program\u2019s own work. Police and corrections careers require ' +
+  'agency hiring, background checks, and academies, all outside ' +
+  'this app.';
+
 const CLEP_WHERE =
   'CLEP College Composition is taken at a CLEP test center — register ' +
   'through the College Board: ' +
@@ -2561,6 +2568,92 @@ const CERTS = [
     guideLabel: 'OSHA Completion study guide',
     where: CMAN_CAPSTONE_WHERE,
   },
+  {
+    id: 'crj-comprehensive',
+    capstone: 'crj201',
+    name: 'Capstone Comprehensive Exams',
+    blurb:
+      'The capstone\u2019s two comprehensive exams: System, ' +
+      'Criminology, Law, Rights, Policing & Courts (60 questions) ' +
+      'and Corrections, Research, Prevention, Ethics, Forensics & ' +
+      'Policy (40 questions). These are the app\u2019s own ' +
+      'benchmarks, not an external pass mark: 70% here is a ' +
+      'readiness signal the program sets for itself.',
+    kind: 'sections',
+    standard: 70,
+    benchmark: true,
+    sections: [
+      { label: 'Comprehensive Exam I — System, Criminology, Law, Rights, Policing & Courts', examKey: 'midterm' },
+      { label: 'Comprehensive Exam II — Corrections, Research, Prevention, Ethics, Forensics & Policy', examKey: 'final' },
+    ],
+    mapped:
+      'Prepared by the whole program: crj101\u2013crj106 for the ' +
+      'system, criminology, criminal law, constitutional rights, ' +
+      'policing, and courts; crj107\u2013crj112 for corrections, ' +
+      'research methods, prevention, ethics, forensics, and policy.',
+    readyRule:
+      'READY here means your best practice score reached 70% on ' +
+      'both exams \u2014 a practice benchmark the app sets for ' +
+      'itself. No outside body publishes a pass mark for these ' +
+      'exams, because they are the app\u2019s own.',
+    guideId: 'comprehensive-exams',
+    guideLabel: 'Comprehensive Exams study guide',
+    where: CRJ_CAPSTONE_WHERE,
+  },
+  {
+    id: 'crj-research-project',
+    capstone: 'crj201',
+    name: 'Capstone Research Project',
+    blurb:
+      'A criminal justice research proposal built section by ' +
+      'section \u2014 question, literature review, theory, design, ' +
+      'data plan, ethics, analysis plan, and presentation \u2014 ' +
+      'self-checked against the rubric in the guide. There is no ' +
+      'human grader and the app cannot verify the document.',
+    kind: 'completion',
+    mappedCourses: ['crj108', 'crj102'],
+    mapped:
+      'Built in the capstone from crj108 (research methods and ' +
+      'statistics) and crj102 (criminological theory).',
+    readyRule:
+      'READY here means the mapped courses are finished and the ' +
+      'research-project guide is reviewed \u2014 preparation only. ' +
+      'The project itself is complete when every section is ' +
+      'finished and checked against the rubric in the guide; the ' +
+      'app cannot verify it, so this is the app\u2019s own ' +
+      'completion standard, not an external credential.',
+    guideId: 'research-project',
+    guideLabel: 'Research Project study guide',
+    where: CRJ_CAPSTONE_WHERE,
+  },
+  {
+    id: 'crj-ethics-attestation',
+    capstone: 'crj201',
+    name: 'Ethics & Professional Conduct Attestation',
+    blurb:
+      'A professional-conduct checklist for the capstone project: ' +
+      'no real people or case data without institutional approval, ' +
+      'fictional or public data only, confidentiality, and honest ' +
+      'reporting. Self-checked against the guide.',
+    kind: 'attestation',
+    steps: [
+      'People and data: the project uses no real people or case records; any data is fictional, public, or the student\u2019s own.',
+      'Confidentiality: no names or identifying details are collected or shared.',
+      'Honesty: findings would be reported as found, including outcomes that do not support the hypothesis.',
+      'Conduct: the project treats every person and community it discusses with professional respect.',
+    ],
+    mapped:
+      'Prepared by crj110 (ethics) and the capstone\u2019s ' +
+      'ethics-attestation guide.',
+    readyRule:
+      'READY here means the ethics-attestation guide is reviewed ' +
+      '\u2014 informational only. The attestation itself is done ' +
+      'when all four steps are finished and checked against the ' +
+      'checklist in the guide.',
+    guideId: 'ethics-attestation',
+    guideLabel: 'Ethics Attestation study guide',
+    where: CRJ_CAPSTONE_WHERE,
+  },
 ];
 
 const ALL_MAPPED_COURSES = Array.from(
@@ -2729,6 +2822,8 @@ function renderCertPanel(ctx, capstone) {
             ? 'There is no license or certification for this program \u2014 the comprehensive exams are the app\u2019s own benchmarks, the research proposal and ethics attestation are the app\u2019s own capstone work, and completing this program grants no college credit, degree, or license. Practicing as a psychologist, counselor, or therapist requires graduate training, supervised practice, and a state license.'
             : slug === 'cman201'
             ? 'There is no license or certification for this program \u2014 the comprehensive exams are the app\u2019s own benchmarks, the estimate, schedule, and safety plan are the app\u2019s own capstone work, and completing this program grants no college credit, degree, license, or OSHA card. OSHA requires no test for the DOL outreach card; the card comes only from an authorized trainer.'
+            : slug === 'crj201'
+            ? 'There is no license or certification for this program \u2014 the comprehensive exams are the app\u2019s own benchmarks, the research project and ethics attestation are the app\u2019s own capstone work, and completing this program grants no college credit, degree, license, certification, or law-enforcement authority. Police and corrections careers require agency hiring, background checks, and academies.'
             : slug === 'chr201'
             ? 'There is no license or certification for this subject — the comprehensive exams are the app\u2019s own benchmarks, the research project and Bible-study plan are the app\u2019s own capstone work, and completing this program grants no college credit, degree, ordination, or ministry license. Joining a church still takes that church\u2019s real process.'
             : 'State and local licensing is separate from all of these and varies by state.';
