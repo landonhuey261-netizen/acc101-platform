@@ -777,6 +777,57 @@ const PROGRAMS = [
       'flagged practice benchmarks, and the portfolio is self-shipped ' +
       'work the app cannot grade.',
   },
+  {
+    name: 'Psychology program',
+    slug: 'psychology',
+    order: [
+      'psy101',
+      'psy102',
+      'psy103',
+      'psy104',
+      'psy105',
+      'psy106',
+      'psy107',
+      'psy108',
+      'psy109',
+      'psy110',
+      'psy111',
+      'psy112',
+      'psy201',
+    ],
+    prereqs: {
+      psy102: 'psy101',
+      psy103: 'psy102',
+      psy104: 'psy101',
+      psy105: 'psy101',
+      psy106: 'psy101',
+      psy107: 'psy101',
+      psy108: 'psy101',
+      psy109: 'psy106',
+      psy110: 'psy109',
+      psy111: 'psy101',
+      psy112: 'psy107',
+    },
+    blurb:
+      'Thirteen courses taken in order, modeled on the University of ' +
+      'Michigan LSA Psychology major \u2014 introductory psychology and ' +
+      'statistics first, then the breadth of the field: biopsychology and ' +
+      'cognitive psychology, developmental psychology and psychopathology, ' +
+      'and social and personality psychology, with research methods and ' +
+      'lab-style data exercises throughout, ending in a capstone research ' +
+      'proposal and comprehensive review. This program teaches psychology ' +
+      'knowledge and research skills only: it grants no college credit or ' +
+      'degree and licenses no one as a psychologist, counselor, or ' +
+      'therapist \u2014 graduate training, supervised practice, and state ' +
+      'licensure are later steps outside this app.',
+    capstoneLine:
+      'This is the final step of the program \u2014 the capstone. When the ' +
+      'tracker on this page shows READY for the pieces you want, the ' +
+      'research proposal is yours to keep: the comprehensive exams here ' +
+      'are the app\u2019s own benchmarks, not an external pass mark, no ' +
+      'certification exam exists for this program, and completing it ' +
+      'grants no college credit, degree, or license to practice.',
+  },
 ];
 
 const PROGRAM_NAME = PROGRAMS[0].name;

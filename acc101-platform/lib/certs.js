@@ -143,6 +143,12 @@ const ART_CAPSTONE_WHERE =
   'completed inside this course. The portfolio is yours to keep and show; ' +
   'no outside body issues a credential for it, and the app cannot see or ' +
   'grade your artwork.';
+const PSY_CAPSTONE_WHERE =
+  'There is no outside exam for this capstone \u2014 the comprehensive ' +
+  'exams, research proposal, and ethics attestation are this program\u2019s ' +
+  'own work. Practicing as a psychologist, counselor, or therapist ' +
+  'requires graduate training, supervised practice, and a state license, ' +
+  'all outside this app.';
 
 const CLEP_WHERE =
   'CLEP College Composition is taken at a CLEP test center — register ' +
@@ -2381,6 +2387,91 @@ const CERTS = [
     where: ACP_WHERE,
   },
 
+  {
+    id: 'psy-comprehensive',
+    capstone: 'psy201',
+    name: 'Capstone Comprehensive Exams',
+    blurb:
+      'The capstone\u2019s two comprehensive exams: Foundations, Methods, ' +
+      'Brain, Cognition & Development (60 questions) and Social, ' +
+      'Personality, Abnormal, Clinical, Health & I/O (40 questions). ' +
+      'These are the app\u2019s own benchmarks, not an external pass ' +
+      'mark: no certification exam exists for this program, so 70% here ' +
+      'is a readiness signal the program sets for itself.',
+    kind: 'sections',
+    standard: 70,
+    benchmark: true,
+    sections: [
+      { label: 'Comprehensive Exam I — Foundations, Methods, Brain, Cognition & Development', examKey: 'midterm' },
+      { label: 'Comprehensive Exam II — Social, Personality, Abnormal, Clinical, Health & I/O', examKey: 'final' },
+    ],
+    mapped:
+      'Prepared by the whole program: psy101–psy103 for foundations, ' +
+      'statistics, and methods; psy104–psy106 for brain, cognition, and ' +
+      'development; psy107–psy112 for social, personality, abnormal, ' +
+      'clinical, health, and I/O psychology.',
+    readyRule:
+      'READY here means your best practice score reached 70% on both ' +
+      'exams — a practice benchmark the app sets for itself. No outside ' +
+      'body publishes a pass mark for these exams, because they are the ' +
+      'app\u2019s own.',
+    guideId: 'comprehensive-exams',
+    guideLabel: 'Comprehensive Exams study guide',
+    where: PSY_CAPSTONE_WHERE,
+  },
+  {
+    id: 'psy-research-project',
+    capstone: 'psy201',
+    name: 'Capstone Research Proposal',
+    blurb:
+      'An original research proposal built section by section: question, ' +
+      'literature review, hypotheses and variables, design and ethics ' +
+      'plan, measures, analysis plan, and presentation, each self-checked ' +
+      'against the rubric in the guide — there is no human grader and no ' +
+      'real participants are recruited.',
+    kind: 'completion',
+    mappedCourses: ['psy103', 'psy102'],
+    mapped:
+      'Built in the capstone from psy103 (research methods and ethics) ' +
+      'and psy102 (statistics and analysis planning).',
+    readyRule:
+      'READY here means the mapped courses are finished and the ' +
+      'research-project guide is reviewed — preparation only. The ' +
+      'proposal itself is complete when every section is finished and ' +
+      'checked against the rubric in the guide; the app cannot verify ' +
+      'the proposal, so this is the app\u2019s own completion standard, ' +
+      'not an external credential.',
+    guideId: 'research-project',
+    guideLabel: 'Research Project study guide',
+    where: PSY_CAPSTONE_WHERE,
+  },
+  {
+    id: 'psy-ethics-attestation',
+    capstone: 'psy201',
+    name: 'Research Ethics Attestation',
+    blurb:
+      'An ethics checklist for the capstone proposal: no real ' +
+      'participants without institutional approval, fictional or pilot ' +
+      'data only, consent and privacy principles, and honest reporting. ' +
+      'Self-checked against the guide.',
+    kind: 'attestation',
+    steps: [
+      'Participants: the proposal recruits no real people; any data used is fictional, public, or the student\u2019s own.',
+      'Consent: the proposal states how informed consent and the right to withdraw would work in a real study.',
+      'Privacy: no names or identifying details are collected or shared.',
+      'Honesty: results would be reported as found, including outcomes that do not support the hypothesis.',
+    ],
+    mapped:
+      'Prepared by psy103 (research ethics) and the capstone\u2019s ' +
+      'ethics-attestation guide.',
+    readyRule:
+      'READY here means the ethics-attestation guide is reviewed — ' +
+      'informational only. The attestation itself is done when all four ' +
+      'steps are finished and checked against the checklist in the guide.',
+    guideId: 'ethics-attestation',
+    guideLabel: 'Ethics Attestation study guide',
+    where: PSY_CAPSTONE_WHERE,
+  },
 ];
 
 const ALL_MAPPED_COURSES = Array.from(
@@ -2545,6 +2636,8 @@ function renderCertPanel(ctx, capstone) {
               'cannot replicate the live tasks or grade creative work. Adobe ' +
               'apps are paid subscriptions, and completing this program ' +
               'certifies no one.'
+            : slug === 'psy201'
+            ? 'There is no license or certification for this program \u2014 the comprehensive exams are the app\u2019s own benchmarks, the research proposal and ethics attestation are the app\u2019s own capstone work, and completing this program grants no college credit, degree, or license. Practicing as a psychologist, counselor, or therapist requires graduate training, supervised practice, and a state license.'
             : slug === 'chr201'
             ? 'There is no license or certification for this subject — the comprehensive exams are the app\u2019s own benchmarks, the research project and Bible-study plan are the app\u2019s own capstone work, and completing this program grants no college credit, degree, ordination, or ministry license. Joining a church still takes that church\u2019s real process.'
             : 'State and local licensing is separate from all of these and varies by state.';
