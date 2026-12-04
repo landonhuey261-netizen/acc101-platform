@@ -149,6 +149,12 @@ const PSY_CAPSTONE_WHERE =
   'own work. Practicing as a psychologist, counselor, or therapist ' +
   'requires graduate training, supervised practice, and a state license, ' +
   'all outside this app.';
+const CMAN_CAPSTONE_WHERE =
+  'There is no outside exam for this capstone \u2014 the comprehensive ' +
+  'exams and the estimate, schedule, and safety plan are this ' +
+  'program\u2019s own work. Real licenses, OSHA cards, and industry ' +
+  'certifications are issued by outside bodies through their own ' +
+  'processes, all outside this app.';
 
 const CLEP_WHERE =
   'CLEP College Composition is taken at a CLEP test center — register ' +
@@ -2472,6 +2478,89 @@ const CERTS = [
     guideLabel: 'Ethics Attestation study guide',
     where: PSY_CAPSTONE_WHERE,
   },
+  {
+    id: 'cman-comprehensive',
+    capstone: 'cman201',
+    name: 'Capstone Comprehensive Exams',
+    blurb:
+      'The capstone\u2019s two comprehensive exams: Practices, ' +
+      'Documents, Graphics, Materials, Surveying, Structures & ' +
+      'Estimating (60 questions) and Scheduling, Administration, ' +
+      'Contracts, Economics, Safety & Quality (40 questions). These ' +
+      'are the app\u2019s own benchmarks, not an external pass mark: ' +
+      '70% here is a readiness signal the program sets for itself.',
+    kind: 'sections',
+    standard: 70,
+    benchmark: true,
+    sections: [
+      { label: 'Comprehensive Exam I — Practices, Documents, Graphics, Materials, Surveying, Structures & Estimating', examKey: 'midterm' },
+      { label: 'Comprehensive Exam II — Scheduling, Administration, Contracts, Economics, Safety & Quality', examKey: 'final' },
+    ],
+    mapped:
+      'Prepared by the whole program: cman101\u2013cman106 for ' +
+      'practices, documents, graphics and BIM, materials, surveying, ' +
+      'and structures; cman107\u2013cman112 for estimating, scheduling, ' +
+      'administration, contracts, economics, and safety.',
+    readyRule:
+      'READY here means your best practice score reached 70% on both ' +
+      'exams \u2014 a practice benchmark the app sets for itself. No ' +
+      'outside body publishes a pass mark for these exams, because ' +
+      'they are the app\u2019s own.',
+    guideId: 'comprehensive-exams',
+    guideLabel: 'Comprehensive Exams study guide',
+    where: CMAN_CAPSTONE_WHERE,
+  },
+  {
+    id: 'cman-project-deliverables',
+    capstone: 'cman201',
+    name: 'Capstone Project Deliverables',
+    blurb:
+      'An integrated project package built step by step: a cost ' +
+      'estimate, a project schedule, and a project safety plan for ' +
+      'the capstone project, each self-checked against the rubric ' +
+      'in the guide \u2014 there is no human grader and the app ' +
+      'cannot verify the documents.',
+    kind: 'completion',
+    mappedCourses: ['cman107', 'cman109', 'cman112'],
+    mapped:
+      'Built in the capstone from cman107 (estimating), cman109 ' +
+      '(scheduling), and cman112 (safety management).',
+    readyRule:
+      'READY here means the mapped courses are finished and the ' +
+      'project-deliverables guide is reviewed \u2014 preparation ' +
+      'only. The package itself is complete when the estimate, ' +
+      'schedule, and safety plan are finished and checked against ' +
+      'the rubric in the guide; the app cannot verify them, so ' +
+      'this is the app\u2019s own completion standard, not an ' +
+      'external credential.',
+    guideId: 'project-deliverables',
+    guideLabel: 'Project Deliverables study guide',
+    where: CMAN_CAPSTONE_WHERE,
+  },
+  {
+    id: 'cman-osha-completion',
+    capstone: 'cman201',
+    name: 'OSHA Outreach Completion',
+    blurb:
+      'Safety training readiness from cman112 and the capstone ' +
+      'safety plan. OSHA requires no test for the DOL outreach ' +
+      'card; the card itself is issued only through an authorized ' +
+      'trainer, and this app cannot issue OSHA cards.',
+    kind: 'completion',
+    mappedCourses: ['cman112'],
+    mapped:
+      'Prepared by cman112 (safety management) and the capstone\u2019s ' +
+      'osha-completion guide.',
+    readyRule:
+      'READY here means the mapped course is finished and the ' +
+      'osha-completion guide is reviewed \u2014 preparation only. ' +
+      'It is not an OSHA card and does not claim one: the real ' +
+      'card comes only from an authorized trainer\u2019s outreach ' +
+      'class, outside this app.',
+    guideId: 'osha-completion',
+    guideLabel: 'OSHA Completion study guide',
+    where: CMAN_CAPSTONE_WHERE,
+  },
 ];
 
 const ALL_MAPPED_COURSES = Array.from(
@@ -2638,6 +2727,8 @@ function renderCertPanel(ctx, capstone) {
               'certifies no one.'
             : slug === 'psy201'
             ? 'There is no license or certification for this program \u2014 the comprehensive exams are the app\u2019s own benchmarks, the research proposal and ethics attestation are the app\u2019s own capstone work, and completing this program grants no college credit, degree, or license. Practicing as a psychologist, counselor, or therapist requires graduate training, supervised practice, and a state license.'
+            : slug === 'cman201'
+            ? 'There is no license or certification for this program \u2014 the comprehensive exams are the app\u2019s own benchmarks, the estimate, schedule, and safety plan are the app\u2019s own capstone work, and completing this program grants no college credit, degree, license, or OSHA card. OSHA requires no test for the DOL outreach card; the card comes only from an authorized trainer.'
             : slug === 'chr201'
             ? 'There is no license or certification for this subject — the comprehensive exams are the app\u2019s own benchmarks, the research project and Bible-study plan are the app\u2019s own capstone work, and completing this program grants no college credit, degree, ordination, or ministry license. Joining a church still takes that church\u2019s real process.'
             : 'State and local licensing is separate from all of these and varies by state.';

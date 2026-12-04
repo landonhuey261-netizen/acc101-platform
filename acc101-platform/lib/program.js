@@ -828,6 +828,59 @@ const PROGRAMS = [
       'certification exam exists for this program, and completing it ' +
       'grants no college credit, degree, or license to practice.',
   },
+  {
+    name: 'Construction Management program',
+    slug: 'construction-management',
+    order: [
+      'cman101',
+      'cman102',
+      'cman103',
+      'cman104',
+      'cman105',
+      'cman106',
+      'cman107',
+      'cman108',
+      'cman109',
+      'cman110',
+      'cman111',
+      'cman112',
+      'cman201',
+    ],
+    prereqs: {
+      cman102: 'cman101',
+      cman103: 'cman102',
+      cman104: 'cman101',
+      cman105: 'cman102',
+      cman106: 'cman104',
+      cman107: 'cman102',
+      cman108: 'cman107',
+      cman109: 'cman107',
+      cman110: 'cman101',
+      cman111: 'cman108',
+      cman112: 'cman101',
+    },
+    blurb:
+      'Thirteen courses taken in order, modeled on Ferris State ' +
+      'University\u2019s Construction Management (B.S.) program \u2014 ' +
+      'construction practices and project delivery, plans and ' +
+      'specifications, graphics and building information technology, ' +
+      'materials, soils and foundations, surveying and field ' +
+      'engineering, statics and structures, estimating, scheduling, ' +
+      'contracts and administration, construction economics, and ' +
+      'safety management, ending in a capstone estimate, schedule, ' +
+      'and safety plan. This program teaches construction management ' +
+      'knowledge only: it grants no college credit or degree and no ' +
+      'license, OSHA card, or certification \u2014 real credentials ' +
+      'and licenses are separate later steps outside this app.',
+    capstoneLine:
+      'This is the final step of the program \u2014 the capstone. When ' +
+      'the tracker on this page shows READY for the pieces you want, ' +
+      'your estimate, schedule, and safety plan are yours to keep: ' +
+      'the comprehensive exams here are the app\u2019s own benchmarks, ' +
+      'not an external pass mark, and completing this program grants ' +
+      'no college credit, degree, license, OSHA card, or ' +
+      'certification.',
+  },
 ];
 
 const PROGRAM_NAME = PROGRAMS[0].name;
