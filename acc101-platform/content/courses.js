@@ -22,6 +22,16 @@ const path = require('node:path');
 const COURSES_DIR = path.join(__dirname, 'courses');
 const SLUG_RE = /^[a-z0-9-]+$/;
 
+// Retired courses stay loadable by slug so students already enrolled keep
+// their access and progress, but they are excluded from catalog listings
+// and cannot be newly enrolled or granted.
+const RETIRED_COURSES = new Set(['cmp108', 'cmp109']);
+
+function isRetiredCourse(slug) {
+  const clean = sanitizeSlug(slug);
+  return !!clean && RETIRED_COURSES.has(clean);
+}
+
 function sanitizeSlug(slug) {
   return typeof slug === 'string' && SLUG_RE.test(slug) ? slug : null;
 }
@@ -170,6 +180,7 @@ function listCourses() {
   for (const e of entries) {
     if (!e.isDirectory()) continue;
     if (!SLUG_RE.test(e.name)) continue;
+    if (RETIRED_COURSES.has(e.name)) continue;
     try {
       out.push(getCourse(e.name));
     } catch (err) {
@@ -200,6 +211,8 @@ function validExam(course, which) {
 
 module.exports = {
   SLUG_RE,
+  RETIRED_COURSES,
+  isRetiredCourse,
   sanitizeSlug,
   getCourse,
   requireCourse,

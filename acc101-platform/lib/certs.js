@@ -208,8 +208,9 @@ const ACP_WHERE =
 
 const CMP_PORTFOLIO_WHERE =
   'There is no outside exam for the portfolio \u2014 it is the student\u2019s own ' +
-  'shipped work: a working app, an edited photo, and a 60-second video, ' +
-  'presented on the portfolio website built in this program.';
+  'shipped work: a working app, a data report or dashboard, and a ' +
+  'cloud/AI automation project, presented on the portfolio website ' +
+  'built in this program.';
 
 const FE_WHERE =
   'The real FE exam is taken at a Pearson VUE testing center, after you ' +
@@ -1725,79 +1726,72 @@ const CERTS = [
     where: APLUS_WHERE,
   },
   {
-    id: 'acp-photoshop',
+    id: 'cmp-data-analysis',
     capstone: 'cmp199',
-    name: 'Adobe Certified Professional in Visual Design Using Adobe Photoshop',
+    name: 'Data Analysis Practice Exam',
     blurb:
-      'Adobe\u2019s certification for Photoshop: a 50-minute proctored exam ' +
-      'with a questions section followed by live tasks inside real Photoshop, ' +
-      'delivered through Certiport. The real exam passes at 700 out of 1,000 ' +
-      '(scaled \u2014 not a percentage). The 70% used here is a practice ' +
-      'benchmark only, and this text-only practice exam cannot replicate the ' +
-      'live in-app tasks. Adobe expects about 150 hours of hands-on ' +
-      'experience per app before sitting the exam.',
+      'The app\u2019s own practice exam for spreadsheet and data-analysis ' +
+      'readiness: cleaning data, formulas, pivot-style summaries, charts, ' +
+      'and basic statistics. The 70% used here is a practice benchmark ' +
+      'only; no outside body issues a credential for this exam.',
     kind: 'single',
-    examKey: 'acp-photoshop',
-    examLabel: 'Adobe Certified Professional Photoshop practice exam',
+    examKey: 'data-analysis',
+    examLabel: 'Data Analysis practice exam',
     standard: 70,
     benchmark: true,
     mapped:
-      'Prepared by cmp108 (photo editing with Photoshop) and the capstone\u2019s ' +
-      'Photoshop review modules. Practice exam: the Adobe Certified ' +
-      'Professional Photoshop practice exam in this course.',
+      'Prepared by cmp113 (data analysis and spreadsheets) and the ' +
+      'capstone\u2019s data review modules. Practice exam: the Data ' +
+      'Analysis practice exam in this course.',
     readyRule:
       'READY when your best practice score reaches 70% \u2014 a practice ' +
-      'benchmark only. The real exam passes at 700/1000 scaled and includes ' +
-      'live tasks inside real Photoshop.',
-    guideId: 'acp-photoshop',
-    guideLabel: 'Adobe Certified Professional Photoshop study guide',
-    where: ACP_WHERE,
+      'benchmark the app sets for itself. It is a readiness signal for ' +
+      'data work, not an external credential.',
+    guideId: 'data-analysis',
+    guideLabel: 'Data Analysis study guide',
+    where: CMP_PORTFOLIO_WHERE,
   },
   {
-    id: 'acp-premiere',
+    id: 'cmp-cloud-ai',
     capstone: 'cmp199',
-    name: 'Adobe Certified Professional in Digital Video Using Adobe Premiere Pro',
+    name: 'Cloud, AI & Automation Practice Exam',
     blurb:
-      'Adobe\u2019s certification for Premiere Pro: a 50-minute proctored exam ' +
-      'with a questions section followed by live tasks inside real Premiere ' +
-      'Pro, delivered through Certiport. The real exam passes at 700 out of ' +
-      '1,000 (scaled \u2014 not a percentage). The 70% used here is a practice ' +
-      'benchmark only, and this text-only practice exam cannot replicate the ' +
-      'live in-app tasks. Adobe expects about 150 hours of hands-on ' +
-      'experience per app before sitting the exam. Passing Premiere Pro plus ' +
-      'Photoshop also earns the Adobe Certified Professional in Video Design ' +
-      'specialty credential.',
+      'The app\u2019s own practice exam for cloud, AI-tool, and automation ' +
+      'readiness: cloud services, backup and cost control, prompt and ' +
+      'workflow design, and security/privacy checks. The 70% used here ' +
+      'is a practice benchmark only; no outside body issues a credential ' +
+      'for this exam.',
     kind: 'single',
-    examKey: 'acp-premiere',
-    examLabel: 'Adobe Certified Professional Premiere Pro practice exam',
+    examKey: 'cloud-ai-automation',
+    examLabel: 'Cloud, AI & Automation practice exam',
     standard: 70,
     benchmark: true,
     mapped:
-      'Prepared by cmp109 (video editing with Premiere Pro) and the capstone\u2019s ' +
-      'Premiere Pro review modules. Practice exam: the Adobe Certified ' +
-      'Professional Premiere Pro practice exam in this course.',
+      'Prepared by cmp114 (cloud, AI and automation tools) and the ' +
+      'capstone\u2019s cloud/AI review modules. Practice exam: the Cloud, ' +
+      'AI & Automation practice exam in this course.',
     readyRule:
       'READY when your best practice score reaches 70% \u2014 a practice ' +
-      'benchmark only. The real exam passes at 700/1000 scaled and includes ' +
-      'live tasks inside real Premiere Pro.',
-    guideId: 'acp-premiere',
-    guideLabel: 'Adobe Certified Professional Premiere Pro study guide',
-    where: ACP_WHERE,
+      'benchmark the app sets for itself. It is a readiness signal for ' +
+      'cloud/AI work, not an external credential.',
+    guideId: 'cloud-ai-automation',
+    guideLabel: 'Cloud, AI & Automation study guide',
+    where: CMP_PORTFOLIO_WHERE,
   },
   {
     id: 'cmp-portfolio',
     capstone: 'cmp199',
     name: 'Portfolio Project',
     blurb:
-      'Three shipped pieces: a working app, an edited photo, and an edited ' +
-      'video of about 60 seconds, each to a short brief. Each piece is ' +
+      'Three shipped pieces: a working app, a data report or dashboard, ' +
+      'and a cloud/AI automation project, each to a short brief. Each piece is ' +
       'self-checked against the rubric in the portfolio guide \u2014 there is ' +
       'no human grader, and the app cannot grade creative work.',
     kind: 'completion',
-    mappedCourses: ['cmp104', 'cmp108', 'cmp109', 'cmp112'],
+    mappedCourses: ['cmp104', 'cmp113', 'cmp114', 'cmp112'],
     mapped:
-      'Built across the program: the working app from cmp104, the edited ' +
-      'photo from cmp108, the edited video from cmp109, and the portfolio ' +
+      'Built across the program: the working app from cmp104, the data ' +
+      'report from cmp113, the automation project from cmp114, and the portfolio ' +
       'website from cmp112.',
     readyRule:
       'READY here means the four source courses are finished and the ' +
@@ -2102,6 +2096,291 @@ const CERTS = [
     guideLabel: 'Portfolio Project study guide',
     where: ART_CAPSTONE_WHERE,
   },
+  {
+    id: 'ado-comprehensive',
+    capstone: 'ado201',
+    name: 'Capstone Comprehensive Exams',
+    blurb:
+      'The capstone\u2019s two comprehensive exams across design, photo, ' +
+      'video, motion, PDF, and web workflows. These are the app\u2019s own ' +
+      'benchmarks at 70%, not external pass marks.',
+    kind: 'sections',
+    standard: 70,
+    benchmark: true,
+    sections: [
+      { label: 'Comprehensive Exam I', examKey: 'midterm' },
+      { label: 'Comprehensive Exam II', examKey: 'final' },
+    ],
+    mapped:
+      'Prepared by the whole program: ado101\u2013ado106 for design and ' +
+      'photo, ado107\u2013ado112 for video, motion, and audio, ' +
+      'ado113\u2013ado115 for AI-assisted, PDF, and web workflows.',
+    readyRule:
+      'READY here means your best practice score reached 70% on both ' +
+      'exams \u2014 a practice benchmark the app sets for itself.',
+    guideId: 'comprehensive-exams',
+    guideLabel: 'Comprehensive Exams study guide',
+    where: ACP_WHERE,
+  },
+  {
+    id: 'acp-photoshop',
+    capstone: 'ado201',
+    name: 'Adobe Certified Professional in Visual Design Using Adobe Photoshop',
+    blurb:
+      'Adobe\u2019s certification for Photoshop: a 50-minute Certiport exam with ' +
+      'selected-response questions and live-in-the-app tasks, with about ' +
+      '150 hours of hands-on experience recommended. The 70% used here ' +
+      'is a flagged practice benchmark only, and this text-only practice ' +
+      'exam cannot replicate the live tasks.',
+    kind: 'single',
+    examKey: 'acp-photoshop',
+    examLabel: 'Adobe Certified Professional in Visual Design Using Adobe Photoshop practice exam',
+    standard: 70,
+    benchmark: true,
+    mapped:
+      'Prepared by ado102\u2013ado103 and the capstone review modules. Practice ' +
+      'exam: the Photoshop practice exam in this course.',
+    readyRule:
+      'READY when your best practice score reaches 70% \u2014 a practice ' +
+      'benchmark only. The real exam is a 50-minute live-in-the-app ' +
+      'Certiport exam.',
+    guideId: 'acp-photoshop',
+    guideLabel: 'Photoshop study guide',
+    where: ACP_WHERE,
+  },
+  {
+    id: 'acp-premiere',
+    capstone: 'ado201',
+    name: 'Adobe Certified Professional in Digital Video Using Adobe Premiere',
+    blurb:
+      'Adobe\u2019s certification for Premiere: a 50-minute Certiport exam with ' +
+      'selected-response questions and live-in-the-app tasks, with about ' +
+      '150 hours of hands-on experience recommended. The 70% used here ' +
+      'is a flagged practice benchmark only, and this text-only practice ' +
+      'exam cannot replicate the live tasks.',
+    kind: 'single',
+    examKey: 'acp-premiere',
+    examLabel: 'Adobe Certified Professional in Digital Video Using Adobe Premiere practice exam',
+    standard: 70,
+    benchmark: true,
+    mapped:
+      'Prepared by ado107\u2013ado108 and the capstone review modules. Practice ' +
+      'exam: the Premiere practice exam in this course.',
+    readyRule:
+      'READY when your best practice score reaches 70% \u2014 a practice ' +
+      'benchmark only. The real exam is a 50-minute live-in-the-app ' +
+      'Certiport exam.',
+    guideId: 'acp-premiere',
+    guideLabel: 'Premiere study guide',
+    where: ACP_WHERE,
+  },
+  {
+    id: 'acp-after-effects',
+    capstone: 'ado201',
+    name: 'Adobe Certified Professional in Visual Effects & Motion Graphics Using Adobe After Effects',
+    blurb:
+      'Adobe\u2019s certification for After Effects: a 50-minute Certiport exam with ' +
+      'selected-response questions and live-in-the-app tasks, with about ' +
+      '150 hours of hands-on experience recommended. The 70% used here ' +
+      'is a flagged practice benchmark only, and this text-only practice ' +
+      'exam cannot replicate the live tasks.',
+    kind: 'single',
+    examKey: 'acp-after-effects',
+    examLabel: 'Adobe Certified Professional in Visual Effects & Motion Graphics Using Adobe After Effects practice exam',
+    standard: 70,
+    benchmark: true,
+    mapped:
+      'Prepared by ado109\u2013ado110 and the capstone review modules. Practice ' +
+      'exam: the After Effects practice exam in this course.',
+    readyRule:
+      'READY when your best practice score reaches 70% \u2014 a practice ' +
+      'benchmark only. The real exam is a 50-minute live-in-the-app ' +
+      'Certiport exam.',
+    guideId: 'acp-after-effects',
+    guideLabel: 'After Effects study guide',
+    where: ACP_WHERE,
+  },
+  {
+    id: 'acp-illustrator',
+    capstone: 'ado201',
+    name: 'Adobe Certified Professional in Graphic Design & Illustration Using Adobe Illustrator',
+    blurb:
+      'Adobe\u2019s certification for Illustrator: a 50-minute Certiport exam with ' +
+      'selected-response questions and live-in-the-app tasks, with about ' +
+      '150 hours of hands-on experience recommended. The 70% used here ' +
+      'is a flagged practice benchmark only, and this text-only practice ' +
+      'exam cannot replicate the live tasks.',
+    kind: 'single',
+    examKey: 'acp-illustrator',
+    examLabel: 'Adobe Certified Professional in Graphic Design & Illustration Using Adobe Illustrator practice exam',
+    standard: 70,
+    benchmark: true,
+    mapped:
+      'Prepared by ado104 and the capstone review modules. Practice ' +
+      'exam: the Illustrator practice exam in this course.',
+    readyRule:
+      'READY when your best practice score reaches 70% \u2014 a practice ' +
+      'benchmark only. The real exam is a 50-minute live-in-the-app ' +
+      'Certiport exam.',
+    guideId: 'acp-illustrator',
+    guideLabel: 'Illustrator study guide',
+    where: ACP_WHERE,
+  },
+  {
+    id: 'acp-indesign',
+    capstone: 'ado201',
+    name: 'Adobe Certified Professional in Print & Digital Media Publication Using Adobe InDesign',
+    blurb:
+      'Adobe\u2019s certification for InDesign: a 50-minute Certiport exam with ' +
+      'selected-response questions and live-in-the-app tasks, with about ' +
+      '150 hours of hands-on experience recommended. The 70% used here ' +
+      'is a flagged practice benchmark only, and this text-only practice ' +
+      'exam cannot replicate the live tasks.',
+    kind: 'single',
+    examKey: 'acp-indesign',
+    examLabel: 'Adobe Certified Professional in Print & Digital Media Publication Using Adobe InDesign practice exam',
+    standard: 70,
+    benchmark: true,
+    mapped:
+      'Prepared by ado105 and the capstone review modules. Practice ' +
+      'exam: the InDesign practice exam in this course.',
+    readyRule:
+      'READY when your best practice score reaches 70% \u2014 a practice ' +
+      'benchmark only. The real exam is a 50-minute live-in-the-app ' +
+      'Certiport exam.',
+    guideId: 'acp-indesign',
+    guideLabel: 'InDesign study guide',
+    where: ACP_WHERE,
+  },
+  {
+    id: 'acp-animate',
+    capstone: 'ado201',
+    name: 'Adobe Certified Professional in Multiplatform Animation Using Adobe Animate',
+    blurb:
+      'Adobe\u2019s certification for Animate: a 50-minute Certiport exam with ' +
+      'selected-response questions and live-in-the-app tasks, with about ' +
+      '150 hours of hands-on experience recommended. The 70% used here ' +
+      'is a flagged practice benchmark only, and this text-only practice ' +
+      'exam cannot replicate the live tasks.',
+    kind: 'single',
+    examKey: 'acp-animate',
+    examLabel: 'Adobe Certified Professional in Multiplatform Animation Using Adobe Animate practice exam',
+    standard: 70,
+    benchmark: true,
+    mapped:
+      'Prepared by ado112 and the capstone review modules. Practice ' +
+      'exam: the Animate practice exam in this course.',
+    readyRule:
+      'READY when your best practice score reaches 70% \u2014 a practice ' +
+      'benchmark only. The real exam is a 50-minute live-in-the-app ' +
+      'Certiport exam.',
+    guideId: 'acp-animate',
+    guideLabel: 'Animate study guide',
+    where: ACP_WHERE,
+  },
+  {
+    id: 'acp-dreamweaver',
+    capstone: 'ado201',
+    name: 'Adobe Certified Professional in Web Authoring Using Adobe Dreamweaver',
+    blurb:
+      'Adobe\u2019s certification for Dreamweaver: a 50-minute Certiport exam with ' +
+      'selected-response questions and live-in-the-app tasks, with about ' +
+      '150 hours of hands-on experience recommended. The 70% used here ' +
+      'is a flagged practice benchmark only, and this text-only practice ' +
+      'exam cannot replicate the live tasks.',
+    kind: 'single',
+    examKey: 'acp-dreamweaver',
+    examLabel: 'Adobe Certified Professional in Web Authoring Using Adobe Dreamweaver practice exam',
+    standard: 70,
+    benchmark: true,
+    mapped:
+      'Prepared by ado115 and the capstone review modules. Practice ' +
+      'exam: the Dreamweaver practice exam in this course.',
+    readyRule:
+      'READY when your best practice score reaches 70% \u2014 a practice ' +
+      'benchmark only. The real exam is a 50-minute live-in-the-app ' +
+      'Certiport exam.',
+    guideId: 'acp-dreamweaver',
+    guideLabel: 'Dreamweaver study guide',
+    where: ACP_WHERE,
+  },
+  {
+    id: 'acp-express',
+    capstone: 'ado201',
+    name: 'Adobe Certified Professional in Content Creation & Marketing Using Adobe Express',
+    blurb:
+      'Adobe\u2019s certification for Adobe Express: a 50-minute Certiport exam with ' +
+      'selected-response questions and live-in-the-app tasks, with about ' +
+      '150 hours of hands-on experience recommended. The 70% used here ' +
+      'is a flagged practice benchmark only, and this text-only practice ' +
+      'exam cannot replicate the live tasks.',
+    kind: 'single',
+    examKey: 'acp-express',
+    examLabel: 'Adobe Certified Professional in Content Creation & Marketing Using Adobe Express practice exam',
+    standard: 70,
+    benchmark: true,
+    mapped:
+      'Prepared by ado113 and the capstone review modules. Practice ' +
+      'exam: the Adobe Express practice exam in this course.',
+    readyRule:
+      'READY when your best practice score reaches 70% \u2014 a practice ' +
+      'benchmark only. The real exam is a 50-minute live-in-the-app ' +
+      'Certiport exam.',
+    guideId: 'acp-express',
+    guideLabel: 'Adobe Express study guide',
+    where: ACP_WHERE,
+  },
+  {
+    id: 'acp-acrobat-pro',
+    capstone: 'ado201',
+    name: 'Adobe Certified Professional in Document Creation & Management Using Adobe Acrobat Pro',
+    blurb:
+      'Adobe\u2019s certification for Acrobat Pro: a 50-minute Certiport exam with ' +
+      'selected-response questions and live-in-the-app tasks, with about ' +
+      '150 hours of hands-on experience recommended. The 70% used here ' +
+      'is a flagged practice benchmark only, and this text-only practice ' +
+      'exam cannot replicate the live tasks.',
+    kind: 'single',
+    examKey: 'acp-acrobat-pro',
+    examLabel: 'Adobe Certified Professional in Document Creation & Management Using Adobe Acrobat Pro practice exam',
+    standard: 70,
+    benchmark: true,
+    mapped:
+      'Prepared by ado114 and the capstone review modules. Practice ' +
+      'exam: the Acrobat Pro practice exam in this course.',
+    readyRule:
+      'READY when your best practice score reaches 70% \u2014 a practice ' +
+      'benchmark only. The real exam is a 50-minute live-in-the-app ' +
+      'Certiport exam.',
+    guideId: 'acp-acrobat-pro',
+    guideLabel: 'Acrobat Pro study guide',
+    where: ACP_WHERE,
+  },
+  {
+    id: 'ado-portfolio',
+    capstone: 'ado201',
+    name: 'Design & Video Portfolio Project',
+    blurb:
+      'A finished portfolio: brand/design pieces, edited photos, a ' +
+      'finished video, a motion piece, and PDF/web deliverables, each ' +
+      'self-checked against the rubric in the portfolio guide \u2014 there ' +
+      'is no human grader, and the app cannot grade creative work.',
+    kind: 'completion',
+    mappedCourses: ['ado103', 'ado105', 'ado108', 'ado110'],
+    mapped:
+      'Built across the program: design and photo work from ado103, ' +
+      'layout from ado105, video from ado108, and motion work from ' +
+      'ado110, assembled in the capstone.',
+    readyRule:
+      'READY here means the mapped courses are finished and the ' +
+      'portfolio guide is reviewed \u2014 preparation only. The portfolio ' +
+      'itself is complete when the final set is shipped and checked ' +
+      'against the rubric; the app cannot verify the work.',
+    guideId: 'portfolio-project',
+    guideLabel: 'Portfolio Project study guide',
+    where: ACP_WHERE,
+  },
+
 ];
 
 const ALL_MAPPED_COURSES = Array.from(
@@ -2242,12 +2521,12 @@ function renderCertPanel(ctx, capstone) {
               'hands-on skills session. This program teaches knowledge only and ' +
               'certifies no one.'
                         : slug === 'cmp199'
-            ? 'There is no license for computing \u2014 the A+ and Adobe Certified ' +
-              'Professional exams are taken through Pearson VUE and Certiport, and the ' +
-              'portfolio is the student\u2019s own shipped work. The 70% figures here are ' +
-              'practice benchmarks: the real A+ exams pass at 675 (Core 1) and 700 ' +
-              '(Core 2) on a 100\u2013900 scaled scale, and the real ACP exams pass at ' +
-              '700/1000 and include live in-app tasks.'
+            ? 'There is no license for computing \u2014 the A+ exams are taken ' +
+              'through Pearson VUE, the data and cloud/AI exams are the app\u2019s ' +
+              'own practice benchmarks, and the portfolio is the student\u2019s own ' +
+              'shipped work. The 70% figures here are practice benchmarks: the ' +
+              'real A+ exams pass at 675 (Core 1) and 700 (Core 2) on a ' +
+              '100\u2013900 scaled scale.'
             : slug === 'egr290'
             ? 'The FE exam is the first step toward PE licensure, not a license ' +
               'itself \u2014 licensure also needs an ABET-accredited engineering degree, ' +
@@ -2259,6 +2538,13 @@ function renderCertPanel(ctx, capstone) {
               'SOLIDWORKS. The 70% figures here are practice benchmarks only, and the ' +
               'design project is the student\u2019s own built work. This program teaches ' +
               'knowledge only and certifies no one.'
+            : slug === 'ado201'
+            ? 'Adobe Certified Professional exams are taken through Certiport ' +
+              'and include live tasks inside the real Adobe apps \u2014 the 70% ' +
+              'figures here are flagged practice benchmarks, and this app ' +
+              'cannot replicate the live tasks or grade creative work. Adobe ' +
+              'apps are paid subscriptions, and completing this program ' +
+              'certifies no one.'
             : slug === 'chr201'
             ? 'There is no license or certification for this subject — the comprehensive exams are the app\u2019s own benchmarks, the research project and Bible-study plan are the app\u2019s own capstone work, and completing this program grants no college credit, degree, ordination, or ministry license. Joining a church still takes that church\u2019s real process.'
             : 'State and local licensing is separate from all of these and varies by state.';

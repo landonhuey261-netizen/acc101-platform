@@ -69,7 +69,7 @@ router.post('/admin/grant', requireAuth, requireAdmin, (req, res, next) => {
       if (!program.programBySlug(slug)) {
         return renderPanel(req, res, 'That program doesn\u2019t exist. Pick one from the list.');
       }
-    } else if (!courses.getCourse(slug)) {
+    } else if (!courses.getCourse(slug) || courses.isRetiredCourse(slug)) {
       return renderPanel(req, res, 'That course doesn\u2019t exist. Pick one from the list.');
     }
     db.grantAccess(target.id, scope, slug, req.session.userId);

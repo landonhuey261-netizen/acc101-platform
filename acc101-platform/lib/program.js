@@ -507,8 +507,8 @@ const PROGRAMS = [
       'cmp105',
       'cmp106',
       'cmp107',
-      'cmp108',
-      'cmp109',
+      'cmp113',
+      'cmp114',
       'cmp110',
       'cmp111',
       'cmp112',
@@ -524,9 +524,9 @@ const PROGRAMS = [
       cmp105: 'cmp103',
       cmp106: 'cmp101',
       cmp107: 'cmp106',
-      cmp108: 'cmp101',
-      cmp109: 'cmp108',
-      cmp110: 'cmp108',
+      cmp113: 'cmp105',
+      cmp114: 'cmp107',
+      cmp110: 'cmp101',
       cmp111: 'cmp101',
       cmp112: 'cmp110',
     },
@@ -534,27 +534,24 @@ const PROGRAMS = [
       'Thirteen courses taken in order, modeled on Ferris State ' +
       'University’s Computer Information Systems A.A.S. with the ' +
       'Computer Information Technology A.A.S. for the hardware, operating ' +
-      'system, and networking half, and Kendall College of Art and Design’s ' +
-      'Graphic Design B.F.A. plus the Software Engineering B.S. for the ' +
-      'design and app depth — from computer basics and Python ' +
+      'system, and networking half — from computer basics and Python ' +
       'programming through web and app development, databases, hardware ' +
-      'and troubleshooting, operating systems and networking, photo and ' +
-      'video editing, graphic design, and cybersecurity to a portfolio ' +
-      'studio and a capstone that preps you for CompTIA A+ (220-1201 / ' +
-      '220-1202) and Adobe Certified Professional Photoshop and Premiere ' +
-      'Pro. This program teaches knowledge only and certifies no one: the ' +
-      'app cannot run or grade code or creative work, and the real exams ' +
-      'are taken at Pearson VUE and through Certiport.',
+      'and troubleshooting, operating systems and networking, data ' +
+      'analysis and spreadsheets, cloud, AI and automation tools, ' +
+      'graphic design basics, and cybersecurity to a portfolio studio ' +
+      'and a capstone that preps you for CompTIA A+ (220-1201 / ' +
+      '220-1202) with data and cloud/AI practice exams. This program ' +
+      'teaches knowledge only and certifies no one: the app cannot run ' +
+      'or grade code, and the real A+ exams are taken at Pearson VUE.',
     capstoneLine:
       'This is the final step of the program — the capstone. When the ' +
       'certification tracker on this page shows READY for the credentials ' +
-      'you want, book the real exams through the approved providers ' +
-      'listed there. The practice exams here do not grant credentials or ' +
-      'licenses — the real A+ exams pass at 675 (Core 1) and 700 ' +
-      '(Core 2) on a 100–900 scaled scale, the real Adobe Certified ' +
-      'Professional exams pass at 700/1000 scaled and include live tasks ' +
-      'inside the real Adobe software, and the portfolio project is ' +
-      'self-shipped work the app cannot grade.',
+      'you want, book the real A+ exams through Pearson VUE. The practice ' +
+      'exams here do not grant credentials or licenses — the real A+ exams ' +
+      'pass at 675 (Core 1) and 700 (Core 2) on a 100–900 scaled scale, ' +
+      'the data and cloud/AI practice exams use a flagged 70% practice ' +
+      'benchmark, and the portfolio project is self-shipped work the app ' +
+      'cannot grade.',
   },
   {
     name: 'Engineering program',
@@ -722,6 +719,63 @@ const PROGRAMS = [
       'here are the app’s own benchmarks, not an external pass mark, ' +
       'the app cannot verify your artwork, and completing this ' +
       'program grants no college credit or degree.',
+  },
+  {
+    name: 'Graphic Design & Video Editing program',
+    slug: 'graphic-design-video-editing',
+    order: [
+      'ado101',
+      'ado102',
+      'ado103',
+      'ado104',
+      'ado105',
+      'ado106',
+      'ado107',
+      'ado108',
+      'ado109',
+      'ado110',
+      'ado111',
+      'ado112',
+      'ado113',
+      'ado114',
+      'ado115',
+      'ado201',
+    ],
+    prereqs: {
+      ado102: 'ado101',
+      ado103: 'ado102',
+      ado104: 'ado101',
+      ado105: 'ado104',
+      ado106: 'ado102',
+      ado107: 'ado101',
+      ado108: 'ado107',
+      ado109: 'ado107',
+      ado110: 'ado109',
+      ado111: 'ado107',
+      ado112: 'ado109',
+      ado113: 'ado101',
+      ado114: 'ado101',
+      ado115: 'ado101',
+    },
+    blurb:
+      'Sixteen courses taken in order — graphic design foundations and ' +
+      'the Creative Cloud workflow, Photoshop I–II, Illustrator, InDesign, ' +
+      'Lightroom and Photoshop Express, Premiere Pro I–II, After Effects ' +
+      'I–II, Audition and Media Encoder, Animate and Character Animator, ' +
+      'Fresco, Capture, Express and Firefly, Acrobat and PDF tools, and ' +
+      'Dreamweaver web basics — ending in a portfolio capstone with Adobe ' +
+      'Certified Professional practice prep. Adobe apps are paid ' +
+      'subscriptions, this program teaches knowledge only and certifies ' +
+      'no one: the app cannot grade creative work, and the real Adobe ' +
+      'exams are live-in-the-app tests taken through Certiport.',
+    capstoneLine:
+      'This is the final step of the program — the capstone. When the ' +
+      'tracker on this page shows READY for the Adobe exams you want, ' +
+      'book the real exams through Certiport. The practice exams here do ' +
+      'not grant credentials: the real Adobe Certified Professional exams ' +
+      'are 50-minute live-in-the-app tests, the 70% figures here are ' +
+      'flagged practice benchmarks, and the portfolio is self-shipped ' +
+      'work the app cannot grade.',
   },
 ];
 
